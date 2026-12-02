@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 5; // à augmenter avec CACHE dans sw.js
+const VERSION = 6; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -191,13 +191,13 @@ function vueSalles() {
       ${boutonsSalle(x.s, x.lieu)}</article>`;
   };
   setTimeout(chargerAnnuaire);
-  return `<h2>Prochains déplacements</h2>${aVenir.map(carte).join('') || '<p class="note">Aucune salle à venir.</p>'}
-    ${passees.length ? `<details><summary>Salles des matchs passés (${passees.length})</summary>${passees.map(carte).join('')}</details>` : ''}
-    <h2>Annuaire des gymnases</h2>
-    <p class="note">Salles des clubs FFVB et gymnases FSGT (volley34) : Aude, Gard, Hérault, Lozère, Pyrénées-Orientales.</p>
+  return `<h2>Rechercher une salle</h2>
+    <p class="note">Annuaire des salles des clubs FFVB et des gymnases FSGT (volley34) : Aude, Gard, Hérault, Lozère, Pyrénées-Orientales.</p>
     <div class="recherche"><input type="search" id="annu-q" placeholder="Ville, salle ou club…" value="${esc(filtreAnnu.q)}" autocomplete="off">
       <select id="annu-dep" aria-label="Département"><option value="">Tous</option>${Object.entries(DEPS).map(([k, v]) => `<option value="${k}"${filtreAnnu.dep === k ? ' selected' : ''}>${k} · ${v}</option>`).join('')}</select></div>
-    <div id="annuaire"><p class="note">Chargement…</p></div>`;
+    <div id="annuaire"></div>
+    <h2>Prochains déplacements</h2>${aVenir.map(carte).join('') || '<p class="note">Aucune salle à venir.</p>'}
+    ${passees.length ? `<details><summary>Salles des matchs passés (${passees.length})</summary>${passees.map(carte).join('')}</details>` : ''}`;
 }
 
 // ---------- Annuaire des gymnases (chargé à la demande) ----------
@@ -212,6 +212,8 @@ function afficherAnnuaire() {
   const el = $('#annuaire');
   if (!el || !annuaire) return;
   const mots = filtreAnnu.q.split(/\s+/).map(norm).filter(Boolean);
+  // sans recherche, rien n'est listé : les prochains déplacements restent juste en dessous
+  if (!mots.length && !filtreAnnu.dep) { el.innerHTML = ''; return; }
   const res = annuaire.filter(g => (!filtreAnnu.dep || g.dep === filtreAnnu.dep)
     && mots.every(m => norm([g.nom, g.ville, g.cp, g.adresse, ...(g.clubs || []), ...(g.autresNoms || [])].join(' ')).includes(m)));
   const MAX = 40;
