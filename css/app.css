@@ -91,3 +91,8 @@ details summary { cursor: pointer; color: var(--bleu); font-size: .9rem; margin-
 .toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(20px); background: #222b36; color: #fff; padding: 9px 16px; border-radius: 10px; opacity: 0; transition: .25s; pointer-events: none; font-size: .9rem; z-index: 9; }
 .toast.vu { opacity: 1; transform: translateX(-50%); }
 .maj { text-align: center; color: var(--doux); font-size: .78rem; margin-top: 22px; }
+
+/* Bandeau d'installation */
+.installer { border-left: 4px solid var(--bleu); }
+.installer .compet { color: var(--texte); margin-top: 4px; }
+.fermer { margin-left: auto; border: 0; background: none; color: var(--doux); font-size: 1rem; cursor: pointer; padding: 0 4px; }

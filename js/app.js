@@ -64,7 +64,22 @@ document.querySelector('.onglets').addEventListener('click', e => {
 function afficher() {
   document.querySelectorAll('.onglets button').forEach(b => (b.dataset.onglet === etat.onglet ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
   const vues = { matchs: vueMatchs, resultats: vueResultats, lieux: vueSalles, agendas: vueAgendas };
-  $('#vue').innerHTML = (vues[etat.onglet] || vueMatchs)() + piedDePage();
+  $('#vue').innerHTML = bandeauInstallation() + (vues[etat.onglet] || vueMatchs)() + piedDePage();
+}
+
+// ---------- Installation sur l'écran d'accueil ----------
+const installee = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+let invite = null; // évènement beforeinstallprompt (Android / Chrome)
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); invite = e; if (D) afficher(); });
+window.addEventListener('appinstalled', () => { invite = null; if (D) afficher(); });
+function bandeauInstallation() {
+  if (installee() || localStorage.getItem('installPlusTard') === todayParis().slice(0, 7)) return '';
+  let corps;
+  if (plateforme === 'ios') corps = `Sur iPhone : touchez <b>Partager</b> <span aria-hidden="true">⬆️</span> en bas de Safari, puis <b>« Sur l'écran d'accueil »</b>.`;
+  else if (invite) corps = `Ajoutez Garby Volley sur l'écran d'accueil, comme une vraie appli.<div class="boutons"><button class="btn plein" data-installer>📲 Installer l'appli</button></div>`;
+  else if (plateforme === 'android') corps = `Dans Chrome : menu <b>⋮</b> › <b>« Ajouter à l'écran d'accueil »</b> (ou « Installer l'application »).`;
+  else return '';
+  return `<aside class="carte installer"><div class="haut"><b>📲 Installer l'appli</b><button class="fermer" data-plus-tard aria-label="Plus tard">✕</button></div><div class="compet">${corps}</div></aside>`;
 }
 const piedDePage = () => `<p class="maj">Données volley34.fr (FSGT) et ffvbbeach.org (FFVB)${D.meta.derniereVerif ? `<br>vérifiées le ${fmtDateLong(D.meta.derniereVerif)}` : ''}</p>`;
 
@@ -121,6 +136,8 @@ $('#vue').addEventListener('click', e => {
   if (b) { etat.periode = b.dataset.periode; afficher(); return; }
   const c = e.target.closest('[data-copier]');
   if (c) copier(c.dataset.copier);
+  if (e.target.closest('[data-installer]') && invite) { invite.prompt(); invite.userChoice.finally(() => { invite = null; afficher(); }); }
+  if (e.target.closest('[data-plus-tard]')) { localStorage.setItem('installPlusTard', todayParis().slice(0, 7)); afficher(); }
 });
 
 // ---------- Résultats ----------
