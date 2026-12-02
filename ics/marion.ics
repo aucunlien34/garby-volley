@@ -31,17 +31,17 @@ DTSTART;TZID=Europe/Paris:20260927T110000
 DTEND;TZID=Europe/Paris:20260927T150000
 SUMMARY:🏐 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpignan Roussillo
  n V.b · ❌ 1-2 ❌ 0-2
-LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
-GEO:43.496297;3.710209
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
 DESCRIPTION:Coupe puis Challenge de France M18 féminin · Coupe de France 
  · tour 1 (triangulaire)\nÀ domicile\nAdversaires : Arago de Sete Volley-
  Ball\, Perpignan Roussillon V.b\nRésultat : défaite 1-2 contre Arago de 
  Sete Volley-Ball (21-25 25-17 5-15) \; défaite 0-2 contre Perpignan Rouss
- illon V.b (15-25 14-25)\nLieu : Halles des Sports (Gigean)\nAdresse : AVEN
- UE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,3.7
- 10209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
- 1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garby-v
- olley/
+ illon V.b (15-25 14-25)\nLieu : Halle Patrice Canayer (Gigean)\nAdresse : 
+ Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\
+ ,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?
+ api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/gar
+ by-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpignan Rouss
@@ -168,14 +168,14 @@ DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261128T160000
 DTEND;TZID=Europe/Paris:20261128T180000
 SUMMARY:🏐 🏠 Gigean vs Gignac · ✅ 3-2
-LOCATION:Halle des Sports (Gigean)\, AVENUE DE BEZIERS\, 34700 Gigean
-GEO:43.485693;3.700678
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
 DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ domicile\nGigean re
  çoit Gignac\nRésultat : victoire 3-2 contre Gignac (15-25 25-18 15-25 25
- -20 16-14)\nLieu : Halle des Sports (Gigean)\nAdresse : AVENUE DE BEZIERS\
- , 34700 Gigean\nWaze : https://waze.com/ul?ll=43.485693\,3.700678&navigate
- =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.485
- 693\,3.700678\nAppli : https://aucunlien34.github.io/garby-volley/
+ -20 16-14)\nLieu : Halle Patrice Canayer (Gigean)\nAdresse : Rue Paul Lang
+ evin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\,3.708543&nav
+ igate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=4
+ 3.494141\,3.708543\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Gigean vs Gignac · ✅ 3-2
@@ -208,15 +208,15 @@ DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T150000
 SUMMARY:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
-LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
-GEO:43.496297;3.710209
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
 DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
  nce · tour 3 (triangulaire)\nÀ domicile\nAdversaires : Narbonne Volley\,
-  U.s. Pontet Volley Avenir\nLieu : Halles des Sports (Gigean)\nAdresse : A
- VENUE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,
- 3.710209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
- pi=1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garb
- y-volley/
+  U.s. Pontet Volley Avenir\nLieu : Halle Patrice Canayer (Gigean)\nAdresse
+  : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.4941
+ 41\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/searc
+ h/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/
+ garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir

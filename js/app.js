@@ -1,7 +1,7 @@
 // Garby Volley — matchs, résultats, salles et agendas du volley de la famille
 import {
   esc, todayParis, addDays, fmtDateCourt, fmtDateLong, fmtMois, fmtHeure, saisonLabel,
-  salleAdresse, salleLien, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
+  salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
 const $ = s => document.querySelector(s);
@@ -75,7 +75,7 @@ window.addEventListener('appinstalled', () => { invite = null; if (D) afficher()
 function bandeauInstallation() {
   if (installee() || localStorage.getItem('installPlusTard') === todayParis().slice(0, 7)) return '';
   let corps;
-  if (plateforme === 'ios') corps = `Sur iPhone : touchez <b>Partager</b> <span aria-hidden="true">⬆️</span> en bas de Safari, puis <b>« Sur l'écran d'accueil »</b>.`;
+  if (plateforme === 'ios') corps = tutoIos();
   else if (invite) corps = `Ajoutez Garby Volley sur l'écran d'accueil, comme une vraie appli.<div class="boutons"><button class="btn plein" data-installer>📲 Installer l'appli</button></div>`;
   else if (plateforme === 'android') corps = `Dans Chrome : menu <b>⋮</b> › <b>« Ajouter à l'écran d'accueil »</b> (ou « Installer l'application »).`;
   else return '';
@@ -188,12 +188,57 @@ function vueSalles() {
       ${x.prochain ? `<div class="lieu">Prochain match : <b>${jourLibelle(x.prochain.date)}${x.prochain.heure ? ` à ${fmtHeure(x.prochain.heure)}` : ''}</b> · ${esc(D.equipes.get(x.prochain.equipe).court)} vs ${esc(adversaire(x.prochain))}</div>` : ''}
       ${boutonsSalle(x.s, x.lieu)}</article>`;
   };
+  setTimeout(chargerAnnuaire);
   return `<h2>Prochains déplacements</h2>${aVenir.map(carte).join('') || '<p class="note">Aucune salle à venir.</p>'}
-    ${passees.length ? `<details><summary>Salles des matchs passés (${passees.length})</summary>${passees.map(carte).join('')}</details>` : ''}`;
+    ${passees.length ? `<details><summary>Salles des matchs passés (${passees.length})</summary>${passees.map(carte).join('')}</details>` : ''}
+    <h2>Annuaire des gymnases</h2>
+    <p class="note">Salles des clubs FFVB et gymnases FSGT (volley34) : Aude, Gard, Hérault, Lozère, Pyrénées-Orientales.</p>
+    <div class="recherche"><input type="search" id="annu-q" placeholder="Ville, salle ou club…" value="${esc(filtreAnnu.q)}" autocomplete="off">
+      <select id="annu-dep" aria-label="Département"><option value="">Tous</option>${Object.entries(DEPS).map(([k, v]) => `<option value="${k}"${filtreAnnu.dep === k ? ' selected' : ''}>${k} · ${v}</option>`).join('')}</select></div>
+    <div id="annuaire"><p class="note">Chargement…</p></div>`;
 }
 
+// ---------- Annuaire des gymnases (chargé à la demande) ----------
+const DEPS = { 11: 'Aude', 30: 'Gard', 34: 'Hérault', 48: 'Lozère', 66: 'Pyrénées-Or.' };
+const filtreAnnu = { q: '', dep: '' };
+let annuaire = null;
+async function chargerAnnuaire() {
+  if (!annuaire) annuaire = await charger('data/gymnases.json').catch(() => []);
+  afficherAnnuaire();
+}
+function afficherAnnuaire() {
+  const el = $('#annuaire');
+  if (!el || !annuaire) return;
+  const mots = filtreAnnu.q.split(/\s+/).map(norm).filter(Boolean);
+  const res = annuaire.filter(g => (!filtreAnnu.dep || g.dep === filtreAnnu.dep)
+    && mots.every(m => norm([g.nom, g.ville, g.cp, g.adresse, ...(g.clubs || []), ...(g.autresNoms || [])].join(' ')).includes(m)));
+  const MAX = 40;
+  const carte = g => `<article class="carte"><div class="haut"><b>${esc(g.nom)}</b><span class="qui">${g.feds.map(f => `<span class="badge${f === 'FSGT' ? ' ext' : ''}">${f}</span>`).join('')}</span></div>
+    <div class="compet">${esc(salleAdresse(g))}${g.autresNoms?.length ? ` · aussi « ${esc(g.autresNoms.join(' », « '))} »` : ''}</div>
+    ${g.clubs?.length ? `<div class="lieu">🏐 ${esc(g.clubs.slice(0, 4).join(', '))}${g.clubs.length > 4 ? ` et ${g.clubs.length - 4} autre(s)` : ''}</div>` : ''}
+    ${boutonsSalle(g, g.nom)}</article>`;
+  el.innerHTML = `<p class="note">${res.length} gymnase${res.length > 1 ? 's' : ''}${res.length > MAX ? ` : les ${MAX} premiers sont affichés, précisez la recherche` : ''}</p>${res.slice(0, MAX).map(carte).join('')}`;
+}
+$('#vue').addEventListener('input', e => {
+  if (e.target.id === 'annu-q') { filtreAnnu.q = e.target.value; afficherAnnuaire(); }
+  if (e.target.id === 'annu-dep') { filtreAnnu.dep = e.target.value; afficherAnnuaire(); }
+});
+
 // ---------- Agendas ----------
-const plateforme = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(navigator.userAgent) ? 'android' : 'autre';
+// Plateforme (comme ASVG Créneaux) : un iPad récent se présente comme un Mac tactile
+const UA = navigator.userAgent || '';
+const IPAD = /iPad/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+const plateforme = /iPhone|iPod/.test(UA) || IPAD ? 'ios' : /Android/i.test(UA) ? 'android' : 'autre';
+const SAFARI = !/CriOS|FxiOS|EdgiOS|OPiOS/.test(UA);
+// Safari iOS : « Sur l'écran d'accueil » est caché derrière « En voir plus » dans le menu Partager
+function tutoIos() {
+  return `<ol class="tuto">
+    ${SAFARI ? '' : `<li>Ouvrez de préférence cette page dans <b>Safari</b> (dans Chrome, le bouton Partager est dans la barre d'adresse et les étapes sont les mêmes).</li>`}
+    <li>Touchez <b>Partager</b> <span class="icone-tuto" aria-hidden="true">⬆︎</span> (carré avec une flèche vers le haut ; selon la version d'iOS, il peut être dans le menu <b>•••</b>), ${IPAD ? 'en haut à droite' : 'en bas de l\'écran'}.</li>
+    <li>Sur la ligne de boutons ronds (Copier, Ajouter à Signets, Ajouter à la liste de lecture…), touchez le dernier : <b>« En voir plus »</b> <span class="icone-tuto" aria-hidden="true">⌄</span>.</li>
+    <li>Dans la liste qui s'affiche, choisissez <b>« Sur l'écran d'accueil »</b> <span class="icone-tuto" aria-hidden="true">⊞</span> (carré avec un +).</li>
+    <li>Touchez <b>« Ajouter »</b>.</li></ol>`;
+}
 function carteAgenda(fichier, titre, sousTitre, couleur) {
   const ios = `<a class="btn${plateforme === 'ios' ? ' plein' : ''}" href="${icsWebcal(fichier)}">📱 iPhone / iPad</a>`;
   const android = `<a class="btn${plateforme === 'android' ? ' plein' : ''}" href="${icsGoogle(fichier)}" target="_blank" rel="noopener">🤖 Android (Google Agenda)</a>`;

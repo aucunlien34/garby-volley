@@ -92,3 +92,12 @@ details summary { cursor: pointer; color: var(--bleu); font-size: .9rem; margin-
 .installer { border-left: 4px solid var(--bleu); }
 .installer .compet { color: var(--texte); margin-top: 4px; }
 .fermer { margin-left: auto; border: 0; background: none; color: var(--doux); font-size: 1rem; cursor: pointer; padding: 0 4px; }
+
+/* Annuaire des gymnases */
+.recherche { display: flex; gap: 8px; margin: 8px 0; }
+.recherche input, .recherche select { font: inherit; color: var(--texte); background: var(--carte); border: 1px solid var(--ligne); border-radius: 10px; padding: 8px 10px; }
+.recherche input { flex: 1; min-width: 0; }
+
+/* Tutoriel d'installation iOS */
+.tuto { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 6px; }
+.icone-tuto { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border: 1px solid var(--ligne); border-radius: 6px; background: var(--fond); color: var(--bleu); font-weight: 700; line-height: 1; vertical-align: middle; }
