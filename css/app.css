@@ -101,3 +101,4 @@ details summary { cursor: pointer; color: var(--bleu); font-size: .9rem; margin-
 /* Tutoriel d'installation iOS */
 .tuto { margin: 6px 0 0; padding-left: 22px; display: grid; gap: 6px; }
 .icone-tuto { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border: 1px solid var(--ligne); border-radius: 6px; background: var(--fond); color: var(--bleu); font-weight: 700; line-height: 1; vertical-align: middle; }
+.lien-maj{background:none;border:0;padding:4px 0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;opacity:.8}

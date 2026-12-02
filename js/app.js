@@ -4,6 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
+const VERSION = 5; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -81,7 +82,7 @@ function bandeauInstallation() {
   else return '';
   return `<aside class="carte installer"><div class="haut"><b>📲 Installer l'appli</b><button class="fermer" data-plus-tard aria-label="Plus tard">✕</button></div><div class="compet">${corps}</div></aside>`;
 }
-const piedDePage = () => `<p class="maj">Données volley34.fr (FSGT) et ffvbbeach.org (FFVB)${D.meta.derniereVerif ? `<br>vérifiées le ${fmtDateLong(D.meta.derniereVerif)}` : ''}</p>`;
+const piedDePage = () => `<p class="maj">Données volley34.fr (FSGT) et ffvbbeach.org (FFVB)${D.meta.derniereVerif ? `<br>vérifiées le ${fmtDateLong(D.meta.derniereVerif)}` : ''}<br><button class="lien-maj" data-maj>Version ${VERSION} · rechercher une mise à jour</button></p>`;
 
 // ---------- Matchs ----------
 function jourLibelle(d) {
@@ -137,6 +138,7 @@ $('#vue').addEventListener('click', e => {
   const c = e.target.closest('[data-copier]');
   if (c) copier(c.dataset.copier);
   if (e.target.closest('[data-installer]') && invite) { invite.prompt(); invite.userChoice.finally(() => { invite = null; afficher(); }); }
+  if (e.target.closest('[data-maj]')) majManuelle();
   if (e.target.closest('[data-plus-tard]')) { localStorage.setItem('installPlusTard', todayParis().slice(0, 7)); afficher(); }
 });
 
@@ -265,5 +267,30 @@ async function copier(texte) {
 let tToast;
 function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('vu'); clearTimeout(tToast); tToast = setTimeout(() => el.classList.remove('vu'), 1800); }
 
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+// ---------- Mises à jour sans réinstaller ----------
+// À chaque retour sur l'appli : recherche d'une nouvelle version (sw.js) et données rechargées si elles datent.
+// Nouvelle version installée → la page se recharge toute seule.
+let chargeA = Date.now();
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  const dejaControlee = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(reg => {
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+  });
+  let recharge = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!dejaControlee || recharge) return; // première installation : rien à recharger
+    recharge = true;
+    toast('Nouvelle version : mise à jour…');
+    setTimeout(() => location.reload(), 600);
+  });
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && Date.now() - chargeA > 30 * 60 * 1000) { chargeA = Date.now(); demarrer(); }
+});
+// bouton du pied de page : nouvelle version si elle existe, sinon simple rechargement
+async function majManuelle() {
+  toast('Recherche d’une mise à jour…');
+  try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch { /* hors ligne */ }
+  setTimeout(() => location.reload(), 800);
+}
 demarrer();
