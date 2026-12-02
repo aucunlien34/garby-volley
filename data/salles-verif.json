@@ -4,5 +4,59 @@
   "lat": 43.395586,
   "lon": 3.664962,
   "verification": "Absent de l'annuaire FFVB : complexe sportif du Lido localisé avec OpenStreetMap (bd Joliot-Curie)"
+ },
+ "V34-GIGEAN": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "0340040-halledessports": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "0340040-hallesdessports": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "34770-hdessports": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "34700-hdessports": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "34770-hdessportspatricecanayer": {
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
  }
 }

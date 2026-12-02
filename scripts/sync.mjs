@@ -4,7 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL, norm, cleanSpaces, parseNetDate, parisParts, todayParis, saisonCourante, saisonLabel, construireICS } from '../js/core.js';
+import { SITE_URL, norm, cleanSpaces, parseNetDate, parisParts, todayParis, saisonCourante, saisonLabel, construireICS, daysBetween } from '../js/core.js';
+import { construireAnnuaire } from './gymnases.mjs';
 import { decouvrir, chargerEquipe, geocoder } from './ffvb.mjs';
 import { VOLLEY34, resultatsVolley34 } from './volley34-resultats.mjs';
 
@@ -15,7 +16,7 @@ const readJson = (f, def) => { try { return JSON.parse(fs.readFileSync(f, 'utf8'
 const writeJson = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
 const writeIfChanged = (f, s) => { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== s) { fs.writeFileSync(f, s); return true; } return false; };
 
-const saison = Number(process.argv[2]) || saisonCourante();
+const saison = Number(process.argv.find(a => /^\d{4}$/.test(a))) || saisonCourante();
 const saisonFfvb = `${saison - 1}/${saison}`;
 const aujourdhui = todayParis();
 console.log(`Saison ${saisonLabel(saison)}`);
@@ -49,7 +50,7 @@ async function volley34() {
   if (v34) return v34;
   const gymnases = (await post('Gymnases.asmx/GetMapsMarker', '')).map(g => {
     const [lat, lon] = String(g.GPS || '').split('|').map(Number);
-    return { code: `V34-${g.GymnaseCode}`, nom: cleanSpaces(g.NomComplet), adresse: cleanSpaces(g.Adresse).replace(/,+$/, ''), cp: g.CP, ville: cleanSpaces(g.Ville), lat: lat || null, lon: lon || null, verification: 'Base des gymnases de volley34.fr' };
+    return { code: `V34-${g.GymnaseCode}`, nom: cleanSpaces(g.NomComplet), nomSimple: cleanSpaces(g.Nom), adresse: cleanSpaces(g.Adresse).replace(/,+$/, ''), cp: g.CP, ville: cleanSpaces(g.Ville), lat: lat || null, lon: lon || null, verification: 'Base des gymnases de volley34.fr' };
   });
   const events = [];
   for (let i = 0; i < 11; i++) {
@@ -136,6 +137,8 @@ for (const s of salles.values()) {
 writeIfChanged(fSalles, JSON.stringify([...salles.values()].sort((a, b) => a.code.localeCompare(b.code)), null, 1) + '\n');
 
 // ---------- Date de dernière modification de chaque match (DTSTAMP des agendas) ----------
+// lieu affiché : nom de salle corrigé à la main (data/salles-verif.json) s'il existe
+for (const m of matchs) { const c = verif[m.salle]; if (c?.nom) m.lieu = `${c.nom} (${c.ville || salles.get(m.salle)?.ville || ''})`; }
 const empreinte = m => JSON.stringify([m.date, m.heure, m.lieu, m.dom, m.ext, m.scores]);
 const ancien = new Map(avant.matchs.map(m => [`${m.equipe}|${m.code}`, m]));
 for (const m of matchs) {
@@ -157,10 +160,30 @@ for (const p of config.personnes) {
   writeIfChanged(path.join(ICS, `${p.id}.ics`), construireICS({ ...base, nom: `Volley · ${p.prenom}`, matchs: matchs.filter(m => p.equipes.includes(m.equipe)) }));
 }
 
+// ---------- Annuaire des gymnases (11, 30, 34, 48, 66) : une fois par semaine, ou avec --gymnases ----------
+const fGym = path.join(DATA, 'gymnases.json');
+let gymnasesMaj = readJson(path.join(DATA, 'meta.json'), {}).gymnasesMaj;
+if (!fs.existsSync(fGym) || !gymnasesMaj || daysBetween(gymnasesMaj, aujourdhui) >= 7 || process.argv.includes('--gymnases')) {
+  try {
+    pdfjs ||= (await import('pdfjs-dist/legacy/build/pdf.js')).default;
+    const fGeo = path.join(DATA, 'geocodage.json');
+    const geo = new Map(Object.entries(readJson(fGeo, {})));
+    const annuaire = await construireAnnuaire({ pdfjs, gymsV34: (await volley34()).gymnases, geo, corrections: verif });
+    writeIfChanged(fGeo, JSON.stringify(Object.fromEntries([...geo].sort(([a], [b]) => a.localeCompare(b))), null, 1) + '\n');
+    if (annuaire.length) {
+      writeIfChanged(fGym, JSON.stringify(annuaire, null, 1) + '\n');
+      gymnasesMaj = aujourdhui;
+      console.log(`Annuaire : ${annuaire.length} gymnases`);
+    }
+  } catch (e) {
+    console.warn(`Annuaire des gymnases indisponible, précédent conservé : ${e.message}`);
+  }
+}
+
 // ---------- Méta ----------
 const fMeta = path.join(DATA, 'meta.json');
 const meta = readJson(fMeta, {});
-Object.assign(meta, { saisonCourante: saison, derniereVerif: aujourdhui, site: SITE_URL });
+Object.assign(meta, { saisonCourante: saison, derniereVerif: aujourdhui, site: SITE_URL, gymnasesMaj });
 if (changeSaison || !meta.derniereMaj) meta.derniereMaj = aujourdhui;
 writeJson(fMeta, meta);
 console.log(`${matchs.length} matchs, ${salles.size} salles, ${Object.keys(resultats).length} équipes avec résultats.`);

@@ -1,0 +1,2027 @@
+[
+ {
+  "code": "11000-gduviguier",
+  "nom": "Gymnase du Viguier",
+  "adresse": "Rue Emile Alain",
+  "cp": "11000",
+  "ville": "Carcassonne",
+  "dep": "11",
+  "lat": 43.209914,
+  "lon": 2.332228,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Carcassonne Cite Volley-Ball"
+  ]
+ },
+ {
+  "code": "11400-gcoubertin",
+  "nom": "Gymnase Coubertin",
+  "adresse": "Avenue Maréchal Leclerc",
+  "cp": "11400",
+  "ville": "Castelnaudary",
+  "dep": "11",
+  "lat": 43.313503,
+  "lon": 1.945795,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Castelnaudary VB"
+  ]
+ },
+ {
+  "code": "11400-lemillenaire",
+  "nom": "Le Millénaire",
+  "adresse": "Rue Anatole France",
+  "cp": "11400",
+  "ville": "Castelnaudary",
+  "dep": "11",
+  "lat": 43.318291,
+  "lon": 1.966801,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Castelnaudary VB"
+  ]
+ },
+ {
+  "code": "11110-michelbarriere",
+  "nom": "Michel Barriere",
+  "adresse": "College des Mailheuls",
+  "cp": "11110",
+  "ville": "Coursan",
+  "dep": "11",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "M.j.c. Coursan"
+  ]
+ },
+ {
+  "code": "11590-sdujeudepaume",
+  "nom": "Salle du Jeu de Paume",
+  "adresse": "Avenue de Béziers",
+  "cp": "11590",
+  "ville": "Cuxac D'Aude",
+  "dep": "11",
+  "lat": 43.251634,
+  "lon": 3.003469,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Cuxac Ouveillan St Marcel Olympique Volley - Cosmo"
+  ],
+  "autresNoms": [
+   "Salle Jeu de Paume Cuxacd'Aude"
+  ]
+ },
+ {
+  "code": "11430-gdusablou",
+  "nom": "Gymnase du Sablou",
+  "adresse": "Rue du Sablou",
+  "cp": "11430",
+  "ville": "Gruissan",
+  "dep": "11",
+  "lat": 43.10459,
+  "lon": 3.086678,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley-Ball Gruissan"
+  ]
+ },
+ {
+  "code": "11430-glesablou",
+  "nom": "Gymnase le Sablou",
+  "adresse": "Rue des Ecoles",
+  "cp": "11430",
+  "ville": "Gruissan",
+  "dep": "11",
+  "lat": 43.105503,
+  "lon": 3.087569,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley-Ball Gruissan"
+  ]
+ },
+ {
+  "code": "11200-hauxsportslouistournie",
+  "nom": "Halle Aux Sports Louis Tournie",
+  "adresse": "Avenue Ferdinand Buisson",
+  "cp": "11200",
+  "ville": "Lezignan Corbieres",
+  "dep": "11",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Union Sportive Roubianaise"
+  ]
+ },
+ {
+  "code": "11100-gleonbuffet",
+  "nom": "Gymnase Leon Buffet",
+  "adresse": "Boulevard Marechal Foch",
+  "cp": "11100",
+  "ville": "Narbonne",
+  "dep": "11",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Narbonne Volley"
+  ]
+ },
+ {
+  "code": "11100-palaidutravail",
+  "nom": "Palais du Travail",
+  "adresse": "Boulevard Frederic Mistral",
+  "cp": "11100",
+  "ville": "Narbonne",
+  "dep": "11",
+  "lat": 43.187333,
+  "lon": 3.003306,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Narbonne Volley"
+  ]
+ },
+ {
+  "code": "11590-hauxsportsericwaechter",
+  "nom": "Halle Aux Sports Eric Waechter",
+  "adresse": "Prat du Noyer",
+  "cp": "11590",
+  "ville": "Ouveillan",
+  "dep": "11",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Cuxac Ouveillan St Marcel Olympique Volley - Cosmo"
+  ],
+  "autresNoms": [
+   "Halle Eric Waechter Ouveillan"
+  ]
+ },
+ {
+  "code": "11200-gmunicipal",
+  "nom": "Gymnase Municipal",
+  "adresse": "Avenue des Loisirs",
+  "cp": "11200",
+  "ville": "Roubia",
+  "dep": "11",
+  "lat": 43.246057,
+  "lon": 2.794862,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Union Sportive Roubianaise"
+  ]
+ },
+ {
+  "code": "30100-gdelaprairie",
+  "nom": "Gymnase de la Prairie",
+  "adresse": "177 Chemin des Sports",
+  "cp": "30100",
+  "ville": "Ales",
+  "dep": "30",
+  "lat": 44.119603,
+  "lon": 4.088748,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Ales Agglo Volley Ball"
+  ]
+ },
+ {
+  "code": "30100-hdessportdeclaviere",
+  "nom": "Halle des Sports de Claviere",
+  "adresse": "14, Avenue Vincent D'Indy",
+  "cp": "30100",
+  "ville": "Ales",
+  "dep": "30",
+  "lat": 44.134334,
+  "lon": 4.092885,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Ales Agglo Volley Ball"
+  ]
+ },
+ {
+  "code": "30300-gparisi",
+  "nom": "Gymnase Parisi",
+  "adresse": "13 Rue Jean Bouin",
+  "cp": "30300",
+  "ville": "Beaucaire",
+  "dep": "30",
+  "lat": 43.811321,
+  "lon": 4.624186,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Beaucaire Tarascon (le) Gres"
+  ]
+ },
+ {
+  "code": "30510-gdegenerac",
+  "nom": "Gymnase de Générac",
+  "adresse": "Route de Franquevaux (D197)",
+  "cp": "30510",
+  "ville": "Generac",
+  "dep": "30",
+  "lat": 43.717363,
+  "lon": 4.340585,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball Generac"
+  ]
+ },
+ {
+  "code": "30000-gdesoliviers",
+  "nom": "Gymnase des Oliviers",
+  "adresse": "34 Rue des Amoureux",
+  "cp": "30000",
+  "ville": "Nimes",
+  "dep": "30",
+  "lat": 43.835081,
+  "lon": 4.381762,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Nimes Volley-Ball"
+  ]
+ },
+ {
+  "code": "30000-lessut",
+  "nom": "Lessut",
+  "adresse": "",
+  "cp": "30000",
+  "ville": "Nimes",
+  "dep": "30",
+  "lat": 43.815696,
+  "lon": 4.330324,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley-Ball Arlesien"
+  ]
+ },
+ {
+  "code": "30900-ggastonlessut",
+  "nom": "Gymnase Gaston Lessut",
+  "adresse": "105 Rue de Mascard",
+  "cp": "30900",
+  "ville": "Nîmes",
+  "dep": "30",
+  "lat": 43.816081,
+  "lon": 4.329404,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Nimes Volley-Ball"
+  ]
+ },
+ {
+  "code": "30900-hdessportslfurnon",
+  "nom": "Halle des Sports. L.furnon",
+  "adresse": "827 Avenue Charles Ballet",
+  "cp": "30900",
+  "ville": "Nîmes",
+  "dep": "30",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Nimes Volley-Ball"
+  ]
+ },
+ {
+  "code": "30260-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "150 Avenue du Maréchal Juin",
+  "cp": "30260",
+  "ville": "Quissac",
+  "dep": "30",
+  "lat": 43.913026,
+  "lon": 3.994319,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34300-gcharrin",
+  "nom": "Gymnase Charrin",
+  "adresse": "4 Avenue Jean Moulin",
+  "cp": "34300",
+  "ville": "Agde",
+  "dep": "34",
+  "lat": 43.311708,
+  "lon": 3.483108,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Agde Volley Ball"
+  ]
+ },
+ {
+  "code": "34300-gphilippecharrin",
+  "nom": "Gymnase Philippe Charrin",
+  "adresse": "Complexe Sportif des 7 Fonts, Avenue Jean Moulin",
+  "cp": "34300",
+  "ville": "Agde",
+  "dep": "34",
+  "lat": 43.311708,
+  "lon": 3.483108,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Agde Volley Ball"
+  ]
+ },
+ {
+  "code": "34300-palaidessports",
+  "nom": "Palais des Sports",
+  "adresse": "Bld Jean Monnet",
+  "cp": "34300",
+  "ville": "Agde",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Agde Volley Ball"
+  ]
+ },
+ {
+  "code": "34160-gedmondecarrere",
+  "nom": "Gymnase Edmonde Carrere",
+  "adresse": "Avenue du Général Pamphile de Lacroix",
+  "cp": "34160",
+  "ville": "Beaulieu",
+  "dep": "34",
+  "lat": 43.72162349971802,
+  "lon": 4.02330908067232,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34600-renechar",
+  "nom": "Rene Char",
+  "adresse": "Boulevard Jean Moulin",
+  "cp": "34600",
+  "ville": "Bedarieux",
+  "dep": "34",
+  "lat": 43.613497,
+  "lon": 3.155559,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Bousquet Bedarieux V.b."
+  ],
+  "autresNoms": [
+   "Gymnase Rene Char"
+  ]
+ },
+ {
+  "code": "34500-glapresidente",
+  "nom": "Gymnase la Presidente",
+  "adresse": "Avenue Pierre de Coubertin",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.33774,
+  "lon": 3.201704,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Beziers Volley",
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ],
+  "autresNoms": [
+   "Gymnase de la Presidente"
+  ]
+ },
+ {
+  "code": "34500-glucieaubrac",
+  "nom": "Gymnase Lucie Aubrac",
+  "adresse": "4 Avenue Georges Clemenceau",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.3501,
+  "lon": 3.222265,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Beziers Volley"
+  ]
+ },
+ {
+  "code": "34500-hdufourachaux",
+  "nom": "Halle du Four A Chaux",
+  "adresse": "Rond Point Mireille Bessieres",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.34597,
+  "lon": 3.209017,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Beziers Volley"
+  ]
+ },
+ {
+  "code": "34500-ladeveze",
+  "nom": "La Deveze",
+  "adresse": "Bd Yves du Manoir",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.336188,
+  "lon": 3.249186,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ]
+ },
+ {
+  "code": "34500-lucieaubrac",
+  "nom": "Lucie Aubrac",
+  "adresse": "171 Av. Georges Clemenceau",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.351141,
+  "lon": 3.222626,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ]
+ },
+ {
+  "code": "34500-palaidessportsmediterranee",
+  "nom": "Palais des Sports Mediterranee",
+  "adresse": "Mazeran",
+  "cp": "34500",
+  "ville": "Beziers",
+  "dep": "34",
+  "lat": 43.363552,
+  "lon": 3.250034,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Beziers Volley"
+  ]
+ },
+ {
+  "code": "34500-palaidessportsbeziers",
+  "nom": "Palais des Sports Béziers",
+  "adresse": "Rue Suzanne Noël",
+  "cp": "34500",
+  "ville": "Béziers",
+  "dep": "34",
+  "lat": 43.363211,
+  "lon": 3.251212,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Beziers Volley",
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ],
+  "autresNoms": [
+   "Palais des Sports"
+  ]
+ },
+ {
+  "code": "34740-groupescolairejchirac",
+  "nom": "Groupe Scolaire J. Chirac",
+  "adresse": "135 Rue des Anemones",
+  "cp": "34740",
+  "ville": "Castelnau le Lez",
+  "dep": "34",
+  "lat": 43.629243,
+  "lon": 3.903492,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Acjcls Castelnauvienne"
+  ]
+ },
+ {
+  "code": "34170-smarieamelielefur",
+  "nom": "Salle Marie Amelie le Fur",
+  "adresse": "515 Av. de la Monnaie",
+  "cp": "34170",
+  "ville": "Castelnau le Lez",
+  "dep": "34",
+  "lat": 43.645512,
+  "lon": 3.916822,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Montpellier Castelnau Volley-Ball"
+  ]
+ },
+ {
+  "code": "34170-groupescolairejacqueschirac",
+  "nom": "Groupe Scolaire Jacques Chirac",
+  "adresse": "135 Rue des Anémones",
+  "cp": "34170",
+  "ville": "Castelnau-le-Lez",
+  "dep": "34",
+  "lat": 43.62908275388946,
+  "lon": 3.902948090129197,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34170-romainbarras",
+  "nom": "Romain Barras",
+  "adresse": "Pds Chaban Delmas, 515, Avenue de la Monnaie",
+  "cp": "34170",
+  "ville": "Castelnau-le-Lez",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Montpellier Castelnau Volley-Ball"
+  ]
+ },
+ {
+  "code": "34170-sromainbarras",
+  "nom": "Salle Romain Barras",
+  "adresse": "P. des Sports Chaban Delmas, 515 Avenue de la Monnaie",
+  "cp": "34170",
+  "ville": "Castelnau-le-Lez",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Montpellier Castelnau Volley-Ball"
+  ]
+ },
+ {
+  "code": "34160-gbabethbertaud",
+  "nom": "Gymnase Babeth Bertaud",
+  "adresse": "",
+  "cp": "34160",
+  "ville": "Castries",
+  "dep": "34",
+  "lat": 43.6800581,
+  "lon": 3.9881606,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34160-gbertaud",
+  "nom": "Gymnase Bertaud",
+  "adresse": "Route de Sommieres",
+  "cp": "34160",
+  "ville": "Castries",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Entente Castries Volley Ball"
+  ]
+ },
+ {
+  "code": "34830-gjoelabati",
+  "nom": "Gymnase Joël Abati",
+  "adresse": "Rue du Paraguay",
+  "cp": "34830",
+  "ville": "Clapiers",
+  "dep": "34",
+  "lat": 43.652355,
+  "lon": 3.889964,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34800-gn2",
+  "nom": "Gymnase N°2",
+  "adresse": "Centre Omnisport, Avenue Paul Valery",
+  "cp": "34800",
+  "ville": "Clermont L'Herault",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "VBC Clermontais"
+  ]
+ },
+ {
+  "code": "34660-svictorhugo",
+  "nom": "Salle Victor Hugo",
+  "adresse": "",
+  "cp": "34660",
+  "ville": "Cournonterral",
+  "dep": "34",
+  "lat": 43.554887,
+  "lon": 3.725062,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FFVB",
+   "FSGT"
+  ],
+  "clubs": [
+   "Cournon Volley-Ball"
+  ]
+ },
+ {
+  "code": "34190-complexesportifrieutord",
+  "nom": "Complexe Sportif Rieutord",
+  "adresse": "Avenue de Sumene",
+  "cp": "34190",
+  "ville": "Ganges",
+  "dep": "34",
+  "lat": 43.941763,
+  "lon": 3.709616,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Club Vallee de L'Herault"
+  ]
+ },
+ {
+  "code": "34770-hdessports",
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
+  "ville": "Gigean",
+  "dep": "34",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr",
+  "feds": [
+   "FFVB",
+   "FSGT"
+  ],
+  "clubs": [
+   "AS Volley Gigeanais"
+  ],
+  "autresNoms": [
+   "Halle des Sports",
+   "Halle des Sports Patrice Canayer"
+  ]
+ },
+ {
+  "code": "34150-gleriveral",
+  "nom": "Gymnase le Riveral",
+  "adresse": "Avenue du Mas Salat",
+  "cp": "34150",
+  "ville": "Gignac",
+  "dep": "34",
+  "lat": 43.656116,
+  "lon": 3.546478,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT",
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball de Gignac"
+  ]
+ },
+ {
+  "code": "34150-hdesportsgillesfermaud",
+  "nom": "Halle de Sports Gilles Fermaud",
+  "adresse": "Avenue Arnaud Beltrame",
+  "cp": "34150",
+  "ville": "Gignac",
+  "dep": "34",
+  "lat": 43.647712,
+  "lon": 3.542423,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball de Gignac"
+  ]
+ },
+ {
+  "code": "34150-hdessportsgillesfermau",
+  "nom": "Halle des Sports Gilles Fermau",
+  "adresse": "243 Avenue Arnaud Beltrame",
+  "cp": "34150",
+  "ville": "Gignac",
+  "dep": "34",
+  "lat": 43.647712,
+  "lon": 3.542423,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball de Gignac"
+  ]
+ },
+ {
+  "code": "34150-hgillesfermaud",
+  "nom": "Halle Gilles Fermaud",
+  "adresse": "243 Avenue Arnaud Beltrame Gymnase du Lycée S. Veil",
+  "cp": "34150",
+  "ville": "Gignac",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball de Gignac"
+  ]
+ },
+ {
+  "code": "34280-palaidessports",
+  "nom": "Palais des Sports",
+  "adresse": "100 Avenue du Bois Couchant",
+  "cp": "34280",
+  "ville": "La Grande Motte",
+  "dep": "34",
+  "lat": 43.563673,
+  "lon": 4.071038,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34970-brigittegeiler",
+  "nom": "Brigitte Geiler",
+  "adresse": "Chemin des Jardins de Maguelon, Quartier Maurin",
+  "cp": "34970",
+  "ville": "Lattes",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Mhscvb Academy Lattes"
+  ]
+ },
+ {
+  "code": "34970-gbrigittegeilersafer",
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "Chemin des Jardins de Maguelon",
+  "cp": "34970",
+  "ville": "Lattes",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Mhscvb Academy Lattes"
+  ]
+ },
+ {
+  "code": "34970-palaidessports",
+  "nom": "Palais des Sports",
+  "adresse": "Avenue du Cap, Quartier Boirargues",
+  "cp": "34970",
+  "ville": "Lattes",
+  "dep": "34",
+  "lat": 43.569788,
+  "lon": 3.899913,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Mhscvb Academy Lattes"
+  ]
+ },
+ {
+  "code": "34970-palaidessportsboirargues",
+  "nom": "Palais des Sports Boirargues",
+  "adresse": "13 Rue du Merlot",
+  "cp": "34970",
+  "ville": "Lattes",
+  "dep": "34",
+  "lat": 43.58962691620008,
+  "lon": 3.9195008663032334,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FFVB",
+   "FSGT"
+  ],
+  "clubs": [
+   "Mhscvb Academy Lattes"
+  ],
+  "autresNoms": [
+   "Palais des Sports de Boirargues"
+  ]
+ },
+ {
+  "code": "34360-robertcombes",
+  "nom": "Robert Combes",
+  "adresse": "Chemin du Stade",
+  "cp": "34360",
+  "ville": "Le Bousquet D Orb",
+  "dep": "34",
+  "lat": 43.694634,
+  "lon": 3.166359,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Bousquet Bedarieux V.b."
+  ]
+ },
+ {
+  "code": "34920-gjeanmoulin",
+  "nom": "Gymnase Jean Moulin",
+  "adresse": "Rue Jean Moulin",
+  "cp": "34920",
+  "ville": "Le Cres",
+  "dep": "34",
+  "lat": 43.648319,
+  "lon": 3.94162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Le Cres Volley-Ball"
+  ]
+ },
+ {
+  "code": "34920-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "Collége de la Voie Domitienne",
+  "cp": "34920",
+  "ville": "Le Cres",
+  "dep": "34",
+  "lat": 43.648071,
+  "lon": 3.930808,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Le Cres Volley-Ball"
+  ]
+ },
+ {
+  "code": "34140-collegeolympedegouges",
+  "nom": "Collège Olympe de Gouges",
+  "adresse": "100 Allée Raimond Roger Trencavel",
+  "cp": "34140",
+  "ville": "Loupian",
+  "dep": "34",
+  "lat": 43.447656961582176,
+  "lon": 3.607803748689431,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34400-hdessportspierredecoubertin",
+  "nom": "Halle des Sports Pierre de Coubertin",
+  "adresse": "76 Avenue Victor Hugo",
+  "cp": "34400",
+  "ville": "Lunel Viel",
+  "dep": "34",
+  "lat": 43.678022,
+  "lon": 4.096068,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34370-hauxsportdemaraussan",
+  "nom": "Halle Aux Sports de Maraussan",
+  "adresse": "3 Rue de Revel",
+  "cp": "34370",
+  "ville": "Maraussan",
+  "dep": "34",
+  "lat": 43.371423,
+  "lon": 3.151575,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ]
+ },
+ {
+  "code": "34370-hdessportsmaraussan",
+  "nom": "Halle des Sports Maraussan",
+  "adresse": "Rue de Revel",
+  "cp": "34370",
+  "ville": "Maraussan",
+  "dep": "34",
+  "lat": 43.371423,
+  "lon": 3.151575,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Gazelec Beziers Maraussan Volley-Ball"
+  ]
+ },
+ {
+  "code": "34340-gboudou",
+  "nom": "Gymnase Boudou",
+  "adresse": "D32e8 - Route de Florensac",
+  "cp": "34340",
+  "ville": "Marseillan",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Club Marseillanais"
+  ]
+ },
+ {
+  "code": "34130-collegedeletangdelor",
+  "nom": "College de L'Etang de L'Or",
+  "adresse": "",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "dep": "34",
+  "lat": 43.612093,
+  "lon": 4.007812,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "AS.sp. V.b Mauguio"
+  ]
+ },
+ {
+  "code": "34130-gdeletangdelor",
+  "nom": "Gymnase de L'Etang de L'Or",
+  "adresse": "Rue Alexandre Dumas",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "dep": "34",
+  "lat": 43.611268,
+  "lon": 4.008909,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "AS.sp. V.b Mauguio"
+  ]
+ },
+ {
+  "code": "34130-gjeanpaulbeugnot",
+  "nom": "Gymnase Jean Paul Beugnot",
+  "adresse": "Avenue du Souvenir Francais",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "dep": "34",
+  "lat": 43.623017,
+  "lon": 4.006344,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "AS.sp. V.b Mauguio",
+   "Ugs Mhsc VB - Mauguio"
+  ],
+  "autresNoms": [
+   "Salle Jean Paul Beugnot"
+  ]
+ },
+ {
+  "code": "34200-grigal",
+  "nom": "Gymnase Rigal",
+  "adresse": "Rue Edouard Juliette Massal,",
+  "cp": "34200",
+  "ville": "Meze",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Ugs Thau Volley-Ball"
+  ]
+ },
+ {
+  "code": "34140-gerardrigal",
+  "nom": "Gerard Rigal",
+  "adresse": "Rue Juliette et Edouard Massal",
+  "cp": "34140",
+  "ville": "Mèze",
+  "dep": "34",
+  "lat": 43.425347,
+  "lon": 3.600333,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "AS Volley Gigeanais",
+   "Volley Olympique Mezois"
+  ],
+  "autresNoms": [
+   "Gymnase Gerard Rigal"
+  ]
+ },
+ {
+  "code": "34140-sbernardjeu",
+  "nom": "Salle Bernard Jeu",
+  "adresse": "18 Rue de la Mediterranée",
+  "cp": "34140",
+  "ville": "Mèze",
+  "dep": "34",
+  "lat": 43.420224,
+  "lon": 3.600919,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Olympique Mezois"
+  ]
+ },
+ {
+  "code": "34090-csumotterougemontp",
+  "nom": "Csu Motte Rouge Montp",
+  "adresse": "532 Av. du Pr Emile Jeanbrau",
+  "cp": "34090",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "ASC Universite Montpellier 2 V.b."
+  ]
+ },
+ {
+  "code": "34070-galaincolas",
+  "nom": "Gymnase Alain Colas",
+  "adresse": "222 Rue de L",
+  "cp": "34070",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.609406,
+  "lon": 3.866957,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Asljcroix Argent Montpellier"
+  ]
+ },
+ {
+  "code": "34000-gcazaban",
+  "nom": "Gymnase Cazaban",
+  "adresse": "Creps de Montpellier",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.625146,
+  "lon": 3.867153,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Centre National de Volley-Ball Masculin"
+  ]
+ },
+ {
+  "code": "34000-gdolympie",
+  "nom": "Gymnase D'Olympie",
+  "adresse": "Avenue Jacques-Cartier",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.60702,
+  "lon": 3.893612,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34000-gdesarts",
+  "nom": "Gymnase des Arts",
+  "adresse": "36 Rue de la Cavalerie",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.618012,
+  "lon": 3.88235,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Asbam Montpellier"
+  ]
+ },
+ {
+  "code": "34070-gfrancoisrabelais",
+  "nom": "Gymnase François Rabelais",
+  "adresse": "Rue de Malbosc",
+  "cp": "34070",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.624831,
+  "lon": 3.834872,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34000-ggambardella",
+  "nom": "Gymnase Gambardella",
+  "adresse": "4, Rue Bourrely",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.602479,
+  "lon": 3.869872,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Asbam Montpellier",
+   "Asljcroix Argent Montpellier"
+  ]
+ },
+ {
+  "code": "34000-ggeorgesfreche",
+  "nom": "Gymnase Georges Freche",
+  "adresse": "245 Rue le Titien",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.603949,
+  "lon": 3.912174,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT",
+   "FFVB"
+  ],
+  "clubs": [
+   "Ibm Montpellier"
+  ]
+ },
+ {
+  "code": "34070-gjeanramel",
+  "nom": "Gymnase Jean Ramel",
+  "adresse": "Rue José-Maria de Hérédia",
+  "cp": "34070",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.605578,
+  "lon": 3.856689,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34000-glehetet",
+  "nom": "Gymnase le Hetet",
+  "adresse": "Complexe Léon Cazals, Route de Vauguières",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.605678,
+  "lon": 3.906154,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Mhscvb Academy Lattes"
+  ]
+ },
+ {
+  "code": "34000-glesarts",
+  "nom": "Gymnase les Arts",
+  "adresse": "",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.617923,
+  "lon": 3.882572,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Asbam Montpellier"
+  ]
+ },
+ {
+  "code": "34000-gmichelineostermeyer",
+  "nom": "Gymnase Micheline Ostermeyer",
+  "adresse": "Complexe Sportif Alain Delylle - Rue Lde la Sorbes",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.614099,
+  "lon": 3.850148,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34000-hjshaw",
+  "nom": "Halle J Shaw",
+  "adresse": "2 Avenue Charles Flahault",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.619568,
+  "lon": 3.866245,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Centre National de Volley-Ball Masculin"
+  ]
+ },
+ {
+  "code": "34000-mireillebessiere",
+  "nom": "Mireille Bessiere",
+  "adresse": "175, Rue Edouard Villalonga, Quartier Millenaire",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.612054,
+  "lon": 3.908288,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Montpellier Castelnau Volley-Ball"
+  ]
+ },
+ {
+  "code": "34000-xxx",
+  "nom": "Xxx",
+  "adresse": "",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Club Volley Detente Herault"
+  ]
+ },
+ {
+  "code": "34570-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "Avenue de L'Europe",
+  "cp": "34570",
+  "ville": "Pignan",
+  "dep": "34",
+  "lat": 43.580366,
+  "lon": 3.761414,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34980-gsaumade",
+  "nom": "Gymnase Saumade",
+  "adresse": "",
+  "cp": "34980",
+  "ville": "Saint Clément de Riviere",
+  "dep": "34",
+  "lat": 43.712548,
+  "lon": 3.833447,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
+  "code": "34980-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "Allée des Verries",
+  "cp": "34980",
+  "ville": "Saint Gely du Fesc",
+  "dep": "34",
+  "lat": 43.679813,
+  "lon": 3.809165,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
+  "code": "34980-hdessportsverries",
+  "nom": "Halle des Sports Verries",
+  "adresse": "",
+  "cp": "34980",
+  "ville": "Saint Gely du Fesc",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
+  "code": "34980-larompude",
+  "nom": "La Rompude",
+  "adresse": "301 Rue de la Rompude",
+  "cp": "34980",
+  "ville": "Saint Gély du Fesc",
+  "dep": "34",
+  "lat": 43.693915,
+  "lon": 3.800632,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
+  "code": "34200-gdulido",
+  "nom": "Gymnase du Lido",
+  "adresse": "Rue du Dauphine",
+  "cp": "34200",
+  "ville": "Sete",
+  "dep": "34",
+  "lat": 43.396148,
+  "lon": 3.664979,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Arago de Sete Volley-Ball",
+   "Sete Volley-Ball Club"
+  ]
+ },
+ {
+  "code": "34200-gferrari",
+  "nom": "Gymnase Ferrari",
+  "adresse": "2 Rue Baudin",
+  "cp": "34200",
+  "ville": "Sete",
+  "dep": "34",
+  "lat": 43.409352,
+  "lon": 3.699162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Sete Volley-Ball Club",
+   "Ugs Thau Volley-Ball"
+  ],
+  "autresNoms": [
+   "Gymnase Vincent Ferrari"
+  ]
+ },
+ {
+  "code": "34200-hdessportslouismarty",
+  "nom": "Halle des Sports Louis Marty",
+  "adresse": "Rue des Gerfauts",
+  "cp": "34200",
+  "ville": "Sete",
+  "dep": "34",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Arago de Sete Volley-Ball"
+  ],
+  "autresNoms": [
+   "Gymnase Maurice Vié",
+   "Louis Marty",
+   "Maurice Vie"
+  ]
+ },
+ {
+  "code": "34200-mauriceviesete",
+  "nom": "Maurice Vié - Sete",
+  "adresse": "Rue Maurice Clavel",
+  "cp": "34200",
+  "ville": "Sete",
+  "dep": "34",
+  "lat": 43.403531,
+  "lon": 3.698509,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Arago de Sete Volley-Ball"
+  ],
+  "autresNoms": [
+   "Maurice Clavel"
+  ]
+ },
+ {
+  "code": "34680-ccrstgeorges",
+  "nom": "Ccr St Georges",
+  "adresse": "Route de Laverune",
+  "cp": "34680",
+  "ville": "St Georges D'Orques",
+  "dep": "34",
+  "lat": 43.605335,
+  "lon": 3.785411,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34270-hdessportsleschampsnoirs",
+  "nom": "Halle des Sports - les Champs Noirs",
+  "adresse": "",
+  "cp": "34270",
+  "ville": "St Mathieu de Tréviers",
+  "dep": "34",
+  "lat": 43.762333,
+  "lon": 3.860752,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34980-saumade",
+  "nom": "Saumade",
+  "adresse": "670 Av. de Saint-Sauveur,",
+  "cp": "34980",
+  "ville": "St-Clément-de-Rivière",
+  "dep": "34",
+  "lat": 43.711165,
+  "lon": 3.833425,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
+  "code": "34570-spolyvalente",
+  "nom": "Salle Polyvalente",
+  "adresse": "",
+  "cp": "34570",
+  "ville": "Vailhauquès",
+  "dep": "34",
+  "lat": 43.669099,
+  "lon": 3.717802,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34740-gymjacqueschiracvendargues",
+  "nom": "Gym Jacques Chirac Vendargues",
+  "adresse": "Rue de la Cave Cooperative",
+  "cp": "34740",
+  "ville": "Vendargues",
+  "dep": "34",
+  "lat": 43.6540423,
+  "lon": 3.9718141,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FFVB",
+   "FSGT"
+  ],
+  "clubs": [
+   "Entente Castries Volley Ball"
+  ],
+  "autresNoms": [
+   "Gymnase Jacques Chirac"
+  ]
+ },
+ {
+  "code": "34350-gfrancoisegiroud",
+  "nom": "Gymnase Francoise Giroud",
+  "adresse": "",
+  "cp": "34350",
+  "ville": "Vendres",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley-Club Vendrois"
+  ]
+ },
+ {
+  "code": "34450-gymmunicipalvbernado",
+  "nom": "Gym Municipal V. Bernado",
+  "adresse": "4 Avenue Pierre Castel",
+  "cp": "34450",
+  "ville": "Vias",
+  "dep": "34",
+  "lat": 43.312306,
+  "lon": 3.407958,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Vias Volley-Ball"
+  ]
+ },
+ {
+  "code": "34750-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "Allée du Collège",
+  "cp": "34750",
+  "ville": "Villeneuve Lès Maguelone",
+  "dep": "34",
+  "lat": 43.534621,
+  "lon": 3.852532,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "34560-gmunicipal",
+  "nom": "Gymnase Municipal",
+  "adresse": "115 Route de Montagnac",
+  "cp": "34560",
+  "ville": "Villeveyrac",
+  "dep": "34",
+  "lat": 43.4994022,
+  "lon": 3.5979801,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
+ },
+ {
+  "code": "48000-gpiencourt",
+  "nom": "Gymnase Piencourt",
+  "adresse": "2 Rue du Pré Claux",
+  "cp": "48000",
+  "ville": "Mende",
+  "dep": "48",
+  "lat": 44.518639,
+  "lon": 3.502703,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Mende Lozere Volley-Ball"
+  ]
+ },
+ {
+  "code": "66760-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "Av. des Guinguettes",
+  "cp": "66760",
+  "ville": "Bourg Madame",
+  "dep": "66",
+  "lat": 42.433445,
+  "lon": 1.954149,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Association Bourg-Madame Cerdagne Volleyball"
+  ]
+ },
+ {
+  "code": "66330-hdessports",
+  "nom": "Halle des Sports",
+  "adresse": "3 Avenue du Roussillon",
+  "cp": "66330",
+  "ville": "Cabestany",
+  "dep": "66",
+  "lat": 42.677427,
+  "lon": 2.941642,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Cabestany Olympique Culturel Volleyball"
+  ]
+ },
+ {
+  "code": "66140-gerictabarly",
+  "nom": "Gymnase Éric Tabarly",
+  "adresse": "9 Voie Florence Arthaud",
+  "cp": "66140",
+  "ville": "Canet en Roussillon",
+  "dep": "66",
+  "lat": 42.703727,
+  "lon": 3.026975,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Canet 66 Volley-Ball"
+  ]
+ },
+ {
+  "code": "66400-lestilleuls",
+  "nom": "Les Tilleuls",
+  "adresse": "Avenue des Tilleuls",
+  "cp": "66400",
+  "ville": "Ceret",
+  "dep": "66",
+  "lat": 42.485053,
+  "lon": 2.751531,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Vallespir Volley"
+  ]
+ },
+ {
+  "code": "66530-spolyvalente",
+  "nom": "Salle Polyvalente",
+  "adresse": "Rue des Sports",
+  "cp": "66530",
+  "ville": "Claira",
+  "dep": "66",
+  "lat": 42.76199,
+  "lon": 2.953476,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Claira Salanque Volley-Ball"
+  ]
+ },
+ {
+  "code": "66130-gducollege",
+  "nom": "Gymnase du College",
+  "adresse": "Rue du College",
+  "cp": "66130",
+  "ville": "Ille sur Têt",
+  "dep": "66",
+  "lat": 42.66807,
+  "lon": 2.617308,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Fj Ille sur Tet"
+  ]
+ },
+ {
+  "code": "66100-g",
+  "nom": "Gymnase",
+  "adresse": "",
+  "cp": "66100",
+  "ville": "Perpignan",
+  "dep": "66",
+  "lat": 42.677427,
+  "lon": 2.941642,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Club Evenementiel"
+  ]
+ },
+ {
+  "code": "66000-galsina",
+  "nom": "Gymnase Alsina",
+  "adresse": "20 Avenue du President Doumer",
+  "cp": "66000",
+  "ville": "Perpignan",
+  "dep": "66",
+  "lat": 42.693629,
+  "lon": 2.885336,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Perpignan Roussillon V.b"
+  ]
+ },
+ {
+  "code": "66000-gmarcelpagnol",
+  "nom": "Gymnase Marcel Pagnol",
+  "adresse": "7 Chemin du Sacre Coeur",
+  "cp": "66000",
+  "ville": "Perpignan",
+  "dep": "66",
+  "lat": 42.712565,
+  "lon": 2.884381,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Perpignan Roussillon V.b"
+  ]
+ },
+ {
+  "code": "66000-gpagnol",
+  "nom": "Gymnase Pagnol",
+  "adresse": "Chemin du Sacré Coeur",
+  "cp": "66000",
+  "ville": "Perpignan",
+  "dep": "66",
+  "lat": 42.714264,
+  "lon": 2.882997,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Perpignan Roussillon V.b"
+  ]
+ },
+ {
+  "code": "66750-golibo",
+  "nom": "Gymnase Olibo",
+  "adresse": "Avenue Georges Pompidou",
+  "cp": "66750",
+  "ville": "Saint Cyprien",
+  "dep": "66",
+  "lat": 42.623244,
+  "lon": 3.00875,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Cyprien Volley-Ball"
+  ]
+ },
+ {
+  "code": "66240-hfrisonroche",
+  "nom": "Halle Frison Roche",
+  "adresse": "Place de la Mediteranee",
+  "cp": "66240",
+  "ville": "Saint Esteve",
+  "dep": "66",
+  "lat": 42.71534,
+  "lon": 2.838265,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball St Esteve"
+  ]
+ },
+ {
+  "code": "66750-gguyrichet",
+  "nom": "Gymnase Guy Richet",
+  "adresse": "Rue Georges Bernanos",
+  "cp": "66750",
+  "ville": "Saint-Cyprien",
+  "dep": "66",
+  "lat": 42.6263,
+  "lon": 3.027669,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Cyprien Volley-Ball"
+  ]
+ },
+ {
+  "code": "66240-gjosecalle",
+  "nom": "Gymnase José Calle",
+  "adresse": "Rue de la Moselle",
+  "cp": "66240",
+  "ville": "St Esteve",
+  "dep": "66",
+  "lat": 42.707927,
+  "lon": 2.838576,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Volley Ball St Esteve"
+  ]
+ },
+ {
+  "code": "66350-gducollegefmitterand",
+  "nom": "Gymnase du College F.mitterand",
+  "adresse": "Allée de Barcelone",
+  "cp": "66350",
+  "ville": "Toulouges",
+  "dep": "66",
+  "lat": 42.664421,
+  "lon": 2.840446,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "US Athletique Toulougienne"
+  ]
+ },
+ {
+  "code": "66320-gducanigou",
+  "nom": "Gymnase du Canigou",
+  "adresse": "Cami de Conillac",
+  "cp": "66320",
+  "ville": "Vinça",
+  "dep": "66",
+  "lat": 42.650791,
+  "lon": 2.537838,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Vinca Volley-Ball"
+  ]
+ }
+]

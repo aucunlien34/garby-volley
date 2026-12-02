@@ -11,23 +11,23 @@
  },
  {
   "code": "0340040-halledessports",
-  "nom": "Halle des Sports",
-  "adresse": "AVENUE DE BEZIERS",
-  "cp": "34700",
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
+  "cp": "34770",
   "ville": "Gigean",
-  "lat": 43.485693,
-  "lon": 3.700678,
-  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
  },
  {
   "code": "0340040-hallesdessports",
-  "nom": "Halles des Sports",
-  "adresse": "AVENUE DE BEZIERS",
+  "nom": "Halle Patrice Canayer",
+  "adresse": "Rue Paul Langevin",
   "cp": "34770",
   "ville": "Gigean",
-  "lat": 43.496297,
-  "lon": 3.710209,
-  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
  },
  {
   "code": "0343330-louismarty",
@@ -152,6 +152,7 @@
  {
   "code": "V34-CLAPIERS",
   "nom": "Gymnase Joël ABATI (Clapiers)",
+  "nomSimple": "Gymnase Joël ABATI",
   "adresse": "Rue du Paraguay",
   "cp": "34830",
   "ville": "Clapiers",
@@ -161,17 +162,19 @@
  },
  {
   "code": "V34-GIGEAN",
-  "nom": "Halle des Sports Patrice CANAYER (Gigean)",
-  "adresse": "Avenue de Béziers",
+  "nom": "Halle Patrice Canayer",
+  "nomSimple": "Halle des Sports Patrice CANAYER",
+  "adresse": "Rue Paul Langevin",
   "cp": "34770",
   "ville": "Gigean",
   "lat": 43.494141,
   "lon": 3.708543,
-  "verification": "Base des gymnases de volley34.fr"
+  "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
  },
  {
   "code": "V34-MTP_RABELAIS",
   "nom": "Gymnase François RABELAIS (Alco)",
+  "nomSimple": "Gymnase François RABELAIS",
   "adresse": "Rue de Malbosc",
   "cp": "34070",
   "ville": "Montpellier",
@@ -182,6 +185,7 @@
  {
   "code": "V34-QUISSAC",
   "nom": "Halle des Sports (Quissac)",
+  "nomSimple": "Halle des Sports",
   "adresse": "150 avenue du Maréchal Juin",
   "cp": "30260",
   "ville": "Quissac",
@@ -192,6 +196,7 @@
  {
   "code": "V34-V2M_HALLES_SPORTS",
   "nom": "Halle des sports (Villeneuve lès Maguelone)",
+  "nomSimple": "Halle des sports",
   "adresse": "Allée du Collège",
   "cp": "34750",
   "ville": "Villeneuve lès Maguelone",
@@ -202,6 +207,7 @@
  {
   "code": "V34-VAILHAUQUES_SALLE_POLYV",
   "nom": "Salle Polyvalente (Vailhauquès)",
+  "nomSimple": "Salle Polyvalente",
   "adresse": "",
   "cp": "34570",
   "ville": "Vailhauquès",

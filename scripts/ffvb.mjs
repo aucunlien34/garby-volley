@@ -66,8 +66,19 @@ export async function decouvrir(eq, saisonFfvb) {
 }
 
 // ---------- Annuaire des clubs (PDF) : salles et adresses ----------
-async function sallesClubs(codent, poule, pdfjs) {
-  const r = await http(`${BASE}/adressier/adressier_pdf.php`, `codent=${codent}&adr_poule%5B%5D=${poule}`);
+const sallesClubs = (codent, poule, pdfjs) => lireAdressier(`codent=${codent}&adr_poule%5B%5D=${poule}`, pdfjs);
+
+// Annuaire complet d'une entité (toutes ses poules) : Map n° club → salles (avec .club = nom du club)
+export async function annuaireEntite(codent, pdfjs) {
+  const f = await texte(`${BASE}/adressier/adressier.php?codent=${codent}`);
+  const poules = [...f.matchAll(/NAME='adr_poule\[\]' value='([^']+)'/g)].map(m => m[1]);
+  if (!poules.length) return new Map();
+  return lireAdressier(`codent=${codent}&${poules.map(p => `adr_poule%5B%5D=${encodeURIComponent(p)}`).join('&')}`, pdfjs);
+}
+
+// Seules les salles sont extraites : les coordonnées des dirigeants (téléphones, mails) sont ignorées
+async function lireAdressier(body, pdfjs) {
+  const r = await http(`${BASE}/adressier/adressier_pdf.php`, body);
   const doc = await pdfjs.getDocument({ data: new Uint8Array(await r.arrayBuffer()), verbosity: 0 }).promise;
   const clubs = new Map();
   for (let p = 1; p <= doc.numPages; p++) {
@@ -76,6 +87,8 @@ async function sallesClubs(codent, poule, pdfjs) {
     const entetes = items.filter(i => /^\d+ - \d{7}$/.test(i.s)).sort((a, b) => b.y - a.y);
     entetes.forEach((h, k) => {
       const no = h.s.split(' - ')[1];
+      // nom du club : même ligne que l'en-tête « 1 - 0660019 », au centre de la page
+      const nomClub = items.find(i => Math.abs(i.y - h.y) < 3 && i.x > 100 && i.x < 480 && !/^(Ligue|Comit)/i.test(i.s))?.s || '';
       const bas = k + 1 < entetes.length ? entetes[k + 1].y + 2 : -1;
       const zone = items.filter(i => i.y <= h.y + 2 && i.y > bas);
       const salles = [];
@@ -94,7 +107,8 @@ async function sallesClubs(codent, poule, pdfjs) {
           if (m) salles.push({ nom: nom.s, adresse: m[1], cp: m[2], ville: m[3] });
         }
       }
-      clubs.set(no, salles);
+      salles.club = nomClub;
+      if (!clubs.has(no) || salles.length > clubs.get(no).length) clubs.set(no, salles);
     });
   }
   return clubs;
@@ -107,7 +121,7 @@ function salleDepuisLignes(lignes) {
   return { nom: lignes[0], adresse: lignes.slice(1, iCp).join(', '), cp, ville };
 }
 // « HALLES DES SPORTS » = « HALLE DES SPORTS », « GYMNASE N°2 » = « GYMNASE N 2 »…
-const cleSalle = s => norm(s).replace(/s(?=des|du|de)/g, '').replace(/gymnase|salle|halle|palais/g, m => m[0]);
+export const cleSalle = s => norm(s).replace(/s(?=des|du|de)/g, '').replace(/gymnase|salle|halle|palais/g, m => m[0]);
 const memeSalle = (a, b) => cleSalle(a) === cleSalle(b);
 const salleProche = (a, b) => cleSalle(a).includes(cleSalle(b)) || cleSalle(b).includes(cleSalle(a));
 

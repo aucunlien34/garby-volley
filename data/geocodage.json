@@ -1,0 +1,680 @@
+{
+ "11000-gduviguier": {
+  "adresse": "Rue Emile Alain",
+  "lat": 43.209914,
+  "lon": 2.332228,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11100-gleonbuffet": {
+  "adresse": "Boulevard Marechal Foch",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "11100-palaidutravail": {
+  "adresse": "Boulevard Frederic Mistral",
+  "lat": 43.187333,
+  "lon": 3.003306,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11110-michelbarriere": {
+  "adresse": "College des Mailheuls",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "11200-gmunicipal": {
+  "adresse": "Avenue des Loisirs",
+  "lat": 43.246057,
+  "lon": 2.794862,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11200-hauxsportslouistournie": {
+  "adresse": "Avenue Ferdinand Buisson",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "11400-gcoubertin": {
+  "adresse": "Avenue Maréchal Leclerc",
+  "lat": 43.313503,
+  "lon": 1.945795,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11400-lemillenaire": {
+  "adresse": "Rue Anatole France",
+  "lat": 43.318291,
+  "lon": 1.966801,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11430-gdusablou": {
+  "adresse": "Rue du Sablou",
+  "lat": 43.10459,
+  "lon": 3.086678,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11430-glesablou": {
+  "adresse": "Rue des Ecoles",
+  "lat": 43.105503,
+  "lon": 3.087569,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11590-hauxsportsericwaechter": {
+  "adresse": "Prat du Noyer",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "11590-hericwaechterouveillan": {
+  "adresse": "Prat du Noyer",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "11590-sdujeudepaume": {
+  "adresse": "Avenue de Béziers",
+  "lat": 43.251634,
+  "lon": 3.003469,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "11590-sjeudepaumecuxacdaude": {
+  "adresse": "Avenue de Beziers",
+  "lat": 43.251634,
+  "lon": 3.003469,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30000-gdesoliviers": {
+  "adresse": "34 Rue des Amoureux",
+  "lat": 43.835081,
+  "lon": 4.381762,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30000-lessut": {
+  "adresse": "",
+  "lat": 43.815696,
+  "lon": 4.330324,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "30100-gdelaprairie": {
+  "adresse": "177 Chemin des Sports",
+  "lat": 44.119603,
+  "lon": 4.088748,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30100-hdessportdeclaviere": {
+  "adresse": "14, Avenue Vincent D'Indy",
+  "lat": 44.134334,
+  "lon": 4.092885,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30300-gparisi": {
+  "adresse": "13 Rue Jean Bouin",
+  "lat": 43.811321,
+  "lon": 4.624186,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "30510-gdegenerac": {
+  "adresse": "Route de Franquevaux (D197)",
+  "lat": 43.717363,
+  "lon": 4.340585,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30900-ggastonlessut": {
+  "adresse": "105 Rue de Mascard",
+  "lat": 43.816081,
+  "lon": 4.329404,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "30900-hdessportslfurnon": {
+  "adresse": "827 Avenue Charles Ballet",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34000-galaincolas": {
+  "adresse": "",
+  "lat": 43.589808,
+  "lon": 3.868357,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34000-gcazaban": {
+  "adresse": "Creps de Montpellier",
+  "lat": 43.625146,
+  "lon": 3.867153,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34000-gdesarts": {
+  "adresse": "36 Rue de la Cavalerie",
+  "lat": 43.618012,
+  "lon": 3.88235,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34000-ggambardella": {
+  "adresse": "4, Rue Bourrely",
+  "lat": 43.602479,
+  "lon": 3.869872,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34000-glehetet": {
+  "adresse": "Complexe Léon Cazals, Route de Vauguières",
+  "lat": 43.605678,
+  "lon": 3.906154,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34000-glesarts": {
+  "adresse": "",
+  "lat": 43.617923,
+  "lon": 3.882572,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34000-hjshaw": {
+  "adresse": "2 Avenue Charles Flahault",
+  "lat": 43.619568,
+  "lon": 3.866245,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34000-mireillebessiere": {
+  "adresse": "175, Rue Edouard Villalonga, Quartier Millenaire",
+  "lat": 43.612054,
+  "lon": 3.908288,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34000-xxx": {
+  "adresse": "",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34070-galaincolas": {
+  "adresse": "222 Rue de L",
+  "lat": 43.609406,
+  "lon": 3.866957,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34090-csumotterougemontp": {
+  "adresse": "532 Av. du Pr Emile Jeanbrau",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34090-gdesarts": {
+  "adresse": "36 Rue de la Cavalerie",
+  "lat": 43.618012,
+  "lon": 3.88235,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34130-collegedeletangdelor": {
+  "adresse": "",
+  "lat": 43.612093,
+  "lon": 4.007812,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34130-gdeletangdelor": {
+  "adresse": "Rue Alexandre Dumas",
+  "lat": 43.611268,
+  "lon": 4.008909,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34130-gjeanpaulbeugnot": {
+  "adresse": "Avenue du Souvenir Francais",
+  "lat": 43.623017,
+  "lon": 4.006344,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34130-sjeanpaulbeugnot": {
+  "adresse": "Avenue du Souvenir Français",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34140-gerardrigal": {
+  "adresse": "Rue Juliette et Edouard Massal",
+  "lat": 43.425347,
+  "lon": 3.600333,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34140-ggerardrigal": {
+  "adresse": "Rue Juliette et Edouard Massal",
+  "lat": 43.425347,
+  "lon": 3.600333,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34140-sbernardjeu": {
+  "adresse": "18 Rue de la Mediterranée",
+  "lat": 43.420224,
+  "lon": 3.600919,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34150-hdesportsgillesfermaud": {
+  "adresse": "Avenue Arnaud Beltrame",
+  "lat": 43.647712,
+  "lon": 3.542423,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34150-hdessportsgillesfermau": {
+  "adresse": "243 Avenue Arnaud Beltrame",
+  "lat": 43.647712,
+  "lon": 3.542423,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34150-hgillesfermaud": {
+  "adresse": "243 Avenue Arnaud Beltrame Gymnase du Lycée S. Veil",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34160-gbertaud": {
+  "adresse": "Route de Sommieres",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34170-romainbarras": {
+  "adresse": "Pds Chaban Delmas, 515, Avenue de la Monnaie",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34170-smarieamelielefur": {
+  "adresse": "515 Av. de la Monnaie",
+  "lat": 43.645512,
+  "lon": 3.916822,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34170-sromainbarras": {
+  "adresse": "P. des Sports Chaban Delmas, 515 Avenue de la Monnaie",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34190-complexesportifrieutord": {
+  "adresse": "Avenue de Sumene",
+  "lat": 43.941763,
+  "lon": 3.709616,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-gdulido": {
+  "adresse": "Rue du Dauphine",
+  "lat": 43.396148,
+  "lon": 3.664979,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-gferrari": {
+  "adresse": "2 Rue Baudin",
+  "lat": 43.409352,
+  "lon": 3.699162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-gmauricevie": {
+  "adresse": "Rue des Gerfauts",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-grigal": {
+  "adresse": "Rue Edouard Juliette Massal,",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34200-gvincentferrari": {
+  "adresse": "2 Rue Baudin",
+  "lat": 43.409352,
+  "lon": 3.699162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-hdessportslouismarty": {
+  "adresse": "Rue des Gerfauts",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-louismarty": {
+  "adresse": "Rue des Gerfauts",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-mauriceclavel": {
+  "adresse": "Rue Maurice Clavel",
+  "lat": 43.403531,
+  "lon": 3.698509,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-mauricevie": {
+  "adresse": "Rue des Gerfauts",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34200-mauriceviesete": {
+  "adresse": "Rue Maurice Clavel",
+  "lat": 43.403531,
+  "lon": 3.698509,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34300-gcharrin": {
+  "adresse": "4 Avenue Jean Moulin",
+  "lat": 43.311708,
+  "lon": 3.483108,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34300-gphilippecharrin": {
+  "adresse": "Complexe Sportif des 7 Fonts, Avenue Jean Moulin",
+  "lat": 43.311708,
+  "lon": 3.483108,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34300-palaidessports": {
+  "adresse": "Bld Jean Monnet",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34340-gboudou": {
+  "adresse": "D32e8 - Route de Florensac",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34350-gfrancoisegiroud": {
+  "adresse": "",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34360-robertcombes": {
+  "adresse": "Chemin du Stade",
+  "lat": 43.694634,
+  "lon": 3.166359,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34370-hauxsportdemaraussan": {
+  "adresse": "3 Rue de Revel",
+  "lat": 43.371423,
+  "lon": 3.151575,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34370-hdessportsmaraussan": {
+  "adresse": "Rue de Revel",
+  "lat": 43.371423,
+  "lon": 3.151575,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34450-gymmunicipalvbernado": {
+  "adresse": "4 Avenue Pierre Castel",
+  "lat": 43.312306,
+  "lon": 3.407958,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-gdelapresidente": {
+  "adresse": "Avenue Pierre de Coubertin",
+  "lat": 43.33774,
+  "lon": 3.201704,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-glapresidente": {
+  "adresse": "Avenue Pierre de Coubertin",
+  "lat": 43.33774,
+  "lon": 3.201704,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-glucieaubrac": {
+  "adresse": "4 Avenue Georges Clemenceau",
+  "lat": 43.3501,
+  "lon": 3.222265,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-hdufourachaux": {
+  "adresse": "Rond Point Mireille Bessieres",
+  "lat": 43.34597,
+  "lon": 3.209017,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34500-ladeveze": {
+  "adresse": "Bd Yves du Manoir",
+  "lat": 43.336188,
+  "lon": 3.249186,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-lucieaubrac": {
+  "adresse": "171 Av. Georges Clemenceau",
+  "lat": 43.351141,
+  "lon": 3.222626,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-palaidessports": {
+  "adresse": "Rue Suzanne Noel",
+  "lat": 43.363211,
+  "lon": 3.251212,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-palaidessportsbeziers": {
+  "adresse": "Rue Suzanne Noël",
+  "lat": 43.363211,
+  "lon": 3.251212,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34500-palaidessportsmediterranee": {
+  "adresse": "Mazeran",
+  "lat": 43.363552,
+  "lon": 3.250034,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34600-grenechar": {
+  "adresse": "Boulevard Jean Moulin",
+  "lat": 43.613497,
+  "lon": 3.155559,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34600-renechar": {
+  "adresse": "Boulevard Jean Moulin",
+  "lat": 43.613497,
+  "lon": 3.155559,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34660-svictorhugo": {
+  "adresse": "",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34700-hdessports": {
+  "adresse": "Avenue de Beziers",
+  "lat": 43.485693,
+  "lon": 3.700678,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34740-groupescolairejchirac": {
+  "adresse": "135 Rue des Anemones",
+  "lat": 43.629243,
+  "lon": 3.903492,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34740-gymjacqueschiracvendargues": {
+  "adresse": "Rue de la Cave Cooperative",
+  "lat": 43.654737,
+  "lon": 3.971695,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34770-hdessports": {
+  "adresse": "Avenue de Beziers",
+  "lat": 43.496297,
+  "lon": 3.710209,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34800-gn2": {
+  "adresse": "Centre Omnisport, Avenue Paul Valery",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34920-gjeanmoulin": {
+  "adresse": "Rue Jean Moulin",
+  "lat": 43.648319,
+  "lon": 3.94162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34920-hdessports": {
+  "adresse": "Collége de la Voie Domitienne",
+  "lat": 43.648071,
+  "lon": 3.930808,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34970-brigittegeiler": {
+  "adresse": "Chemin des Jardins de Maguelon, Quartier Maurin",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34970-gbrigittegeilersafer": {
+  "adresse": "Chemin des Jardins de Maguelon",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34970-palaidessports": {
+  "adresse": "Avenue du Cap, Quartier Boirargues",
+  "lat": 43.569788,
+  "lon": 3.899913,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34970-palaidessportsboirargues": {
+  "adresse": "13 Rue du Merlot",
+  "lat": 43.589474,
+  "lon": 3.921668,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34980-gsaumade": {
+  "adresse": "",
+  "lat": 43.712548,
+  "lon": 3.833447,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "34980-hdessports": {
+  "adresse": "Allée des Verries",
+  "lat": 43.679813,
+  "lon": 3.809165,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34980-hdessportsverries": {
+  "adresse": "",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ "34980-larompude": {
+  "adresse": "301 Rue de la Rompude",
+  "lat": 43.693915,
+  "lon": 3.800632,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "34980-saumade": {
+  "adresse": "670 Av. de Saint-Sauveur,",
+  "lat": 43.711165,
+  "lon": 3.833425,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "48000-gpiencourt": {
+  "adresse": "2 Rue du Pré Claux",
+  "lat": 44.518639,
+  "lon": 3.502703,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66000-galsina": {
+  "adresse": "20 Avenue du President Doumer",
+  "lat": 42.693629,
+  "lon": 2.885336,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66000-gmarcelpagnol": {
+  "adresse": "7 Chemin du Sacre Coeur",
+  "lat": 42.712565,
+  "lon": 2.884381,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66000-gpagnol": {
+  "adresse": "Chemin du Sacré Coeur",
+  "lat": 42.714264,
+  "lon": 2.882997,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66100-g": {
+  "adresse": "",
+  "lat": 42.677427,
+  "lon": 2.941642,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "66130-gducollege": {
+  "adresse": "Rue du College",
+  "lat": 42.66807,
+  "lon": 2.617308,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66140-gerictabarly": {
+  "adresse": "9 Voie Florence Arthaud",
+  "lat": 42.703727,
+  "lon": 3.026975,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66240-gjosecalle": {
+  "adresse": "Rue de la Moselle",
+  "lat": 42.707927,
+  "lon": 2.838576,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66240-hfrisonroche": {
+  "adresse": "Place de la Mediteranee",
+  "lat": 42.71534,
+  "lon": 2.838265,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ "66320-gducanigou": {
+  "adresse": "Cami de Conillac",
+  "lat": 42.650791,
+  "lon": 2.537838,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66330-hdessports": {
+  "adresse": "3 Avenue du Roussillon",
+  "lat": 42.677427,
+  "lon": 2.941642,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66350-gducollegefmitterand": {
+  "adresse": "Allée de Barcelone",
+  "lat": 42.664421,
+  "lon": 2.840446,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66400-lestilleuls": {
+  "adresse": "Avenue des Tilleuls",
+  "lat": 42.485053,
+  "lon": 2.751531,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66530-spolyvalente": {
+  "adresse": "Rue des Sports",
+  "lat": 42.76199,
+  "lon": 2.953476,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66750-gguyrichet": {
+  "adresse": "Rue Georges Bernanos",
+  "lat": 42.6263,
+  "lon": 3.027669,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66750-golibo": {
+  "adresse": "Avenue Georges Pompidou",
+  "lat": 42.623244,
+  "lon": 3.00875,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ "66760-hdessports": {
+  "adresse": "Av. des Guinguettes",
+  "lat": 42.433445,
+  "lon": 1.954149,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ }
+}
