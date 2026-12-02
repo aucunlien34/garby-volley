@@ -1,0 +1,715 @@
+{
+ "saison": 2027,
+ "equipes": [
+  {
+   "id": "marion-cf",
+   "fed": "FFVB",
+   "court": "Gigean",
+   "libelle": "Juniors/Cadettes féminines · Hérault",
+   "personnes": [
+    "marion"
+   ],
+   "nomsFed": [
+    "Gigean"
+   ]
+  },
+  {
+   "id": "marion-cdf",
+   "fed": "FFVB",
+   "court": "Gigean",
+   "libelle": "Coupe puis Challenge de France M18 féminin",
+   "personnes": [
+    "marion"
+   ],
+   "nomsFed": [
+    "AS Volley Gigeanais"
+   ]
+  },
+  {
+   "id": "bastien-r2",
+   "fed": "FFVB",
+   "court": "Arago 5",
+   "libelle": "Régionale 2 masculine · Occitanie Est",
+   "personnes": [
+    "bastien"
+   ],
+   "nomsFed": [
+    "Arago de Sete Volley-Ball 5"
+   ]
+  },
+  {
+   "id": "club-dorothee",
+   "fed": "FSGT",
+   "court": "Club Dorothée",
+   "libelle": "FSGT 34 · ASVG",
+   "personnes": [
+    "matthieu",
+    "aude"
+   ],
+   "nomsFed": [
+    "ASVG/Club Dorothée"
+   ]
+  }
+ ],
+ "matchs": [
+  {
+   "code": "RMB001",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-09-19",
+   "heure": "17:30",
+   "dom": "Saint-Gely Volley-Ball 2",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Halle des Sports (Saint Gely du Fesc)",
+   "salle": "0349336-halledessports",
+   "scores": [
+    {
+     "dom": "Saint-Gely Volley-Ball 2",
+     "ext": "Arago de Sete Volley-Ball 5",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "25-23 22-25 21-25 25-20 15-13"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CHQ001-CFX",
+   "equipe": "marion-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 1 (triangulaire)",
+   "date": "2026-09-27",
+   "heure": "11:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Arago de Sete Volley-Ball, Perpignan Roussillon V.b",
+   "domicile": true,
+   "adversaires": [
+    "Arago de Sete Volley-Ball",
+    "Perpignan Roussillon V.b"
+   ],
+   "lieu": "Halles des Sports (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Arago de Sete Volley-Ball",
+     "sd": 1,
+     "se": 2,
+     "forfait": false,
+     "detail": "21-25 25-17 5-15"
+    },
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Perpignan Roussillon V.b",
+     "sd": 0,
+     "se": 2,
+     "forfait": false,
+     "detail": "15-25 14-25"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB008",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-10-03",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Le Cres Volley-Ball 3",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball 5",
+     "ext": "Le Cres Volley-Ball 3",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-22 25-23 16-25 25-19"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CFCA003",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère phase POULE C",
+   "date": "2026-10-10",
+   "heure": "16:00",
+   "dom": "Le Cres",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Jean Moulin (Le Cres)",
+   "salle": "0348589-gymnasejeanmoulin",
+   "scores": [
+    {
+     "dom": "Le Cres",
+     "ext": "Gigean",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "13-25 14-25 13-25"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB021",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-10-10",
+   "heure": "18:30",
+   "dom": "Asbam Montpellier 3",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Gymnase des Arts (Montpellier)",
+   "salle": "0345002-gymnasedesarts",
+   "scores": [
+    {
+     "dom": "Asbam Montpellier 3",
+     "ext": "Arago de Sete Volley-Ball 5",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "20-25 16-25 23-25"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RFT001-RFX",
+   "equipe": "marion-cdf",
+   "competition": "Challenge de France",
+   "tour": "Challenge de France · tour 1 (triangulaire)",
+   "date": "2026-10-17",
+   "heure": "11:00",
+   "dom": "Sete Volley-Ball Club",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "adversaires": [
+    "Sete Volley-Ball Club",
+    "M.j.c. Coursan"
+   ],
+   "lieu": "Gymnase du Lido (Sete)",
+   "salle": "0347482-gymnasedulido",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club",
+     "ext": "AS Volley Gigeanais",
+     "sd": 1,
+     "se": 2,
+     "forfait": false,
+     "detail": "25-23 18-25 13-15"
+    },
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "M.j.c. Coursan",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-22 25-14"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000407",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-11-04",
+   "heure": "20:30",
+   "dom": "ASVG/NEW TEAM ONTHE BLOCK",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [
+    {
+     "dom": "ASVG/NEW TEAM ONTHE BLOCK",
+     "ext": "ASVG/Club Dorothée",
+     "sd": 2,
+     "se": 3,
+     "detail": "22-25 25-20 31-29 21-25 11-15"
+    }
+   ],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB034",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-11-07",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Perpignan Roussillon V.b 2",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball 5",
+     "ext": "Perpignan Roussillon V.b 2",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "24-26 21-25 20-25"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CFCA005",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère phase POULE C",
+   "date": "2026-11-08",
+   "heure": "10:30",
+   "dom": "Sete VBC Junior",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete VBC Junior",
+     "ext": "Gigean",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "14-25 23-25 19-25"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CFCA008",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère phase POULE C",
+   "date": "2026-11-14",
+   "heure": "18:00",
+   "dom": "Montpellier Castelnau VB 1",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
+   "salle": "0349271-sallemarieamelielefur",
+   "scores": [
+    {
+     "dom": "Montpellier Castelnau VB 1",
+     "ext": "Gigean",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "25-17 15-25 25-12 21-25 16-14"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RG4002-RFX",
+   "equipe": "marion-cdf",
+   "competition": "Challenge de France",
+   "tour": "Challenge de France · tour 2 (triangulaire)",
+   "date": "2026-11-15",
+   "heure": "",
+   "dom": "Union Sportive Roubianaise",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "adversaires": [
+    "Castres Massaguel Volley Ball Club",
+    "Union Sportive Roubianaise"
+   ],
+   "lieu": "Salle Municipale (Roubia)",
+   "salle": "0115113-sallemunicipale",
+   "scores": [
+    {
+     "dom": "Castres Massaguel Volley Ball Club",
+     "ext": "AS Volley Gigeanais",
+     "sd": 0,
+     "se": 2,
+     "forfait": false,
+     "detail": "8-25 10-25"
+    },
+    {
+     "dom": "Union Sportive Roubianaise",
+     "ext": "AS Volley Gigeanais",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-7 25-22"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000415",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-11-19",
+   "heure": "20:15",
+   "dom": "ASV2M/Money Time",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Halle des sports (Villeneuve lès Maguelone)",
+   "salle": "V34-V2M_HALLES_SPORTS",
+   "scores": [
+    {
+     "dom": "ASV2M/Money Time",
+     "ext": "ASVG/Club Dorothée",
+     "sd": 2,
+     "se": 3,
+     "detail": "25-18 26-24 21-25 16-25 09-15"
+    }
+   ],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB040",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-11-21",
+   "heure": "18:00",
+   "dom": "VBC Clermontais 2",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Gymnase N°2 (Clermont L'Herault)",
+   "salle": "0347099-gymnasen2",
+   "scores": [
+    {
+     "dom": "VBC Clermontais 2",
+     "ext": "Arago de Sete Volley-Ball 5",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "18-25 25-14 24-26 25-17 15-8"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000419",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-11-25",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "CLAPIERS/What’s the FOX",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [
+    {
+     "dom": "ASVG/Club Dorothée",
+     "ext": "CLAPIERS/What’s the FOX",
+     "sd": 3,
+     "se": 0,
+     "detail": "25-12 25-16 25-11"
+    }
+   ],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CFCA012",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère phase POULE C",
+   "date": "2026-11-28",
+   "heure": "16:00",
+   "dom": "Gigean",
+   "ext": "Gignac",
+   "domicile": true,
+   "lieu": "Halle des Sports (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [
+    {
+     "dom": "Gigean",
+     "ext": "Gignac",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "15-25 25-18 15-25 25-20 16-14"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB047",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-11-28",
+   "heure": "16:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Union Sportive Roubianaise 2",
+   "domicile": true,
+   "lieu": "Maurice Vie (Sete)",
+   "salle": "0343330-mauricevie",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball 5",
+     "ext": "Union Sportive Roubianaise 2",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-18 25-18 25-21"
+    }
+   ],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "CFCA013",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère phase POULE C",
+   "date": "2026-12-05",
+   "heure": "18:00",
+   "dom": "Castries",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB053",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2026-12-05",
+   "heure": "20:00",
+   "dom": "Entente Castries Volley Ball",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Gymnase Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000427",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-12-09",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "VLM/5A Paf Attack!",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RFU007-RFX",
+   "equipe": "marion-cdf",
+   "competition": "Challenge de France",
+   "tour": "Challenge de France · tour 3 (triangulaire)",
+   "date": "2026-12-13",
+   "heure": "11:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Narbonne Volley, U.s. Pontet Volley Avenir",
+   "domicile": true,
+   "adversaires": [
+    "Narbonne Volley",
+    "U.s. Pontet Volley Avenir"
+   ],
+   "lieu": "Halles des Sports (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000431",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-12-17",
+   "heure": "20:45",
+   "dom": "VCV/Jack'Ass",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Salle Polyvalente (Vailhauquès)",
+   "salle": "V34-VAILHAUQUES_SALLE_POLYV",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000411",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-01-06",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "VCCV/Les nouveaux",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB060",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2027-01-09",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Mende Lozere Volley-Ball 2",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000379",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-01-13",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "ASVG/NEW TEAM ONTHE BLOCK",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB066",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2027-01-16",
+   "heure": "21:00",
+   "dom": "Volley Olympique Mezois",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Gerard Rigal (Mèze)",
+   "salle": "0345657-gerardrigal",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000383",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-01-21",
+   "heure": "20:15",
+   "dom": "VCCV/Les nouveaux",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Halle des Sports (Quissac)",
+   "salle": "V34-QUISSAC",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000387",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-01-27",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "ASV2M/Money Time",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB073",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2027-01-30",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Claira Salanque Volley-Ball",
+   "domicile": true,
+   "lieu": "Maurice Vie (Sete)",
+   "salle": "0343330-mauricevie",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000391",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-02-01",
+   "heure": "20:30",
+   "dom": "CLAPIERS/What’s the FOX",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Gymnase Joël ABATI (Clapiers)",
+   "salle": "V34-CLAPIERS",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB079",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2027-02-27",
+   "heure": "18:30",
+   "dom": "Asljcroix Argent Montpellier 3",
+   "ext": "Arago de Sete Volley-Ball 5",
+   "domicile": false,
+   "lieu": "Gymnase Alain Colas (Montpellier)",
+   "salle": "0344410-gymnasealaincolas",
+   "scores": [],
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000399",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-03-02",
+   "heure": "20:00",
+   "dom": "VLM/5A Paf Attack!",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Gymnase François RABELAIS (Alco)",
+   "salle": "V34-MTP_RABELAIS",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "2027-M000403",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2027-03-10",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "VCV/Jack'Ass",
+   "domicile": true,
+   "lieu": "Halle des Sports Patrice CANAYER (Gigean)",
+   "salle": "V34-GIGEAN",
+   "scores": [],
+   "reporte": false,
+   "maj": "2026-12-02"
+  },
+  {
+   "code": "RMB086",
+   "equipe": "bastien-r2",
+   "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
+   "date": "2027-03-13",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball 5",
+   "ext": "Ales Agglo Volley Ball 2",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-02"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "saison": 2027,
+ "verifie": "2026-12-02",
+ "equipes": {
+  "marion-cf": [
+   {
+    "poule": "CFC"
+   }
+  ],
+  "marion-cdf": [
+   {
+    "division": "CFX",
+    "titre": "COUPE DE FRANCE M18 FEMININ"
+   },
+   {
+    "division": "RFX",
+    "titre": "CHALLENGE DE FRANCE M18 FEMININ"
+   }
+  ],
+  "bastien-r2": [
+   {
+    "poule": "RMB"
+   }
+  ]
+ }
+}

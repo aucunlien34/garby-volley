@@ -1,0 +1,754 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garby Volley//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volley · famille
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:RMB001-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20260919T173000
+DTEND;TZID=Europe/Paris:20260919T193000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌ 2-3
+LOCATION:Halle des Sports (Saint Gely du Fesc)\, ALLÉE DES VERRIES\, 34980
+  Saint Gely du Fesc
+GEO:43.679813;3.809165
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nSaint
+ -Gely Volley-Ball 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défa
+ ite 2-3 contre Saint-Gely Volley-Ball 2 (25-23 22-25 21-25 25-20 15-13)\nL
+ ieu : Halle des Sports (Saint Gely du Fesc)\nAdresse : ALLÉE DES VERRIES\
+ , 34980 Saint Gely du Fesc\nWaze : https://waze.com/ul?ll=43.679813\,3.809
+ 165&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&
+ query=43.679813\,3.809165\nAppli : https://aucunlien34.github.io/garby-vol
+ ley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌
+  2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CHQ001-CFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20260927T110000
+DTEND;TZID=Europe/Paris:20260927T150000
+SUMMARY:🏐 Marion · 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpignan
+  Roussillon V.b · ❌ 1-2 ❌ 0-2
+LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
+GEO:43.496297;3.710209
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Coupe de France 
+ · tour 1 (triangulaire)\nÀ domicile\nAdversaires : Arago de Sete Volley-
+ Ball\, Perpignan Roussillon V.b\nRésultat : défaite 1-2 contre Arago de 
+ Sete Volley-Ball (21-25 25-17 5-15) \; défaite 0-2 contre Perpignan Rouss
+ illon V.b (15-25 14-25)\nLieu : Halles des Sports (Gigean)\nAdresse : AVEN
+ UE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,3.7
+ 10209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garby-v
+ olley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpi
+ gnan Roussillon V.b · ❌ 1-2 ❌ 0-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB008-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261003T200000
+DTEND;TZID=Europe/Paris:20261003T220000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Le Cres Volley-Ball 3 · ✅ 3-1
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Le Cres Volley-Ball 3\nRésultat : victoire 3-1
+  contre Le Cres Volley-Ball 3 (25-22 25-23 16-25 25-19)\nLieu : Louis Mart
+ y (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com
+ /ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.
+ com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlie
+ n34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Le Cres Volley-Ball 3 · ✅ 3-
+ 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA003-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261010T160000
+DTEND;TZID=Europe/Paris:20261010T180000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Le Cres · ✅ 3-0
+LOCATION:Gymnase Jean Moulin (Le Cres)\, 34920 Le Cres
+GEO:43.648161;3.942075
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nLe Cr
+ es reçoit Gigean\nRésultat : victoire 3-0 contre Le Cres (13-25 14-25 13
+ -25)\nLieu : Gymnase Jean Moulin (Le Cres)\nAdresse : 34920 Le Cres\nWaze 
+ : https://waze.com/ul?ll=43.648161\,3.942075&navigate=yes\nGoogle Maps : h
+ ttps://www.google.com/maps/search/?api=1&query=43.648161\,3.942075\nAppli 
+ : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Le Cres · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB021-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261010T183000
+DTEND;TZID=Europe/Paris:20261010T203000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Asbam Montpellier 3 · ✅ 3-0
+LOCATION:Gymnase des Arts (Montpellier)\, 36 RUE DE LA CAVALERIE\, 34090 Mo
+ ntpellier
+GEO:43.618012;3.88235
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nAsbam
+  Montpellier 3 reçoit Arago de Sete Volley-Ball 5\nRésultat : victoire 3
+ -0 contre Asbam Montpellier 3 (20-25 16-25 23-25)\nLieu : Gymnase des Arts
+  (Montpellier)\nAdresse : 36 RUE DE LA CAVALERIE\, 34090 Montpellier\nWaze
+  : https://waze.com/ul?ll=43.618012\,3.88235&navigate=yes\nGoogle Maps : h
+ ttps://www.google.com/maps/search/?api=1&query=43.618012\,3.88235\nAppli :
+  https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Asbam Montpellier 3 · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFT001-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261017T110000
+DTEND;TZID=Europe/Paris:20261017T150000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Sete Volley-Ball Club\, M.j.c. Coursa
+ n · ✅ 2-1 ✅ 2-0
+LOCATION:Gymnase du Lido (Sete)\, Complexe sportif du Lido\, Boulevard Joli
+ ot-Curie\, 34200 Sete
+GEO:43.395586;3.664962
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 1 (triangulaire)\nÀ l'extérieur\nAdversaires : Sete Volley-B
+ all Club\, M.j.c. Coursan\nRésultat : victoire 2-1 contre Sete Volley-Bal
+ l Club (25-23 18-25 13-15) \; victoire 2-0 contre M.j.c. Coursan (25-22 25
+ -14)\nLieu : Gymnase du Lido (Sete)\nAdresse : Complexe sportif du Lido\, 
+ Boulevard Joliot-Curie\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.3955
+ 86\,3.664962&navigate=yes\nGoogle Maps : https://www.google.com/maps/searc
+ h/?api=1&query=43.395586\,3.664962\nAppli : https://aucunlien34.github.io/
+ garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Sete Volley-Ball Club\, M.j.c. Co
+ ursan · ✅ 2-1 ✅ 2-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000407-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261104T203000
+DTEND;TZID=Europe/Paris:20261104T223000
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASVG/NEW TEAM ONTHE 
+ BLOCK · ✅ 3-2
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASVG/NEW TEAM ONTHE BLOCK re
+ çoit ASVG/Club Dorothée\nRésultat : victoire 3-2 contre ASVG/NEW TEAM O
+ NTHE BLOCK (22-25 25-20 31-29 21-25 11-15)\nLieu : Halle des Sports Patric
+ e CANAYER (Gigean)\nAdresse : Avenue de Béziers\, 34770 Gigean\nWaze : ht
+ tps://waze.com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https
+ ://www.google.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : ht
+ tps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASVG/NEW TEAM ON
+ THE BLOCK · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB034-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261107T200000
+DTEND;TZID=Europe/Paris:20261107T220000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Perpignan Roussillon V.b 2 · ❌ 0
+ -3
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Perpignan Roussillon V.b 2\nRésultat : défait
+ e 0-3 contre Perpignan Roussillon V.b 2 (24-26 21-25 20-25)\nLieu : Louis 
+ Marty (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze
+ .com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.goo
+ gle.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucu
+ nlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Perpignan Roussillon V.b 2 · 
+ ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA005-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261108T103000
+DTEND;TZID=Europe/Paris:20261108T123000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Sete VBC Junior · ✅ 3-0
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nSete 
+ VBC Junior reçoit Gigean\nRésultat : victoire 3-0 contre Sete VBC Junior
+  (14-25 23-25 19-25)\nLieu : Gymnase Ferrari (Sete)\nAdresse : 2 RUE BAUDI
+ N\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.409352\,3.699162&navigate
+ =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.409
+ 352\,3.699162\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Sete VBC Junior · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA008-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261114T180000
+DTEND;TZID=Europe/Paris:20261114T200000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Montpellier Castelnau VB 1 · ❌ 2-3
+LOCATION:Salle Marie Amelie le Fur (Castelnau le Lez)\, 515 AV. DE LA MONNA
+ IE\, 34170 Castelnau le Lez
+GEO:43.645512;3.916822
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nMontp
+ ellier Castelnau VB 1 reçoit Gigean\nRésultat : défaite 2-3 contre Mont
+ pellier Castelnau VB 1 (25-17 15-25 25-12 21-25 16-14)\nLieu : Salle Marie
+  Amelie le Fur (Castelnau le Lez)\nAdresse : 515 AV. DE LA MONNAIE\, 34170
+  Castelnau le Lez\nWaze : https://waze.com/ul?ll=43.645512\,3.916822&navig
+ ate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.
+ 645512\,3.916822\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Montpellier Castelnau VB 1 · ❌
+  2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RG4002-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🏐 Marion · ⏰? 🚗 Gigean vs Castres Massaguel Volley Ball Cl
+ ub\, Union Sportive Roubianaise · ✅ 2-0 ❌ 0-2
+LOCATION:Salle Municipale (Roubia)\, AVENUE DES LOISIRS\, 11200 Roubia
+GEO:43.246057;2.794862
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 2 (triangulaire)\nÀ l'extérieur · heure à confirmer\nAdver
+ saires : Castres Massaguel Volley Ball Club\, Union Sportive Roubianaise\n
+ Résultat : victoire 2-0 contre Castres Massaguel Volley Ball Club (8-25 1
+ 0-25) \; défaite 0-2 contre Union Sportive Roubianaise (25-7 25-22)\nLieu
+  : Salle Municipale (Roubia)\nAdresse : AVENUE DES LOISIRS\, 11200 Roubia\
+ nWaze : https://waze.com/ul?ll=43.246057\,2.794862&navigate=yes\nGoogle Ma
+ ps : https://www.google.com/maps/search/?api=1&query=43.246057\,2.794862\n
+ Appli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · ⏰? 🚗 Gigean vs Castres Massaguel Volley Bal
+ l Club\, Union Sportive Roubianaise · ✅ 2-0 ❌ 0-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000415-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261119T201500
+DTEND;TZID=Europe/Paris:20261119T221500
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/Money Time · 
+ ✅ 3-2
+LOCATION:Halle des sports (Villeneuve lès Maguelone)\, Allée du Collège\
+ , 34750 Villeneuve lès Maguelone
+GEO:43.534621;3.852532
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASV2M/Money Time reçoit ASVG
+ /Club Dorothée\nRésultat : victoire 3-2 contre ASV2M/Money Time (25-18 2
+ 6-24 21-25 16-25 09-15)\nLieu : Halle des sports (Villeneuve lès Maguelon
+ e)\nAdresse : Allée du Collège\, 34750 Villeneuve lès Maguelone\nWaze :
+  https://waze.com/ul?ll=43.534621\,3.852532&navigate=yes\nGoogle Maps : ht
+ tps://www.google.com/maps/search/?api=1&query=43.534621\,3.852532\nAppli :
+  https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/Money Time
+  · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB040-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261121T180000
+DTEND;TZID=Europe/Paris:20261121T200000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3
+LOCATION:Gymnase N°2 (Clermont L'Herault)\, CENTRE OMNISPORT\, AVENUE PAUL
+  VALERY\, 34800 Clermont L'Herault
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nVBC C
+ lermontais 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défaite 2-3
+  contre VBC Clermontais 2 (18-25 25-14 24-26 25-17 15-8)\nLieu : Gymnase N
+ °2 (Clermont L'Herault)\nAdresse : CENTRE OMNISPORT\, AVENUE PAUL VALERY\
+ , 34800 Clermont L'Herault\nWaze : https://waze.com/ul?q=CENTRE%20OMNISPOR
+ T%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault&navigate=y
+ es\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=CENTRE%2
+ 0OMNISPORT%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault\n
+ Appli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000419-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261125T203000
+DTEND;TZID=Europe/Paris:20261125T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs CLAPIERS/What’s th
+ e FOX · ✅ 3-0
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit CLAPI
+ ERS/What’s the FOX\nRésultat : victoire 3-0 contre CLAPIERS/What’s th
+ e FOX (25-12 25-16 25-11)\nLieu : Halle des Sports Patrice CANAYER (Gigean
+ )\nAdresse : Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul
+ ?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com
+ /maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34
+ .github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs CLAPIERS/What’
+ s the FOX · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA012-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261128T160000
+DTEND;TZID=Europe/Paris:20261128T180000
+SUMMARY:🏐 Marion · 🏠 Gigean vs Gignac · ✅ 3-2
+LOCATION:Halle des Sports (Gigean)\, AVENUE DE BEZIERS\, 34700 Gigean
+GEO:43.485693;3.700678
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ domicile\nGigean re
+ çoit Gignac\nRésultat : victoire 3-2 contre Gignac (15-25 25-18 15-25 25
+ -20 16-14)\nLieu : Halle des Sports (Gigean)\nAdresse : AVENUE DE BEZIERS\
+ , 34700 Gigean\nWaze : https://waze.com/ul?ll=43.485693\,3.700678&navigate
+ =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.485
+ 693\,3.700678\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🏠 Gigean vs Gignac · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB047-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261128T160000
+DTEND;TZID=Europe/Paris:20261128T180000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Union Sportive Roubianaise 2 · ✅
+  3-0
+LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Union Sportive Roubianaise 2\nRésultat : victo
+ ire 3-0 contre Union Sportive Roubianaise 2 (25-18 25-18 25-21)\nLieu : Ma
+ urice Vie (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://
+ waze.com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www
+ .google.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://
+ aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Union Sportive Roubianaise 2 ·
+  ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA013-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261205T180000
+DTEND;TZID=Europe/Paris:20261205T200000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Castries
+LOCATION:Gymnase Bertaud (Castries)\, ROUTE DE SOMMIERES\, 34160 Castries
+GEO:43.6800581;3.9881606
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nCastr
+ ies reçoit Gigean\nLieu : Gymnase Bertaud (Castries)\nAdresse : ROUTE DE 
+ SOMMIERES\, 34160 Castries\nWaze : https://waze.com/ul?ll=43.6800581\,3.98
+ 81606&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.6800581\,3.9881606\nAppli : https://aucunlien34.github.io/garby
+ -volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Castries
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB053-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261205T200000
+DTEND;TZID=Europe/Paris:20261205T220000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Entente Castries Volley Ball
+LOCATION:Gymnase Bertaud (Castries)\, ROUTE DE SOMMIERES\, 34160 Castries
+GEO:43.6800581;3.9881606
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nEnten
+ te Castries Volley Ball reçoit Arago de Sete Volley-Ball 5\nLieu : Gymnas
+ e Bertaud (Castries)\nAdresse : ROUTE DE SOMMIERES\, 34160 Castries\nWaze 
+ : https://waze.com/ul?ll=43.6800581\,3.9881606&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.6800581\,3.9881606\nAp
+ pli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Entente Castries Volley Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000427-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261209T203000
+DTEND;TZID=Europe/Paris:20261209T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VLM/5
+ A Paf Attack!\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse :
+  Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.49414
+ 1\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
+ /?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/g
+ arby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A Paf Attac
+ k!
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFU007-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261213T110000
+DTEND;TZID=Europe/Paris:20261213T150000
+SUMMARY:🏐 Marion · 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley 
+ Avenir
+LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
+GEO:43.496297;3.710209
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 3 (triangulaire)\nÀ domicile\nAdversaires : Narbonne Volley\,
+  U.s. Pontet Volley Avenir\nLieu : Halles des Sports (Gigean)\nAdresse : A
+ VENUE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,
+ 3.710209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
+ pi=1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garb
+ y-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Vol
+ ley Avenir
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000431-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261217T204500
+DTEND;TZID=Europe/Paris:20261217T224500
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCV/Jack'Ass
+LOCATION:Salle Polyvalente (Vailhauquès)\, 34570 Vailhauquès
+GEO:43.669099;3.717802
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCV/Jack'Ass reçoit ASVG/Clu
+ b Dorothée\nLieu : Salle Polyvalente (Vailhauquès)\nAdresse : 34570 Vail
+ hauquès\nWaze : https://waze.com/ul?ll=43.669099\,3.717802&navigate=yes\n
+ Google Maps : https://www.google.com/maps/search/?api=1&query=43.669099\,3
+ .717802\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCV/Jack'Ass
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000411-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270106T203000
+DTEND;TZID=Europe/Paris:20270106T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCCV/Les nouveaux
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCCV/
+ Les nouveaux\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : 
+ Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141
+ \,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/
+ ?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/ga
+ rby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCCV/Les nouveau
+ x
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB060-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270109T200000
+DTEND;TZID=Europe/Paris:20270109T220000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Mende Lozere Volley-Ball 2
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Mende Lozere Volley-Ball 2\nLieu : Louis Marty 
+ (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/u
+ l?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.co
+ m/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien3
+ 4.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Mende Lozere Volley-Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000379-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270113T203000
+DTEND;TZID=Europe/Paris:20270113T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASVG/NEW TEAM ONTHE 
+ BLOCK
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASVG/
+ NEW TEAM ONTHE BLOCK\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAd
+ resse : Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=4
+ 3.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps
+ /search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.gith
+ ub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASVG/NEW TEAM ON
+ THE BLOCK
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB066-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270116T210000
+DTEND;TZID=Europe/Paris:20270116T230000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Volley Olympique Mezois
+LOCATION:Gerard Rigal (Mèze)\, RUE JULIETTE ET EDOUARD MASSAL\, 34140 Mèz
+ e
+GEO:43.425347;3.600333
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nVolle
+ y Olympique Mezois reçoit Arago de Sete Volley-Ball 5\nLieu : Gerard Riga
+ l (Mèze)\nAdresse : RUE JULIETTE ET EDOUARD MASSAL\, 34140 Mèze\nWaze : 
+ https://waze.com/ul?ll=43.425347\,3.600333&navigate=yes\nGoogle Maps : htt
+ ps://www.google.com/maps/search/?api=1&query=43.425347\,3.600333\nAppli : 
+ https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Volley Olympique Mezois
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000383-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270121T201500
+DTEND;TZID=Europe/Paris:20270121T221500
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCCV/Les nouveaux
+LOCATION:Halle des Sports (Quissac)\, 150 avenue du Maréchal Juin\, 30260 
+ Quissac
+GEO:43.913026;3.994319
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCCV/Les nouveaux reçoit ASV
+ G/Club Dorothée\nLieu : Halle des Sports (Quissac)\nAdresse : 150 avenue 
+ du Maréchal Juin\, 30260 Quissac\nWaze : https://waze.com/ul?ll=43.913026
+ \,3.994319&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/
+ ?api=1&query=43.913026\,3.994319\nAppli : https://aucunlien34.github.io/ga
+ rby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCCV/Les nouveau
+ x
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000387-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270127T203000
+DTEND;TZID=Europe/Paris:20270127T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/Money Time
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASV2M
+ /Money Time\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : A
+ venue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\
+ ,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?
+ api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/gar
+ by-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/Money Time
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB073-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270130T200000
+DTEND;TZID=Europe/Paris:20270130T220000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Claira Salanque Volley-Ball
+LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Maurice Vie
+  (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/
+ ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.c
+ om/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien
+ 34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Claira Salanque Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000391-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270201T203000
+DTEND;TZID=Europe/Paris:20270201T223000
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs CLAPIERS/What’s th
+ e FOX
+LOCATION:Gymnase Joël ABATI (Clapiers)\, Rue du Paraguay\, 34830 Clapiers
+GEO:43.652355;3.889964
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nCLAPIERS/What’s the FOX re
+ çoit ASVG/Club Dorothée\nLieu : Gymnase Joël ABATI (Clapiers)\nAdresse 
+ : Rue du Paraguay\, 34830 Clapiers\nWaze : https://waze.com/ul?ll=43.65235
+ 5\,3.889964&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
+ /?api=1&query=43.652355\,3.889964\nAppli : https://aucunlien34.github.io/g
+ arby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs CLAPIERS/What’
+ s the FOX
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB079-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270227T183000
+DTEND;TZID=Europe/Paris:20270227T203000
+SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Asljcroix Argent Montpellier 3
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nAsljc
+ roix Argent Montpellier 3 reçoit Arago de Sete Volley-Ball 5\nLieu : Gymn
+ ase Alain Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\, 34070 Montpe
+ llier\nWaze : https://waze.com/ul?ll=43.590153\,3.868275&navigate=yes\nGoo
+ gle Maps : https://www.google.com/maps/search/?api=1&query=43.590153\,3.86
+ 8275\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Asljcroix Argent Montpellier 3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000399-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270302T200000
+DTEND;TZID=Europe/Paris:20270302T220000
+SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
+ lier
+GEO:43.624831;3.834872
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
+ VG/Club Dorothée\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue
+  de Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,
+ 3.834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
+ pi=1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garb
+ y-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A Paf Attac
+ k!
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000403-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270310T203000
+DTEND;TZID=Europe/Paris:20270310T223000
+SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCV/Jack'Ass
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCV/J
+ ack'Ass\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : Avenu
+ e de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\,3.7
+ 08543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/garby-v
+ olley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCV/Jack'Ass
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB086-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270313T200000
+DTEND;TZID=Europe/Paris:20270313T220000
+SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Ales Agglo Volley Ball 2
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Ales Agglo Volley Ball 2\nLieu : Louis Marty (S
+ ete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/ul?
+ ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.com/
+ maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien34.
+ github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Ales Agglo Volley Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

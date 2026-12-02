@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garby Volley//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volley · Marion
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:CHQ001-CFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20260927T110000
+DTEND;TZID=Europe/Paris:20260927T150000
+SUMMARY:🏐 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpignan Roussillo
+ n V.b · ❌ 1-2 ❌ 0-2
+LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
+GEO:43.496297;3.710209
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Coupe de France 
+ · tour 1 (triangulaire)\nÀ domicile\nAdversaires : Arago de Sete Volley-
+ Ball\, Perpignan Roussillon V.b\nRésultat : défaite 1-2 contre Arago de 
+ Sete Volley-Ball (21-25 25-17 5-15) \; défaite 0-2 contre Perpignan Rouss
+ illon V.b (15-25 14-25)\nLieu : Halles des Sports (Gigean)\nAdresse : AVEN
+ UE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,3.7
+ 10209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garby-v
+ olley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean vs Arago de Sete Volley-Ball\, Perpignan Rouss
+ illon V.b · ❌ 1-2 ❌ 0-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA003-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261010T160000
+DTEND;TZID=Europe/Paris:20261010T180000
+SUMMARY:🏐 🚗 Gigean vs Le Cres · ✅ 3-0
+LOCATION:Gymnase Jean Moulin (Le Cres)\, 34920 Le Cres
+GEO:43.648161;3.942075
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nLe Cr
+ es reçoit Gigean\nRésultat : victoire 3-0 contre Le Cres (13-25 14-25 13
+ -25)\nLieu : Gymnase Jean Moulin (Le Cres)\nAdresse : 34920 Le Cres\nWaze 
+ : https://waze.com/ul?ll=43.648161\,3.942075&navigate=yes\nGoogle Maps : h
+ ttps://www.google.com/maps/search/?api=1&query=43.648161\,3.942075\nAppli 
+ : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean vs Le Cres · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFT001-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261017T110000
+DTEND;TZID=Europe/Paris:20261017T150000
+SUMMARY:🏐 🚗 Gigean vs Sete Volley-Ball Club\, M.j.c. Coursan · ✅ 2
+ -1 ✅ 2-0
+LOCATION:Gymnase du Lido (Sete)\, Complexe sportif du Lido\, Boulevard Joli
+ ot-Curie\, 34200 Sete
+GEO:43.395586;3.664962
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 1 (triangulaire)\nÀ l'extérieur\nAdversaires : Sete Volley-B
+ all Club\, M.j.c. Coursan\nRésultat : victoire 2-1 contre Sete Volley-Bal
+ l Club (25-23 18-25 13-15) \; victoire 2-0 contre M.j.c. Coursan (25-22 25
+ -14)\nLieu : Gymnase du Lido (Sete)\nAdresse : Complexe sportif du Lido\, 
+ Boulevard Joliot-Curie\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.3955
+ 86\,3.664962&navigate=yes\nGoogle Maps : https://www.google.com/maps/searc
+ h/?api=1&query=43.395586\,3.664962\nAppli : https://aucunlien34.github.io/
+ garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean vs Sete Volley-Ball Club\, M.j.c. Coursan · 
+ ✅ 2-1 ✅ 2-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA005-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261108T103000
+DTEND;TZID=Europe/Paris:20261108T123000
+SUMMARY:🏐 🚗 Gigean vs Sete VBC Junior · ✅ 3-0
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nSete 
+ VBC Junior reçoit Gigean\nRésultat : victoire 3-0 contre Sete VBC Junior
+  (14-25 23-25 19-25)\nLieu : Gymnase Ferrari (Sete)\nAdresse : 2 RUE BAUDI
+ N\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.409352\,3.699162&navigate
+ =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.409
+ 352\,3.699162\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean vs Sete VBC Junior · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA008-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261114T180000
+DTEND;TZID=Europe/Paris:20261114T200000
+SUMMARY:🏐 🚗 Gigean vs Montpellier Castelnau VB 1 · ❌ 2-3
+LOCATION:Salle Marie Amelie le Fur (Castelnau le Lez)\, 515 AV. DE LA MONNA
+ IE\, 34170 Castelnau le Lez
+GEO:43.645512;3.916822
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nMontp
+ ellier Castelnau VB 1 reçoit Gigean\nRésultat : défaite 2-3 contre Mont
+ pellier Castelnau VB 1 (25-17 15-25 25-12 21-25 16-14)\nLieu : Salle Marie
+  Amelie le Fur (Castelnau le Lez)\nAdresse : 515 AV. DE LA MONNAIE\, 34170
+  Castelnau le Lez\nWaze : https://waze.com/ul?ll=43.645512\,3.916822&navig
+ ate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.
+ 645512\,3.916822\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean vs Montpellier Castelnau VB 1 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RG4002-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:🏐 ⏰? 🚗 Gigean vs Castres Massaguel Volley Ball Club\, Union
+  Sportive Roubianaise · ✅ 2-0 ❌ 0-2
+LOCATION:Salle Municipale (Roubia)\, AVENUE DES LOISIRS\, 11200 Roubia
+GEO:43.246057;2.794862
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 2 (triangulaire)\nÀ l'extérieur · heure à confirmer\nAdver
+ saires : Castres Massaguel Volley Ball Club\, Union Sportive Roubianaise\n
+ Résultat : victoire 2-0 contre Castres Massaguel Volley Ball Club (8-25 1
+ 0-25) \; défaite 0-2 contre Union Sportive Roubianaise (25-7 25-22)\nLieu
+  : Salle Municipale (Roubia)\nAdresse : AVENUE DES LOISIRS\, 11200 Roubia\
+ nWaze : https://waze.com/ul?ll=43.246057\,2.794862&navigate=yes\nGoogle Ma
+ ps : https://www.google.com/maps/search/?api=1&query=43.246057\,2.794862\n
+ Appli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Gigean vs Castres Massaguel Volley Ball Club\, U
+ nion Sportive Roubianaise · ✅ 2-0 ❌ 0-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA012-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261128T160000
+DTEND;TZID=Europe/Paris:20261128T180000
+SUMMARY:🏐 🏠 Gigean vs Gignac · ✅ 3-2
+LOCATION:Halle des Sports (Gigean)\, AVENUE DE BEZIERS\, 34700 Gigean
+GEO:43.485693;3.700678
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ domicile\nGigean re
+ çoit Gignac\nRésultat : victoire 3-2 contre Gignac (15-25 25-18 15-25 25
+ -20 16-14)\nLieu : Halle des Sports (Gigean)\nAdresse : AVENUE DE BEZIERS\
+ , 34700 Gigean\nWaze : https://waze.com/ul?ll=43.485693\,3.700678&navigate
+ =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.485
+ 693\,3.700678\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean vs Gignac · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFCA013-marion-cf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261205T180000
+DTEND;TZID=Europe/Paris:20261205T200000
+SUMMARY:🏐 🚗 Gigean vs Castries
+LOCATION:Gymnase Bertaud (Castries)\, ROUTE DE SOMMIERES\, 34160 Castries
+GEO:43.6800581;3.9881606
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nCastr
+ ies reçoit Gigean\nLieu : Gymnase Bertaud (Castries)\nAdresse : ROUTE DE 
+ SOMMIERES\, 34160 Castries\nWaze : https://waze.com/ul?ll=43.6800581\,3.98
+ 81606&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.6800581\,3.9881606\nAppli : https://aucunlien34.github.io/garby
+ -volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean vs Castries
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFU007-RFX-marion-cdf@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261213T110000
+DTEND;TZID=Europe/Paris:20261213T150000
+SUMMARY:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
+LOCATION:Halles des Sports (Gigean)\, AVENUE DE BEZIERS\, 34770 Gigean
+GEO:43.496297;3.710209
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 3 (triangulaire)\nÀ domicile\nAdversaires : Narbonne Volley\,
+  U.s. Pontet Volley Avenir\nLieu : Halles des Sports (Gigean)\nAdresse : A
+ VENUE DE BEZIERS\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.496297\,
+ 3.710209&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
+ pi=1&query=43.496297\,3.710209\nAppli : https://aucunlien34.github.io/garb
+ y-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,13 @@
+{
+  "name": "garby-volley",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Garby Volley — matchs, résultats, salles et agendas du volley de la famille",
+  "scripts": {
+    "sync": "node scripts/sync.mjs",
+    "serve": "npx --yes http-server -c-1 -p 8081 ."
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "pdfjs-dist": "3.11.174" }
+}

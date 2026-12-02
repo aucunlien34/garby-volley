@@ -1,0 +1,166 @@
+// Synchronisation (GitHub Action 4×/jour, ou à la main : npm run sync)
+// FSGT : API de volley34.fr ; FFVB : ffvbbeach.org.
+// Produit : data/saison-XXXX.json, data/resultats-XXXX.json, data/salles.json, data/meta.json, ics/*.ics
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { SITE_URL, norm, cleanSpaces, parseNetDate, parisParts, todayParis, saisonCourante, saisonLabel, construireICS } from '../js/core.js';
+import { decouvrir, chargerEquipe, geocoder } from './ffvb.mjs';
+import { VOLLEY34, resultatsVolley34 } from './volley34-resultats.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DATA = path.join(ROOT, 'data');
+const ICS = path.join(ROOT, 'ics');
+const readJson = (f, def) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return def; } };
+const writeJson = (f, o) => fs.writeFileSync(f, JSON.stringify(o, null, 1) + '\n');
+const writeIfChanged = (f, s) => { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== s) { fs.writeFileSync(f, s); return true; } return false; };
+
+const saison = Number(process.argv[2]) || saisonCourante();
+const saisonFfvb = `${saison - 1}/${saison}`;
+const aujourdhui = todayParis();
+console.log(`Saison ${saisonLabel(saison)}`);
+fs.mkdirSync(ICS, { recursive: true });
+
+const config = readJson(path.join(DATA, 'config.json'), null);
+const fSaison = path.join(DATA, `saison-${saison}.json`);
+const fResultats = path.join(DATA, `resultats-${saison}.json`);
+const fSalles = path.join(DATA, 'salles.json');
+const fPoules = path.join(DATA, 'poules-ffvb.json');
+const avant = readJson(fSaison, { equipes: [], matchs: [] });
+const resultatsAvant = readJson(fResultats, { equipes: {} }).equipes;
+const salles = new Map(readJson(fSalles, []).map(s => [s.code, s]));
+const verif = readJson(path.join(DATA, 'salles-verif.json'), {});
+
+// ---------- volley34 (FSGT) ----------
+async function post(service, body) {
+  for (let essai = 1; ; essai++) {
+    try {
+      const r = await fetch(`${VOLLEY34}/WebServices/${service}`, { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      return (await r.json()).d;
+    } catch (e) {
+      if (essai >= 3) throw new Error(`${service} : ${e.message}`);
+      await new Promise(res => setTimeout(res, 3000 * essai));
+    }
+  }
+}
+let v34 = null;
+async function volley34() {
+  if (v34) return v34;
+  const gymnases = (await post('Gymnases.asmx/GetMapsMarker', '')).map(g => {
+    const [lat, lon] = String(g.GPS || '').split('|').map(Number);
+    return { code: `V34-${g.GymnaseCode}`, nom: cleanSpaces(g.NomComplet), adresse: cleanSpaces(g.Adresse).replace(/,+$/, ''), cp: g.CP, ville: cleanSpaces(g.Ville), lat: lat || null, lon: lon || null, verification: 'Base des gymnases de volley34.fr' };
+  });
+  const events = [];
+  for (let i = 0; i < 11; i++) {
+    const m = ((8 + i) % 12) + 1, y = m >= 9 ? saison - 1 : saison;
+    events.push(...await post('Calendriers.asmx/GetCalendar', `{ month:${m}, year:${y}, match:true, tournoi:true, federaux:true, reunion:true, autre:true, saison: ${saison}, equipeCode:""}`));
+  }
+  const vus = new Set();
+  return (v34 = { gymnases, events: events.filter(e => e.CalendarEventType === 'M' && e.MatchCode && !vus.has(e.MatchCode) && vus.add(e.MatchCode)) });
+}
+const COMP_FSGT = { CH: 'Championnat FSGT', CO: 'Coupe Robert Potier' };
+
+async function chargerFsgt(eq) {
+  const { gymnases, events } = await volley34();
+  const gymParNom = new Map(gymnases.map(g => [norm(g.nom), g]));
+  const cible = norm(eq.nom);
+  const matchs = events.filter(e => norm(e.NomLocaux) === cible || norm(e.NomVisiteurs) === cible).map(e => {
+    const { date, heure } = parisParts(parseNetDate(e.CalendarEventStartDate));
+    const lieu = cleanSpaces(e.CalendarEventPlace);
+    const g = gymParNom.get(norm(lieu));
+    if (g) salles.set(g.code, { ...g, ...(verif[g.code] || {}) });
+    return {
+      code: e.MatchCode, equipe: eq.id, competition: COMP_FSGT[e.TypeCompetition] || 'FSGT', date, heure,
+      dom: cleanSpaces(e.NomLocaux), ext: cleanSpaces(e.NomVisiteurs), domicile: norm(e.NomLocaux) === cible,
+      lieu, salle: g ? g.code : null, scores: [], reporte: !!e.MatchReporte,
+    };
+  });
+  // résultats et classements (pages publiques), rattachés aux matchs du calendrier
+  const entrees = (await resultatsVolley34([eq.nom])).get(cible) || [];
+  for (const en of entrees) {
+    const pris = new Set();
+    for (const r of en.matchs) {
+      const m = matchs.find(x => !pris.has(x.code) && norm(x.dom) === norm(r.dom) && norm(x.ext) === norm(r.ext));
+      if (!m) continue;
+      pris.add(m.code);
+      Object.assign(r, { code: m.code, date: m.date });
+      if (r.sd != null) m.scores = [{ dom: r.dom, ext: r.ext, sd: r.sd, se: r.se, detail: r.detail }];
+    }
+    en.matchs.sort((a, b) => (a.date || '9').localeCompare(b.date || '9') || a.journee.localeCompare(b.journee, 'fr', { numeric: true }));
+  }
+  return { matchs, resultats: entrees, nomsFed: [eq.nom] };
+}
+
+// ---------- Toutes les équipes ----------
+let pdfjs = null;
+const poulesCache = readJson(fPoules, {});
+const poulesAJour = poulesCache.saison === saison && poulesCache.verifie === aujourdhui;
+const poules = { saison, verifie: aujourdhui, equipes: { ...(poulesCache.saison === saison ? poulesCache.equipes : {}) } };
+const equipes = [], matchs = [], resultats = {};
+for (const eq of config.equipes) {
+  const prec = { matchs: avant.matchs.filter(m => m.equipe === eq.id), nomsFed: avant.equipes.find(e => e.id === eq.id)?.nomsFed || [], resultats: resultatsAvant[eq.id] || [] };
+  let r = prec;
+  try {
+    if (eq.fed === 'FFVB') {
+      pdfjs ||= (await import('pdfjs-dist/legacy/build/pdf.js')).default;
+      // les poules changent entre les phases : redécouverte une fois par jour
+      if (!poulesAJour || !poules.equipes[eq.id]?.length) {
+        const trouvees = await decouvrir(eq, saisonFfvb);
+        if (trouvees.length) poules.equipes[eq.id] = trouvees;
+      }
+      r = await chargerEquipe(eq, poules.equipes[eq.id] || [], { saisonFfvb, salles, pdfjs });
+    } else r = await chargerFsgt(eq);
+    if (!r.matchs.length && prec.matchs.length) { console.warn(`${eq.id} : aucun match trouvé, données précédentes conservées`); r = prec; }
+    console.log(`${eq.id} : ${r.matchs.length} matchs, ${r.matchs.filter(m => m.scores.length).length} joués${eq.fed === 'FFVB' ? ` (${(poules.equipes[eq.id] || []).map(p => p.poule || p.division).join(', ')})` : ''}`);
+  } catch (e) {
+    console.warn(`${eq.id} indisponible, données précédentes conservées : ${e.message}`);
+  }
+  const personnes = config.personnes.filter(p => p.equipes.includes(eq.id)).map(p => p.id);
+  equipes.push({ id: eq.id, fed: eq.fed, court: eq.court, libelle: eq.libelle, personnes, nomsFed: r.nomsFed });
+  matchs.push(...r.matchs);
+  if (r.resultats.length) resultats[eq.id] = r.resultats;
+}
+writeJson(fPoules, poules);
+
+// ---------- Salles : corrections manuelles, puis localisation des nouvelles ----------
+for (const s of salles.values()) if (verif[s.code]) Object.assign(s, verif[s.code]);
+const motsSalle = t => cleanSpaces(String(t)).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 5 && !/^(gymnase|salle|halle|halles|sports|palais|complexe|sportif)$/.test(w));
+for (const s of salles.values()) {
+  if (!s.aLocaliser) continue;
+  delete s.aLocaliser;
+  // même salle dans la base volley34 (GPS vérifié) ?
+  const g = v34?.gymnases.find(g => g.lat && norm(g.ville) === norm(s.ville) && motsSalle(g.nom).some(w => motsSalle(s.nom).includes(w)));
+  Object.assign(s, g ? { lat: g.lat, lon: g.lon, verification: `Adresse de l'annuaire FFVB ; GPS de volley34 (${g.nom})` } : await geocoder(s));
+}
+writeIfChanged(fSalles, JSON.stringify([...salles.values()].sort((a, b) => a.code.localeCompare(b.code)), null, 1) + '\n');
+
+// ---------- Date de dernière modification de chaque match (DTSTAMP des agendas) ----------
+const empreinte = m => JSON.stringify([m.date, m.heure, m.lieu, m.dom, m.ext, m.scores]);
+const ancien = new Map(avant.matchs.map(m => [`${m.equipe}|${m.code}`, m]));
+for (const m of matchs) {
+  const a = ancien.get(`${m.equipe}|${m.code}`);
+  m.maj = a && empreinte(a) === empreinte(m) ? a.maj : aujourdhui;
+}
+matchs.sort((a, b) => (a.date + (a.heure || '99')).localeCompare(b.date + (b.heure || '99')));
+
+const changeSaison = writeIfChanged(fSaison, JSON.stringify({ saison, equipes, matchs }, null, 1) + '\n');
+writeIfChanged(fResultats, JSON.stringify({ saison, equipes: resultats }, null, 1) + '\n');
+
+// ---------- Agendas : un pour la famille, un par personne ----------
+const sallesMap = new Map([...salles.values()].map(s => [s.code, s]));
+const equipesMap = new Map(equipes.map(e => [e.id, e]));
+const prenoms = id => config.personnes.filter(p => p.equipes.includes(id)).map(p => p.prenom).join(' & ');
+const base = { salles: sallesMap, equipes: equipesMap, prenoms };
+writeIfChanged(path.join(ICS, 'famille.ics'), construireICS({ ...base, nom: 'Volley · famille', matchs, avecPrenom: true }));
+for (const p of config.personnes) {
+  writeIfChanged(path.join(ICS, `${p.id}.ics`), construireICS({ ...base, nom: `Volley · ${p.prenom}`, matchs: matchs.filter(m => p.equipes.includes(m.equipe)) }));
+}
+
+// ---------- Méta ----------
+const fMeta = path.join(DATA, 'meta.json');
+const meta = readJson(fMeta, {});
+Object.assign(meta, { saisonCourante: saison, derniereVerif: aujourdhui, site: SITE_URL });
+if (changeSaison || !meta.derniereMaj) meta.derniereMaj = aujourdhui;
+writeJson(fMeta, meta);
+console.log(`${matchs.length} matchs, ${salles.size} salles, ${Object.keys(resultats).length} équipes avec résultats.`);

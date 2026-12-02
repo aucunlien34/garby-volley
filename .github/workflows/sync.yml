@@ -1,0 +1,38 @@
+name: Synchro volley34 + FFVB
+
+on:
+  schedule:
+    - cron: '23 4,10,16,21 * * *'   # 4 fois par jour (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/config.json', 'data/salles-verif.json', 'js/core.js', 'scripts/**', 'package.json']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Installer les dépendances
+        run: npm ci --no-audit --no-fund
+      - name: Interroger volley34.fr et ffvbbeach.org
+        run: node scripts/sync.mjs
+      - name: Publier les changements
+        run: |
+          git config user.name "garby-volley-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data ics
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Synchro volley34 + FFVB $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push

@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garby Volley//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volley · Matthieu
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-M000407-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261104T203000
+DTEND;TZID=Europe/Paris:20261104T223000
+SUMMARY:🏐 🚗 Club Dorothée vs ASVG/NEW TEAM ONTHE BLOCK · ✅ 3-2
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASVG/NEW TEAM ONTHE BLOCK re
+ çoit ASVG/Club Dorothée\nRésultat : victoire 3-2 contre ASVG/NEW TEAM O
+ NTHE BLOCK (22-25 25-20 31-29 21-25 11-15)\nLieu : Halle des Sports Patric
+ e CANAYER (Gigean)\nAdresse : Avenue de Béziers\, 34770 Gigean\nWaze : ht
+ tps://waze.com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https
+ ://www.google.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : ht
+ tps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs ASVG/NEW TEAM ONTHE BLOCK · ✅ 3-
+ 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000415-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261119T201500
+DTEND;TZID=Europe/Paris:20261119T221500
+SUMMARY:🏐 🚗 Club Dorothée vs ASV2M/Money Time · ✅ 3-2
+LOCATION:Halle des sports (Villeneuve lès Maguelone)\, Allée du Collège\
+ , 34750 Villeneuve lès Maguelone
+GEO:43.534621;3.852532
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASV2M/Money Time reçoit ASVG
+ /Club Dorothée\nRésultat : victoire 3-2 contre ASV2M/Money Time (25-18 2
+ 6-24 21-25 16-25 09-15)\nLieu : Halle des sports (Villeneuve lès Maguelon
+ e)\nAdresse : Allée du Collège\, 34750 Villeneuve lès Maguelone\nWaze :
+  https://waze.com/ul?ll=43.534621\,3.852532&navigate=yes\nGoogle Maps : ht
+ tps://www.google.com/maps/search/?api=1&query=43.534621\,3.852532\nAppli :
+  https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs ASV2M/Money Time · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000419-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261125T203000
+DTEND;TZID=Europe/Paris:20261125T223000
+SUMMARY:🏐 🏠 Club Dorothée vs CLAPIERS/What’s the FOX · ✅ 3-0
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit CLAPI
+ ERS/What’s the FOX\nRésultat : victoire 3-0 contre CLAPIERS/What’s th
+ e FOX (25-12 25-16 25-11)\nLieu : Halle des Sports Patrice CANAYER (Gigean
+ )\nAdresse : Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul
+ ?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com
+ /maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34
+ .github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs CLAPIERS/What’s the FOX · ✅ 3-
+ 0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000427-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261209T203000
+DTEND;TZID=Europe/Paris:20261209T223000
+SUMMARY:🏐 🏠 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VLM/5
+ A Paf Attack!\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse :
+  Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.49414
+ 1\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
+ /?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/g
+ arby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs VLM/5A Paf Attack!
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000431-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261217T204500
+DTEND;TZID=Europe/Paris:20261217T224500
+SUMMARY:🏐 🚗 Club Dorothée vs VCV/Jack'Ass
+LOCATION:Salle Polyvalente (Vailhauquès)\, 34570 Vailhauquès
+GEO:43.669099;3.717802
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCV/Jack'Ass reçoit ASVG/Clu
+ b Dorothée\nLieu : Salle Polyvalente (Vailhauquès)\nAdresse : 34570 Vail
+ hauquès\nWaze : https://waze.com/ul?ll=43.669099\,3.717802&navigate=yes\n
+ Google Maps : https://www.google.com/maps/search/?api=1&query=43.669099\,3
+ .717802\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs VCV/Jack'Ass
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000411-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270106T203000
+DTEND;TZID=Europe/Paris:20270106T223000
+SUMMARY:🏐 🏠 Club Dorothée vs VCCV/Les nouveaux
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCCV/
+ Les nouveaux\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : 
+ Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141
+ \,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/
+ ?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/ga
+ rby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs VCCV/Les nouveaux
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000379-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270113T203000
+DTEND;TZID=Europe/Paris:20270113T223000
+SUMMARY:🏐 🏠 Club Dorothée vs ASVG/NEW TEAM ONTHE BLOCK
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASVG/
+ NEW TEAM ONTHE BLOCK\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAd
+ resse : Avenue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=4
+ 3.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps
+ /search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.gith
+ ub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs ASVG/NEW TEAM ONTHE BLOCK
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000383-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270121T201500
+DTEND;TZID=Europe/Paris:20270121T221500
+SUMMARY:🏐 🚗 Club Dorothée vs VCCV/Les nouveaux
+LOCATION:Halle des Sports (Quissac)\, 150 avenue du Maréchal Juin\, 30260 
+ Quissac
+GEO:43.913026;3.994319
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCCV/Les nouveaux reçoit ASV
+ G/Club Dorothée\nLieu : Halle des Sports (Quissac)\nAdresse : 150 avenue 
+ du Maréchal Juin\, 30260 Quissac\nWaze : https://waze.com/ul?ll=43.913026
+ \,3.994319&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/
+ ?api=1&query=43.913026\,3.994319\nAppli : https://aucunlien34.github.io/ga
+ rby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs VCCV/Les nouveaux
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000387-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270127T203000
+DTEND;TZID=Europe/Paris:20270127T223000
+SUMMARY:🏐 🏠 Club Dorothée vs ASV2M/Money Time
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASV2M
+ /Money Time\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : A
+ venue de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\
+ ,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?
+ api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/gar
+ by-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs ASV2M/Money Time
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000391-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270201T203000
+DTEND;TZID=Europe/Paris:20270201T223000
+SUMMARY:🏐 🚗 Club Dorothée vs CLAPIERS/What’s the FOX
+LOCATION:Gymnase Joël ABATI (Clapiers)\, Rue du Paraguay\, 34830 Clapiers
+GEO:43.652355;3.889964
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nCLAPIERS/What’s the FOX re
+ çoit ASVG/Club Dorothée\nLieu : Gymnase Joël ABATI (Clapiers)\nAdresse 
+ : Rue du Paraguay\, 34830 Clapiers\nWaze : https://waze.com/ul?ll=43.65235
+ 5\,3.889964&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
+ /?api=1&query=43.652355\,3.889964\nAppli : https://aucunlien34.github.io/g
+ arby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs CLAPIERS/What’s the FOX
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000399-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270302T200000
+DTEND;TZID=Europe/Paris:20270302T220000
+SUMMARY:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
+ lier
+GEO:43.624831;3.834872
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
+ VG/Club Dorothée\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue
+  de Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,
+ 3.834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
+ pi=1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garb
+ y-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-M000403-club-dorothee@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270310T203000
+DTEND;TZID=Europe/Paris:20270310T223000
+SUMMARY:🏐 🏠 Club Dorothée vs VCV/Jack'Ass
+LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
+ 4770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCV/J
+ ack'Ass\nLieu : Halle des Sports Patrice CANAYER (Gigean)\nAdresse : Avenu
+ e de Béziers\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\,3.7
+ 08543&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=
+ 1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/garby-v
+ olley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Club Dorothée vs VCV/Jack'Ass
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

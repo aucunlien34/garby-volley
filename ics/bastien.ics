@@ -1,0 +1,280 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garby Volley//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volley · Bastien
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:RMB001-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20260919T173000
+DTEND;TZID=Europe/Paris:20260919T193000
+SUMMARY:🏐 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌ 2-3
+LOCATION:Halle des Sports (Saint Gely du Fesc)\, ALLÉE DES VERRIES\, 34980
+  Saint Gely du Fesc
+GEO:43.679813;3.809165
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nSaint
+ -Gely Volley-Ball 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défa
+ ite 2-3 contre Saint-Gely Volley-Ball 2 (25-23 22-25 21-25 25-20 15-13)\nL
+ ieu : Halle des Sports (Saint Gely du Fesc)\nAdresse : ALLÉE DES VERRIES\
+ , 34980 Saint Gely du Fesc\nWaze : https://waze.com/ul?ll=43.679813\,3.809
+ 165&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&
+ query=43.679813\,3.809165\nAppli : https://aucunlien34.github.io/garby-vol
+ ley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB008-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261003T200000
+DTEND;TZID=Europe/Paris:20261003T220000
+SUMMARY:🏐 🏠 Arago 5 vs Le Cres Volley-Ball 3 · ✅ 3-1
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Le Cres Volley-Ball 3\nRésultat : victoire 3-1
+  contre Le Cres Volley-Ball 3 (25-22 25-23 16-25 25-19)\nLieu : Louis Mart
+ y (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com
+ /ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.
+ com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlie
+ n34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Le Cres Volley-Ball 3 · ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB021-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261010T183000
+DTEND;TZID=Europe/Paris:20261010T203000
+SUMMARY:🏐 🚗 Arago 5 vs Asbam Montpellier 3 · ✅ 3-0
+LOCATION:Gymnase des Arts (Montpellier)\, 36 RUE DE LA CAVALERIE\, 34090 Mo
+ ntpellier
+GEO:43.618012;3.88235
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nAsbam
+  Montpellier 3 reçoit Arago de Sete Volley-Ball 5\nRésultat : victoire 3
+ -0 contre Asbam Montpellier 3 (20-25 16-25 23-25)\nLieu : Gymnase des Arts
+  (Montpellier)\nAdresse : 36 RUE DE LA CAVALERIE\, 34090 Montpellier\nWaze
+  : https://waze.com/ul?ll=43.618012\,3.88235&navigate=yes\nGoogle Maps : h
+ ttps://www.google.com/maps/search/?api=1&query=43.618012\,3.88235\nAppli :
+  https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs Asbam Montpellier 3 · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB034-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261107T200000
+DTEND;TZID=Europe/Paris:20261107T220000
+SUMMARY:🏐 🏠 Arago 5 vs Perpignan Roussillon V.b 2 · ❌ 0-3
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Perpignan Roussillon V.b 2\nRésultat : défait
+ e 0-3 contre Perpignan Roussillon V.b 2 (24-26 21-25 20-25)\nLieu : Louis 
+ Marty (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze
+ .com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.goo
+ gle.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucu
+ nlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Perpignan Roussillon V.b 2 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB040-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261121T180000
+DTEND;TZID=Europe/Paris:20261121T200000
+SUMMARY:🏐 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3
+LOCATION:Gymnase N°2 (Clermont L'Herault)\, CENTRE OMNISPORT\, AVENUE PAUL
+  VALERY\, 34800 Clermont L'Herault
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nVBC C
+ lermontais 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défaite 2-3
+  contre VBC Clermontais 2 (18-25 25-14 24-26 25-17 15-8)\nLieu : Gymnase N
+ °2 (Clermont L'Herault)\nAdresse : CENTRE OMNISPORT\, AVENUE PAUL VALERY\
+ , 34800 Clermont L'Herault\nWaze : https://waze.com/ul?q=CENTRE%20OMNISPOR
+ T%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault&navigate=y
+ es\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=CENTRE%2
+ 0OMNISPORT%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault\n
+ Appli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB047-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261128T160000
+DTEND;TZID=Europe/Paris:20261128T180000
+SUMMARY:🏐 🏠 Arago 5 vs Union Sportive Roubianaise 2 · ✅ 3-0
+LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Union Sportive Roubianaise 2\nRésultat : victo
+ ire 3-0 contre Union Sportive Roubianaise 2 (25-18 25-18 25-21)\nLieu : Ma
+ urice Vie (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://
+ waze.com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www
+ .google.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://
+ aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Union Sportive Roubianaise 2 · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB053-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20261205T200000
+DTEND;TZID=Europe/Paris:20261205T220000
+SUMMARY:🏐 🚗 Arago 5 vs Entente Castries Volley Ball
+LOCATION:Gymnase Bertaud (Castries)\, ROUTE DE SOMMIERES\, 34160 Castries
+GEO:43.6800581;3.9881606
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nEnten
+ te Castries Volley Ball reçoit Arago de Sete Volley-Ball 5\nLieu : Gymnas
+ e Bertaud (Castries)\nAdresse : ROUTE DE SOMMIERES\, 34160 Castries\nWaze 
+ : https://waze.com/ul?ll=43.6800581\,3.9881606&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.6800581\,3.9881606\nAp
+ pli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs Entente Castries Volley Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB060-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270109T200000
+DTEND;TZID=Europe/Paris:20270109T220000
+SUMMARY:🏐 🏠 Arago 5 vs Mende Lozere Volley-Ball 2
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Mende Lozere Volley-Ball 2\nLieu : Louis Marty 
+ (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/u
+ l?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.co
+ m/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien3
+ 4.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Mende Lozere Volley-Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB066-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270116T210000
+DTEND;TZID=Europe/Paris:20270116T230000
+SUMMARY:🏐 🚗 Arago 5 vs Volley Olympique Mezois
+LOCATION:Gerard Rigal (Mèze)\, RUE JULIETTE ET EDOUARD MASSAL\, 34140 Mèz
+ e
+GEO:43.425347;3.600333
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nVolle
+ y Olympique Mezois reçoit Arago de Sete Volley-Ball 5\nLieu : Gerard Riga
+ l (Mèze)\nAdresse : RUE JULIETTE ET EDOUARD MASSAL\, 34140 Mèze\nWaze : 
+ https://waze.com/ul?ll=43.425347\,3.600333&navigate=yes\nGoogle Maps : htt
+ ps://www.google.com/maps/search/?api=1&query=43.425347\,3.600333\nAppli : 
+ https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs Volley Olympique Mezois
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB073-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270130T200000
+DTEND;TZID=Europe/Paris:20270130T220000
+SUMMARY:🏐 🏠 Arago 5 vs Claira Salanque Volley-Ball
+LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Maurice Vie
+  (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/
+ ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.c
+ om/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien
+ 34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Claira Salanque Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB079-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270227T183000
+DTEND;TZID=Europe/Paris:20270227T203000
+SUMMARY:🏐 🚗 Arago 5 vs Asljcroix Argent Montpellier 3
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nAsljc
+ roix Argent Montpellier 3 reçoit Arago de Sete Volley-Ball 5\nLieu : Gymn
+ ase Alain Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\, 34070 Montpe
+ llier\nWaze : https://waze.com/ul?ll=43.590153\,3.868275&navigate=yes\nGoo
+ gle Maps : https://www.google.com/maps/search/?api=1&query=43.590153\,3.86
+ 8275\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago 5 vs Asljcroix Argent Montpellier 3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMB086-bastien-r2@garby-volley
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Paris:20270313T200000
+DTEND;TZID=Europe/Paris:20270313T220000
+SUMMARY:🏐 🏠 Arago 5 vs Ales Agglo Volley Ball 2
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
+ Sete Volley-Ball 5 reçoit Ales Agglo Volley Ball 2\nLieu : Louis Marty (S
+ ete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/ul?
+ ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.com/
+ maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien34.
+ github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Arago 5 vs Ales Agglo Volley Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+{
+ "personnes": [
+  { "id": "marion", "prenom": "Marion", "couleur": "#d6336c", "equipes": ["marion-cf", "marion-cdf"] },
+  { "id": "bastien", "prenom": "Bastien", "couleur": "#1c7ed6", "equipes": ["bastien-r2"] },
+  { "id": "matthieu", "prenom": "Matthieu", "couleur": "#e67700", "equipes": ["club-dorothee"] },
+  { "id": "aude", "prenom": "Aude", "couleur": "#2b8a3e", "equipes": ["club-dorothee"] }
+ ],
+ "equipes": [
+  {
+   "id": "marion-cf", "fed": "FFVB", "court": "Gigean", "libelle": "Juniors/Cadettes féminines · Hérault",
+   "codent": "PTLR34", "club": "0340040", "poules": "^CF"
+  },
+  {
+   "id": "marion-cdf", "fed": "FFVB", "court": "Gigean", "libelle": "Coupe puis Challenge de France M18 féminin",
+   "codent": "ACJEUNES", "club": "0340040", "divisions": "M18 FEMININ"
+  },
+  {
+   "id": "bastien-r2", "fed": "FFVB", "court": "Arago 5", "libelle": "Régionale 2 masculine · Occitanie Est",
+   "codent": "LILR", "club": "0343330", "numero": "5", "poules": "^RM"
+  },
+  {
+   "id": "club-dorothee", "fed": "FSGT", "court": "Club Dorothée", "libelle": "FSGT 34 · ASVG",
+   "nom": "ASVG/Club Dorothée"
+  }
+ ]
+}

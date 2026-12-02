@@ -1,0 +1,207 @@
+// Garby Volley — matchs, résultats, salles et agendas du volley de la famille
+import {
+  esc, todayParis, addDays, fmtDateCourt, fmtDateLong, fmtMois, fmtHeure, saisonLabel,
+  salleAdresse, salleLien, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
+} from './core.js';
+
+const $ = s => document.querySelector(s);
+const etat = {
+  personne: localStorage.getItem('personne') || 'tous',
+  onglet: localStorage.getItem('onglet') || 'matchs',
+  periode: 'avenir',
+};
+let D = null; // données chargées
+
+const charger = async f => { const r = await fetch(`${f}?t=${Date.now()}`, { cache: 'no-store' }); if (!r.ok) throw new Error(`${f} : HTTP ${r.status}`); return r.json(); };
+
+async function demarrer() {
+  try {
+    const [meta, config] = await Promise.all([charger('data/meta.json'), charger('data/config.json')]);
+    const s = meta.saisonCourante;
+    const [saison, resultats, salles] = await Promise.all([charger(`data/saison-${s}.json`), charger(`data/resultats-${s}.json`).catch(() => ({ equipes: {} })), charger('data/salles.json')]);
+    D = {
+      meta, config, saison: s, matchs: saison.matchs, resultats: resultats.equipes,
+      equipes: new Map(saison.equipes.map(e => [e.id, e])),
+      salles: new Map(salles.map(x => [x.code, x])),
+      personnes: new Map(config.personnes.map(p => [p.id, p])),
+    };
+    if (etat.personne !== 'tous' && !D.personnes.has(etat.personne)) etat.personne = 'tous';
+    $('#saison').textContent = saisonLabel(s);
+    afficherPersonnes();
+    afficher();
+  } catch (e) {
+    $('#vue').innerHTML = `<p class="vide">Impossible de charger les données.<br><small>${esc(e.message)}</small></p>`;
+  }
+}
+
+// ---------- Filtre par personne ----------
+function afficherPersonnes() {
+  const puces = [{ id: 'tous', prenom: 'Toute la famille' }, ...D.config.personnes];
+  $('#personnes').innerHTML = puces.map(p => `<button class="puce" data-personne="${p.id}" style="--c:${p.couleur || 'var(--bleu)'}" aria-pressed="${etat.personne === p.id}">${esc(p.prenom)}</button>`).join('');
+}
+$('#personnes').addEventListener('click', e => {
+  const b = e.target.closest('[data-personne]');
+  if (!b) return;
+  etat.personne = b.dataset.personne;
+  localStorage.setItem('personne', etat.personne);
+  afficherPersonnes();
+  afficher();
+});
+const equipesVues = () => [...D.equipes.values()].filter(e => etat.personne === 'tous' || e.personnes.includes(etat.personne));
+const matchsVus = () => { const ids = new Set(equipesVues().map(e => e.id)); return D.matchs.filter(m => ids.has(m.equipe)); };
+const pastilles = eq => eq.personnes.map(id => D.personnes.get(id)).filter(Boolean)
+  .map(p => `<span class="pastille" style="--c:${p.couleur}">${esc(p.prenom)}</span>`).join('');
+
+// ---------- Onglets ----------
+document.querySelector('.onglets').addEventListener('click', e => {
+  const b = e.target.closest('[data-onglet]');
+  if (!b) return;
+  etat.onglet = b.dataset.onglet;
+  localStorage.setItem('onglet', etat.onglet);
+  afficher();
+  window.scrollTo(0, 0);
+});
+function afficher() {
+  document.querySelectorAll('.onglets button').forEach(b => (b.dataset.onglet === etat.onglet ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
+  const vues = { matchs: vueMatchs, resultats: vueResultats, lieux: vueSalles, agendas: vueAgendas };
+  $('#vue').innerHTML = (vues[etat.onglet] || vueMatchs)() + piedDePage();
+}
+const piedDePage = () => `<p class="maj">Données volley34.fr (FSGT) et ffvbbeach.org (FFVB)${D.meta.derniereVerif ? `<br>vérifiées le ${fmtDateLong(D.meta.derniereVerif)}` : ''}</p>`;
+
+// ---------- Matchs ----------
+function jourLibelle(d) {
+  const auj = todayParis();
+  if (d === auj) return 'Aujourd\'hui';
+  if (d === addDays(auj, 1)) return 'Demain';
+  return fmtDateCourt(d).replace(/\/\d{4}$/, '');
+}
+function boutonsSalle(s, lieu) {
+  const cible = s || { nom: lieu };
+  if (!s && /à confirmer/i.test(lieu)) return '';
+  return `<div class="boutons"><a class="btn waze" href="${salleLien(cible, 'waze')}" target="_blank" rel="noopener">🚙 Waze</a><a class="btn" href="${salleLien(cible, 'maps')}" target="_blank" rel="noopener">🗺️ Plan</a></div>`;
+}
+function blocScores(m, eq) {
+  const res = scoresVus(m, eq.nomsFed || []);
+  if (!res.length) return '';
+  return `<div class="score">${res.map(r => `<div><span class="res ${r.gagne ? 'g' : 'p'}">${r.gagne ? 'Victoire' : 'Défaite'} ${r.pour}-${r.contre}</span>${m.adversaires?.length > 1 ? ` contre ${esc(r.adversaire)}` : ''}${r.detail ? ` <small>(${esc(r.detail)})</small>` : ''}</div>`).join('')}</div>`;
+}
+function carteMatch(m, prochain = false) {
+  const eq = D.equipes.get(m.equipe);
+  const s = D.salles.get(m.salle);
+  return `<article class="carte${prochain ? ' prochain' : ''}">
+    <div class="haut"><span class="date">${jourLibelle(m.date)}</span><span class="heure">${m.heure ? fmtHeure(m.heure) : 'heure à confirmer'}</span>
+      <span class="badge${m.domicile ? '' : ' ext'}">${m.domicile ? '🏠 Domicile' : '🚗 Extérieur'}</span><span class="qui">${pastilles(eq)}</span></div>
+    <div class="affiche"><b>${esc(eq.court)}</b> vs ${esc(adversaire(m))}</div>
+    <div class="compet">${esc(m.tour || eq.libelle)}</div>
+    ${blocScores(m, eq)}
+    <div class="lieu">📍 ${esc(m.lieu)}${s ? `<br><small class="note" style="margin:0">${esc(salleAdresse(s))}</small>` : ''}</div>
+    ${m.date >= todayParis() ? boutonsSalle(s, m.lieu) : ''}
+  </article>`;
+}
+function vueMatchs() {
+  const auj = todayParis();
+  const tous = matchsVus();
+  const avenir = tous.filter(m => m.date >= auj && !m.scores.length);
+  const joues = tous.filter(m => m.date < auj || m.scores.length).reverse();
+  const liste = etat.periode === 'avenir' ? avenir : joues;
+  let html = `<div class="bascule" role="group" aria-label="Période">
+    <button data-periode="avenir" aria-pressed="${etat.periode === 'avenir'}">À venir (${avenir.length})</button>
+    <button data-periode="joues" aria-pressed="${etat.periode === 'joues'}">Joués (${joues.length})</button></div>`;
+  if (!liste.length) return html + `<p class="vide">${etat.periode === 'avenir' ? 'Aucun match à venir.' : 'Aucun match joué pour l\'instant.'}</p>`;
+  let mois = '';
+  liste.forEach((m, i) => {
+    const mo = fmtMois(m.date);
+    if (mo !== mois) { mois = mo; html += `<div class="mois">${mo}</div>`; }
+    html += carteMatch(m, etat.periode === 'avenir' && i === 0);
+  });
+  return html;
+}
+$('#vue').addEventListener('click', e => {
+  const b = e.target.closest('[data-periode]');
+  if (b) { etat.periode = b.dataset.periode; afficher(); return; }
+  const c = e.target.closest('[data-copier]');
+  if (c) copier(c.dataset.copier);
+});
+
+// ---------- Résultats ----------
+function tableClassement(cl) {
+  if (!cl.length) return '';
+  return `<table><thead><tr><th>#</th><th class="nom">Équipe</th><th>Pts</th><th>J</th><th>G</th><th>P</th><th title="Différence de sets">±S</th></tr></thead><tbody>
+    ${cl.map(r => `<tr class="${r.nous ? 'nous' : ''}"><td>${r.rang}</td><td class="nom">${esc(r.nom)}</td><td>${r.pts}</td><td>${r.j}</td><td>${r.g}</td><td>${r.p}</td><td>${r.ds > 0 ? '+' : ''}${r.ds}</td></tr>`).join('')}
+  </tbody></table>`;
+}
+function listeScores(ms, eq) {
+  const joues = ms.filter(m => m.sd != null);
+  if (!joues.length) return '<p class="note">Pas encore de match joué.</p>';
+  return `<div class="res-matchs">${joues.map(m => {
+    const [r] = scoresVus({ scores: [m] }, eq.nomsFed || []);
+    return `<div><span class="j">${m.date ? fmtDateCourt(m.date).replace(/\/\d{4}$/, '') : esc(m.journee)}</span><span>${esc(r.adversaire)}</span><span class="s ${r.gagne ? 'g' : 'p'}" style="color:var(--${r.gagne ? 'vert' : 'rouge'})">${r.pour}-${r.contre}</span></div>`;
+  }).join('')}</div>`;
+}
+function vueResultats() {
+  const eqs = equipesVues();
+  return eqs.map(eq => {
+    const entrees = [...(D.resultats[eq.id] || [])].filter(en => en.classement.length || en.matchs.length).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    const blocs = entrees.length ? entrees.map((en, i) => {
+      const contenu = `${tableClassement(en.classement)}${listeScores(en.matchs, eq)}<p class="note"><a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>`;
+      // coupes : le tour le plus récent ouvert, les précédents repliés
+      return i === 0 || !en.date ? `<h3 class="compet" style="margin:12px 0 0">${esc(en.titre)}</h3>${contenu}` : `<details><summary>${esc(en.titre)}</summary>${contenu}</details>`;
+    }).join('') : '<p class="note">Pas encore de résultat.</p>';
+    return `<section class="carte"><div class="equipe-titre"><b>${esc(eq.court)}</b><span class="compet">${esc(eq.libelle)}</span><span class="qui">${pastilles(eq)}</span></div>${blocs}</section>`;
+  }).join('') || '<p class="vide">Aucune équipe.</p>';
+}
+
+// ---------- Salles ----------
+function vueSalles() {
+  const auj = todayParis();
+  const parSalle = new Map();
+  for (const m of matchsVus()) {
+    const cle = m.salle || m.lieu;
+    if (/à confirmer/i.test(cle)) continue;
+    const x = parSalle.get(cle) || parSalle.set(cle, { s: D.salles.get(m.salle), lieu: m.lieu, matchs: [] }).get(cle);
+    x.matchs.push(m);
+  }
+  const liste = [...parSalle.values()].map(x => ({ ...x, prochain: x.matchs.find(m => m.date >= auj && !m.scores.length) }));
+  const aVenir = liste.filter(x => x.prochain).sort((a, b) => a.prochain.date.localeCompare(b.prochain.date));
+  const passees = liste.filter(x => !x.prochain).sort((a, b) => (a.s?.nom || a.lieu).localeCompare(b.s?.nom || b.lieu, 'fr'));
+  const carte = x => {
+    const qui = [...new Set(x.matchs.flatMap(m => D.equipes.get(m.equipe).personnes))].map(id => D.personnes.get(id)).filter(Boolean);
+    return `<article class="carte"><div class="haut"><b>${esc(x.s?.nom || x.lieu)}</b><span class="qui">${qui.map(p => `<span class="pastille" style="--c:${p.couleur}">${esc(p.prenom)}</span>`).join('')}</span></div>
+      <div class="compet">${esc(x.s ? salleAdresse(x.s) : x.lieu)}</div>
+      ${x.prochain ? `<div class="lieu">Prochain match : <b>${jourLibelle(x.prochain.date)}${x.prochain.heure ? ` à ${fmtHeure(x.prochain.heure)}` : ''}</b> · ${esc(D.equipes.get(x.prochain.equipe).court)} vs ${esc(adversaire(x.prochain))}</div>` : ''}
+      ${boutonsSalle(x.s, x.lieu)}</article>`;
+  };
+  return `<h2>Prochains déplacements</h2>${aVenir.map(carte).join('') || '<p class="note">Aucune salle à venir.</p>'}
+    ${passees.length ? `<details><summary>Salles des matchs passés (${passees.length})</summary>${passees.map(carte).join('')}</details>` : ''}`;
+}
+
+// ---------- Agendas ----------
+const plateforme = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(navigator.userAgent) ? 'android' : 'autre';
+function carteAgenda(fichier, titre, sousTitre, couleur) {
+  const ios = `<a class="btn${plateforme === 'ios' ? ' plein' : ''}" href="${icsWebcal(fichier)}">📱 iPhone / iPad</a>`;
+  const android = `<a class="btn${plateforme === 'android' ? ' plein' : ''}" href="${icsGoogle(fichier)}" target="_blank" rel="noopener">🤖 Android (Google Agenda)</a>`;
+  return `<article class="carte agenda"><div class="haut"><b>${esc(titre)}</b>${couleur ? `<span class="qui"><span class="pastille" style="--c:${couleur}">${esc(titre)}</span></span>` : ''}</div>
+    <div class="compet">${esc(sousTitre)}</div>
+    <div class="boutons">${plateforme === 'android' ? android + ios : ios + android}<button class="btn" data-copier="${icsHttps(fichier)}">📋 Copier le lien</button></div></article>`;
+}
+function vueAgendas() {
+  const personnes = etat.personne === 'tous' ? D.config.personnes : [D.personnes.get(etat.personne)];
+  const equipesDe = p => p.equipes.map(id => D.equipes.get(id)?.court && `${D.equipes.get(id).court} (${D.equipes.get(id).libelle})`).filter(Boolean).join(' · ');
+  return `<h2>S'abonner aux matchs</h2>
+    <p class="note">L'agenda se met à jour tout seul : nouveaux matchs, changements d'horaire ou de salle, et score une fois le match joué. Rappel la veille de chaque match.</p>
+    ${etat.personne === 'tous' ? carteAgenda('famille.ics', 'Toute la famille', 'Tous les matchs, avec le prénom dans le titre') : ''}
+    ${personnes.map(p => carteAgenda(`${p.id}.ics`, p.prenom, equipesDe(p), p.couleur)).join('')}
+    <section class="carte aide"><b>📱 Sur iPhone</b><ol><li>Touchez « iPhone / iPad ».</li><li>Confirmez avec « S'abonner », puis « Ajouter ».</li></ol>
+    <p>Pour régler la fréquence de mise à jour : Réglages › Calendrier › Comptes › Abonnements.</p></section>
+    <section class="carte aide"><b>🤖 Sur Android</b><ol><li>Touchez « Android (Google Agenda) » : la page Google Agenda s'ouvre dans le navigateur. Elle doit être connectée au même compte Google que le téléphone.</li>
+    <li>Confirmez avec « Ajouter ».</li><li>Dans l'appli Agenda : Menu › Paramètres, touchez le nouvel agenda et activez « Synchroniser ».</li></ol>
+    <p>Si le bouton ne fonctionne pas : « Copier le lien », puis sur calendar.google.com › Autres agendas › + › À partir de l'URL. Google rafraîchit les abonnements toutes les quelques heures.</p></section>`;
+}
+async function copier(texte) {
+  try { await navigator.clipboard.writeText(texte); toast('Lien copié'); } catch { prompt('Copiez ce lien :', texte); }
+}
+let tToast;
+function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('vu'); clearTimeout(tToast); tToast = setTimeout(() => el.classList.remove('vu'), 1800); }
+
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js');
+demarrer();

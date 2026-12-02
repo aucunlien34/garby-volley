@@ -1,0 +1,212 @@
+[
+ {
+  "code": "0115113-sallemunicipale",
+  "nom": "Salle Municipale",
+  "adresse": "AVENUE DES LOISIRS",
+  "cp": "11200",
+  "ville": "Roubia",
+  "lat": 43.246057,
+  "lon": 2.794862,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0340040-halledessports",
+  "nom": "Halle des Sports",
+  "adresse": "AVENUE DE BEZIERS",
+  "cp": "34700",
+  "ville": "Gigean",
+  "lat": 43.485693,
+  "lon": 3.700678,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0340040-hallesdessports",
+  "nom": "Halles des Sports",
+  "adresse": "AVENUE DE BEZIERS",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.496297,
+  "lon": 3.710209,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0343330-louismarty",
+  "nom": "Louis Marty",
+  "adresse": "RUE DES GERFAUTS",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0343330-mauricevie",
+  "nom": "Maurice Vie",
+  "adresse": "RUE DES GERFAUTS",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0344410-gymnasealaincolas",
+  "nom": "Gymnase Alain Colas",
+  "adresse": "222 RUE DE L'ARNEL",
+  "cp": "34070",
+  "ville": "Montpellier",
+  "lat": 43.590153,
+  "lon": 3.868275,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0345002-gymnasedesarts",
+  "nom": "Gymnase des Arts",
+  "adresse": "36 RUE DE LA CAVALERIE",
+  "cp": "34090",
+  "ville": "Montpellier",
+  "lat": 43.618012,
+  "lon": 3.88235,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0345657-gerardrigal",
+  "nom": "Gerard Rigal",
+  "adresse": "RUE JULIETTE ET EDOUARD MASSAL",
+  "cp": "34140",
+  "ville": "Mèze",
+  "lat": 43.425347,
+  "lon": 3.600333,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0347099-gymnasen2",
+  "nom": "Gymnase N°2",
+  "adresse": "CENTRE OMNISPORT, AVENUE PAUL VALERY",
+  "cp": "34800",
+  "ville": "Clermont L'Herault",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ {
+  "code": "0347228-gymnasebertaud",
+  "nom": "Gymnase Bertaud",
+  "adresse": "ROUTE DE SOMMIERES",
+  "cp": "34160",
+  "ville": "Castries",
+  "lat": 43.6800581,
+  "lon": 3.9881606,
+  "verification": "Adresse de l'annuaire FFVB ; GPS de volley34 (Gymnase Babeth BERTAUD (Castries))"
+ },
+ {
+  "code": "0347482-gymnasedulido",
+  "nom": "Gymnase du Lido",
+  "adresse": "Complexe sportif du Lido, Boulevard Joliot-Curie",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.395586,
+  "lon": 3.664962,
+  "verification": "Absent de l'annuaire FFVB : complexe sportif du Lido localisé avec OpenStreetMap (bd Joliot-Curie)"
+ },
+ {
+  "code": "0347482-gymnaseferrari",
+  "nom": "Gymnase Ferrari",
+  "adresse": "2 RUE BAUDIN",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.409352,
+  "lon": 3.699162,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0348589-gymnasejeanmoulin",
+  "nom": "Gymnase Jean Moulin",
+  "adresse": "",
+  "cp": "34920",
+  "ville": "Le Cres",
+  "lat": 43.648161,
+  "lon": 3.942075,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ {
+  "code": "0349271-sallemarieamelielefur",
+  "nom": "Salle Marie Amelie le Fur",
+  "adresse": "515 AV. DE LA MONNAIE",
+  "cp": "34170",
+  "ville": "Castelnau le Lez",
+  "lat": 43.645512,
+  "lon": 3.916822,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0349336-halledessports",
+  "nom": "Halle des Sports",
+  "adresse": "ALLÉE DES VERRIES",
+  "cp": "34980",
+  "ville": "Saint Gely du Fesc",
+  "lat": 43.679813,
+  "lon": 3.809165,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "V34-CLAPIERS",
+  "nom": "Gymnase Joël ABATI (Clapiers)",
+  "adresse": "Rue du Paraguay",
+  "cp": "34830",
+  "ville": "Clapiers",
+  "lat": 43.652355,
+  "lon": 3.889964,
+  "verification": "Base des gymnases de volley34.fr"
+ },
+ {
+  "code": "V34-GIGEAN",
+  "nom": "Halle des Sports Patrice CANAYER (Gigean)",
+  "adresse": "Avenue de Béziers",
+  "cp": "34770",
+  "ville": "Gigean",
+  "lat": 43.494141,
+  "lon": 3.708543,
+  "verification": "Base des gymnases de volley34.fr"
+ },
+ {
+  "code": "V34-MTP_RABELAIS",
+  "nom": "Gymnase François RABELAIS (Alco)",
+  "adresse": "Rue de Malbosc",
+  "cp": "34070",
+  "ville": "Montpellier",
+  "lat": 43.624831,
+  "lon": 3.834872,
+  "verification": "Base des gymnases de volley34.fr"
+ },
+ {
+  "code": "V34-QUISSAC",
+  "nom": "Halle des Sports (Quissac)",
+  "adresse": "150 avenue du Maréchal Juin",
+  "cp": "30260",
+  "ville": "Quissac",
+  "lat": 43.913026,
+  "lon": 3.994319,
+  "verification": "Base des gymnases de volley34.fr"
+ },
+ {
+  "code": "V34-V2M_HALLES_SPORTS",
+  "nom": "Halle des sports (Villeneuve lès Maguelone)",
+  "adresse": "Allée du Collège",
+  "cp": "34750",
+  "ville": "Villeneuve lès Maguelone",
+  "lat": 43.534621,
+  "lon": 3.852532,
+  "verification": "Base des gymnases de volley34.fr"
+ },
+ {
+  "code": "V34-VAILHAUQUES_SALLE_POLYV",
+  "nom": "Salle Polyvalente (Vailhauquès)",
+  "adresse": "",
+  "cp": "34570",
+  "ville": "Vailhauquès",
+  "lat": 43.669099,
+  "lon": 3.717802,
+  "verification": "Base des gymnases de volley34.fr"
+ }
+]
