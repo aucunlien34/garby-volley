@@ -168,8 +168,8 @@ UID:2027-M000407-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261104T203000
 DTEND;TZID=Europe/Paris:20261104T223000
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASVG/NEW TEAM ONTHE 
- BLOCK · ✅ 3-2
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs ASVG/NEW T
+ EAM ONTHE BLOCK · ✅ 3-2
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -182,8 +182,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASVG/NEW TEAM ONTHE BLOCK re
  tps://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASVG/NEW TEAM ON
- THE BLOCK · ✅ 3-2
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs ASVG/N
+ EW TEAM ONTHE BLOCK · ✅ 3-2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -283,8 +283,8 @@ UID:2027-M000415-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261119T201500
 DTEND;TZID=Europe/Paris:20261119T221500
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/Money Time · 
- ✅ 3-2
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/Mone
+ y Time · ✅ 3-2
 LOCATION:Halle des sports (Villeneuve lès Maguelone)\, Allée du Collège\
  , 34750 Villeneuve lès Maguelone
 GEO:43.534621;3.852532
@@ -297,8 +297,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nASV2M/Money Time reçoit ASVG
   https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/Money Time
-  · ✅ 3-2
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs ASV2M/
+ Money Time · ✅ 3-2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -330,8 +330,8 @@ UID:2027-M000419-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261125T203000
 DTEND;TZID=Europe/Paris:20261125T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs CLAPIERS/What’s th
- e FOX · ✅ 3-0
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs CLAPIERS/W
+ hat’s the FOX · ✅ 3-0
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -344,8 +344,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit CLAPI
  .github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs CLAPIERS/What’
- s the FOX · ✅ 3-0
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs CLAPIE
+ RS/What’s the FOX · ✅ 3-0
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -437,7 +437,8 @@ UID:2027-M000427-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261209T203000
 DTEND;TZID=Europe/Paris:20261209T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A Paf Attack!
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A Paf
+  Attack!
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -449,8 +450,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VLM/5
  arby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A Paf Attac
- k!
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VLM/5A
+  Paf Attack!
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -482,7 +483,8 @@ UID:2027-M000431-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261217T204500
 DTEND;TZID=Europe/Paris:20261217T224500
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCV/Jack'Ass
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VCV/Jack'A
+ ss
 LOCATION:Salle Polyvalente (Vailhauquès)\, 34570 Vailhauquès
 GEO:43.669099;3.717802
 DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCV/Jack'Ass reçoit ASVG/Clu
@@ -492,7 +494,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCV/Jack'Ass reçoit ASVG/Clu
  .717802\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCV/Jack'Ass
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VCV/Ja
+ ck'Ass
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -501,7 +504,8 @@ UID:2027-M000411-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270106T203000
 DTEND;TZID=Europe/Paris:20270106T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCCV/Les nouveaux
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VCCV/Les n
+ ouveaux
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -513,8 +517,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCCV/
  rby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCCV/Les nouveau
- x
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VCCV/L
+ es nouveaux
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -543,8 +547,8 @@ UID:2027-M000379-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270113T203000
 DTEND;TZID=Europe/Paris:20270113T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASVG/NEW TEAM ONTHE 
- BLOCK
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs ASVG/NEW T
+ EAM ONTHE BLOCK
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -556,8 +560,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASVG/
  ub.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASVG/NEW TEAM ON
- THE BLOCK
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs ASVG/N
+ EW TEAM ONTHE BLOCK
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -587,7 +591,8 @@ UID:2027-M000383-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270121T201500
 DTEND;TZID=Europe/Paris:20270121T221500
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCCV/Les nouveaux
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VCCV/Les n
+ ouveaux
 LOCATION:Halle des Sports (Quissac)\, 150 avenue du Maréchal Juin\, 30260 
  Quissac
 GEO:43.913026;3.994319
@@ -599,8 +604,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCCV/Les nouveaux reçoit ASV
  rby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VCCV/Les nouveau
- x
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VCCV/L
+ es nouveaux
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -609,7 +614,8 @@ UID:2027-M000387-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270127T203000
 DTEND;TZID=Europe/Paris:20270127T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/Money Time
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/Mone
+ y Time
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -621,7 +627,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit ASV2M
  by-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/Money Time
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs ASV2M/
+ Money Time
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -650,8 +657,8 @@ UID:2027-M000391-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270201T203000
 DTEND;TZID=Europe/Paris:20270201T223000
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs CLAPIERS/What’s th
- e FOX
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs CLAPIERS/W
+ hat’s the FOX
 LOCATION:Gymnase Joël ABATI (Clapiers)\, Rue du Paraguay\, 34830 Clapiers
 GEO:43.652355;3.889964
 DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nCLAPIERS/What’s the FOX re
@@ -662,8 +669,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nCLAPIERS/What’s the FOX re
  arby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs CLAPIERS/What’
- s the FOX
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs CLAPIE
+ RS/What’s the FOX
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -693,7 +700,8 @@ UID:2027-M000399-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270302T200000
 DTEND;TZID=Europe/Paris:20270302T220000
-SUMMARY:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A Paf Attack!
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A Paf
+  Attack!
 LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
  lier
 GEO:43.624831;3.834872
@@ -705,8 +713,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
  y-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A Paf Attac
- k!
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🚗 Club Dorothée vs VLM/5A
+  Paf Attack!
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -715,7 +723,8 @@ UID:2027-M000403-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270310T203000
 DTEND;TZID=Europe/Paris:20270310T223000
-SUMMARY:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCV/Jack'Ass
+SUMMARY:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VCV/Jack'A
+ ss
 LOCATION:Halle des Sports Patrice CANAYER (Gigean)\, Avenue de Béziers\, 3
  4770 Gigean
 GEO:43.494141;3.708543
@@ -727,7 +736,8 @@ DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VCV/J
  olley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Matthieu & Aude · 🏠 Club Dorothée vs VCV/Jack'Ass
+DESCRIPTION:🏐 Bastien & Matthieu & Aude · 🏠 Club Dorothée vs VCV/Ja
+ ck'Ass
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
