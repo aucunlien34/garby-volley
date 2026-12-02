@@ -1,12 +1,9 @@
+/* Thème sombre permanent */
 :root {
-  --fond: #f3f5f8; --carte: #fff; --texte: #1d2430; --doux: #5f6b7a; --ligne: #e2e7ee;
-  --bleu: #1c5fae; --bleu-clair: #e7f0fb; --vert: #2b8a3e; --rouge: #c92a2a; --jaune: #fff4d6;
+  --fond: #11151b; --carte: #1b2129; --texte: #e8ecf1; --doux: #9aa6b4; --ligne: #2c3440;
+  --bleu: #6aa8ef; --bleu-clair: #1c2a3c; --vert: #51cf66; --rouge: #ff6b6b; --jaune: #3a3220;
   --rayon: 14px; --ombre: 0 1px 2px rgba(20, 30, 50, .06), 0 2px 8px rgba(20, 30, 50, .05);
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --fond: #11151b; --carte: #1b2129; --texte: #e8ecf1; --doux: #9aa6b4; --ligne: #2c3440;
-    --bleu: #6aa8ef; --bleu-clair: #1c2a3c; --vert: #51cf66; --rouge: #ff6b6b; --jaune: #3a3220; }
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -45,8 +42,7 @@ h2:first-child { margin-top: 6px; }
 .date { font-weight: 650; }
 .heure { color: var(--doux); }
 .badge { font-size: .75rem; padding: 2px 8px; border-radius: 999px; background: var(--bleu-clair); color: var(--bleu); font-weight: 600; }
-.badge.ext { background: var(--jaune); color: #8a5a00; }
-@media (prefers-color-scheme: dark) { .badge.ext { color: #f3c46b; } }
+.badge.ext { background: var(--jaune); color: #f3c46b; }
 .qui { margin-left: auto; display: flex; gap: 4px; }
 .pastille { font-size: .72rem; padding: 2px 7px; border-radius: 999px; color: #fff; background: var(--c); font-weight: 600; }
 .affiche { margin: 6px 0 2px; font-size: 1.02rem; }
