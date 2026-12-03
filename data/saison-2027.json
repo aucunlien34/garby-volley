@@ -489,21 +489,6 @@
    "maj": "2026-12-02"
   },
   {
-   "code": "2027-M000427",
-   "equipe": "club-dorothee",
-   "competition": "Championnat FSGT",
-   "date": "2026-12-09",
-   "heure": "20:30",
-   "dom": "ASVG/Club Dorothée",
-   "ext": "VLM/5A Paf Attack!",
-   "domicile": true,
-   "lieu": "Halle Patrice Canayer (Gigean)",
-   "salle": "V34-GIGEAN",
-   "scores": [],
-   "reporte": false,
-   "maj": "2026-12-02"
-  },
-  {
    "code": "RFU007-RFX",
    "equipe": "marion-cdf",
    "competition": "Challenge de France",
