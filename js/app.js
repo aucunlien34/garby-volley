@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 6; // à augmenter avec CACHE dans sw.js
+const VERSION = 7; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -107,6 +107,7 @@ function carteMatch(m, prochain = false) {
   return `<article class="carte${prochain ? ' prochain' : ''}">
     <div class="haut"><span class="date">${jourLibelle(m.date)}</span><span class="heure">${m.heure ? fmtHeure(m.heure) : 'heure à confirmer'}</span>
       <span class="badge${m.domicile ? '' : ' ext'}">${m.domicile ? '🏠 Domicile' : '🚗 Extérieur'}</span><span class="qui">${pastilles(eq)}</span></div>
+    ${m.reporte || m.dateDouteuse ? `<div class="haut">${m.reporte ? `<span class="badge alerte">Reporté${m.dateOrigine && m.dateOrigine !== m.date ? ` (prévu le ${fmtDateCourt(m.dateOrigine)})` : ''}</span>` : ''}${m.dateDouteuse ? '<span class="badge alerte">Date à confirmer avec la FSGT</span>' : ''}</div>` : ''}
     <div class="affiche"><b>${esc(eq.court)}</b> vs ${esc(adversaire(m))}</div>
     <div class="compet">${esc(m.tour || eq.libelle)}</div>
     ${blocScores(m, eq)}

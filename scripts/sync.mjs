@@ -53,8 +53,9 @@ async function volley34() {
     return { code: `V34-${g.GymnaseCode}`, nom: cleanSpaces(g.NomComplet), nomSimple: cleanSpaces(g.Nom), adresse: cleanSpaces(g.Adresse).replace(/,+$/, ''), cp: g.CP, ville: cleanSpaces(g.Ville), lat: lat || null, lon: lon || null, verification: 'Base des gymnases de volley34.fr' };
   });
   const events = [];
-  for (let i = 0; i < 11; i++) {
-    const m = ((8 + i) % 12) + 1, y = m >= 9 ? saison - 1 : saison;
+  // volley34 range les matchs à leur date retenue (FinalDate) : on lit aussi l'année d'avant (dates mal saisies)
+  for (let i = 0; i < 24; i++) {
+    const m = ((8 + i) % 12) + 1, y = saison - 2 + Math.floor((8 + i) / 12);
     events.push(...await post('Calendriers.asmx/GetCalendar', `{ month:${m}, year:${y}, match:true, tournoi:true, federaux:true, reunion:true, autre:true, saison: ${saison}, equipeCode:""}`));
   }
   const vus = new Set();
@@ -67,14 +68,20 @@ async function chargerFsgt(eq) {
   const gymParNom = new Map(gymnases.map(g => [norm(g.nom), g]));
   const cible = norm(eq.nom);
   const matchs = events.filter(e => norm(e.NomLocaux) === cible || norm(e.NomVisiteurs) === cible).map(e => {
-    const { date, heure } = parisParts(parseNetDate(e.CalendarEventStartDate));
+    // FinalDate = date retenue après report ; CalendarEventStartDate = date d'origine
+    const origine = parseNetDate(e.CalendarEventStartDate);
+    let debut = parseNetDate(e.FinalDate || e.CalendarEventStartDate), douteux = false;
+    // date antérieure à la saison = faute de frappe d'année sur volley34 : ramenée dans la saison et signalée
+    if (parisParts(debut).date < `${saison - 1}-08-01`) { debut = new Date(debut); debut.setFullYear(debut.getFullYear() + 1); douteux = true; }
+    const { date, heure } = parisParts(debut);
     const lieu = cleanSpaces(e.CalendarEventPlace);
     const g = gymParNom.get(norm(lieu));
     if (g) salles.set(g.code, { ...g, ...(verif[g.code] || {}) });
     return {
       code: e.MatchCode, equipe: eq.id, competition: COMP_FSGT[e.TypeCompetition] || 'FSGT', date, heure,
       dom: cleanSpaces(e.NomLocaux), ext: cleanSpaces(e.NomVisiteurs), domicile: norm(e.NomLocaux) === cible,
-      lieu, salle: g ? g.code : null, scores: [], reporte: !!e.MatchReporte,
+      lieu, salle: g ? g.code : null, scores: [],
+      reporte: !!e.MatchReporte || +debut !== +origine, dateOrigine: parisParts(origine).date, ...(douteux ? { dateDouteuse: true } : {}),
     };
   });
   // résultats et classements (pages publiques), rattachés aux matchs du calendrier

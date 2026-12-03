@@ -242,6 +242,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-M000399-club-dorothee@garby-volley
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Paris:20261208T200000
+DTEND;TZID=Europe/Paris:20261208T220000
+SUMMARY:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
+ lier
+GEO:43.624831;3.834872
+DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
+ VG/Club Dorothée\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue
+  de Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,
+ 3.834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
+ pi=1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garb
+ y-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-M000431-club-dorothee@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261217T204500
@@ -442,23 +463,21 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-M000399-club-dorothee@garby-volley
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Paris:20270302T200000
-DTEND;TZID=Europe/Paris:20270302T220000
-SUMMARY:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
-LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
- lier
-GEO:43.624831;3.834872
-DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
- VG/Club Dorothée\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue
-  de Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,
- 3.834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
- pi=1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garb
- y-volley/
+UID:2027-M000427-club-dorothee@garby-volley
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Paris:20270303T203000
+DTEND;TZID=Europe/Paris:20270303T223000
+SUMMARY:🏐 🏠 Club Dorothée vs VLM/5A Paf Attack!
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:FSGT 34 · ASVG\nÀ domicile\nASVG/Club Dorothée reçoit VLM/5
+ A Paf Attack!\nLieu : Halle Patrice Canayer (Gigean)\nAdresse : Rue Paul L
+ angevin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\,3.708543&
+ navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&quer
+ y=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 🚗 Club Dorothée vs VLM/5A Paf Attack!
+DESCRIPTION:🏐 🏠 Club Dorothée vs VLM/5A Paf Attack!
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

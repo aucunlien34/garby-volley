@@ -238,6 +238,7 @@
     }
    ],
    "reporte": false,
+   "dateOrigine": "2026-11-04",
    "maj": "2026-12-02"
   },
   {
@@ -366,6 +367,7 @@
     }
    ],
    "reporte": false,
+   "dateOrigine": "2026-11-19",
    "maj": "2026-12-02"
   },
   {
@@ -412,6 +414,7 @@
     }
    ],
    "reporte": false,
+   "dateOrigine": "2026-11-25",
    "maj": "2026-12-02"
   },
   {
@@ -489,6 +492,22 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "2027-M000399",
+   "equipe": "club-dorothee",
+   "competition": "Championnat FSGT",
+   "date": "2026-12-08",
+   "heure": "20:00",
+   "dom": "VLM/5A Paf Attack!",
+   "ext": "ASVG/Club Dorothée",
+   "domicile": false,
+   "lieu": "Gymnase François RABELAIS (Alco)",
+   "salle": "V34-MTP_RABELAIS",
+   "scores": [],
+   "reporte": true,
+   "dateOrigine": "2027-03-02",
+   "maj": "2026-12-03"
+  },
+  {
    "code": "RFU007-RFX",
    "equipe": "marion-cdf",
    "competition": "Challenge de France",
@@ -520,6 +539,7 @@
    "salle": "V34-VAILHAUQUES_SALLE_POLYV",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2026-12-17",
    "maj": "2026-12-02"
   },
   {
@@ -535,6 +555,7 @@
    "salle": "V34-GIGEAN",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-01-06",
    "maj": "2026-12-02"
   },
   {
@@ -564,6 +585,7 @@
    "salle": "V34-GIGEAN",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-01-13",
    "maj": "2026-12-02"
   },
   {
@@ -593,6 +615,7 @@
    "salle": "V34-QUISSAC",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-01-21",
    "maj": "2026-12-02"
   },
   {
@@ -608,6 +631,7 @@
    "salle": "V34-GIGEAN",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-01-27",
    "maj": "2026-12-02"
   },
   {
@@ -637,6 +661,7 @@
    "salle": "V34-CLAPIERS",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-02-01",
    "maj": "2026-12-02"
   },
   {
@@ -654,19 +679,21 @@
    "maj": "2026-12-02"
   },
   {
-   "code": "2027-M000399",
+   "code": "2027-M000427",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
-   "date": "2027-03-02",
-   "heure": "20:00",
-   "dom": "VLM/5A Paf Attack!",
-   "ext": "ASVG/Club Dorothée",
-   "domicile": false,
-   "lieu": "Gymnase François RABELAIS (Alco)",
-   "salle": "V34-MTP_RABELAIS",
+   "date": "2027-03-03",
+   "heure": "20:30",
+   "dom": "ASVG/Club Dorothée",
+   "ext": "VLM/5A Paf Attack!",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "V34-GIGEAN",
    "scores": [],
-   "reporte": false,
-   "maj": "2026-12-02"
+   "reporte": true,
+   "dateOrigine": "2026-12-09",
+   "dateDouteuse": true,
+   "maj": "2026-12-03"
   },
   {
    "code": "2027-M000403",
@@ -681,6 +708,7 @@
    "salle": "V34-GIGEAN",
    "scores": [],
    "reporte": false,
+   "dateOrigine": "2027-03-10",
    "maj": "2026-12-02"
   },
   {
