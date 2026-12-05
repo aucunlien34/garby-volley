@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 8; // à augmenter avec CACHE dans sw.js
+const VERSION = 9; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -314,10 +314,35 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible' && Date.now() - chargeA > 30 * 60 * 1000) { chargeA = Date.now(); demarrer(); }
 });
-// bouton du pied de page : nouvelle version si elle existe, sinon simple rechargement
-async function majManuelle() {
-  toast('Recherche d’une mise à jour…');
-  try { await (await navigator.serviceWorker?.getRegistration())?.update(); } catch { /* hors ligne */ }
-  setTimeout(() => location.reload(), 800);
+// ---------- Mise à jour automatique (comme ASVG) ----------
+// À l'ouverture et à chaque retour sur l'appli : version en ligne (lue dans sw.js) ≠ version installée
+// → caches vidés et rechargement, sans rien demander.
+async function versionEnLigne() {
+  const r = await fetch('sw.js?t=' + Date.now(), { cache: 'no-store' });
+  const v = (await r.text()).match(/garby-volley-v(\d+)/)?.[1];
+  return v ? +v : null;
 }
+async function mettreAJourAppli() {
+  toast('Nouvelle version : mise à jour…');
+  try {
+    await (await navigator.serviceWorker?.getRegistration())?.update();
+    for (const k of await caches.keys()) await caches.delete(k);
+  } catch { /* rien */ }
+  setTimeout(() => location.reload(), 600);
+}
+async function verifierVersion(manuel = false) {
+  try {
+    const v = await versionEnLigne();
+    if (!v || v <= VERSION) { if (manuel) toast(`Appli à jour (version ${VERSION})`); return; }
+    // une seule tentative automatique par version et par quart d'heure (le site met jusqu'à 10 min à servir les nouveaux fichiers)
+    const essai = JSON.parse(localStorage.getItem('garby-maj') || '{}');
+    if (!manuel && essai.v === v && Date.now() - essai.t < 15 * 60 * 1000) return;
+    localStorage.setItem('garby-maj', JSON.stringify({ v, t: Date.now() }));
+    mettreAJourAppli();
+  } catch { if (manuel) toast('Vérification impossible (connexion internet ?)'); }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') verifierVersion(); });
+setTimeout(verifierVersion, 3000);
+// bouton du pied de page
+function majManuelle() { toast('Recherche d’une mise à jour…'); verifierVersion(true); }
 demarrer();
