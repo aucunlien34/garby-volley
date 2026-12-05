@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 7; // à augmenter avec CACHE dans sw.js
+const VERSION = 8; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -94,8 +94,32 @@ function jourLibelle(d) {
 function boutonsSalle(s, lieu) {
   const cible = s || { nom: lieu };
   if (!s && /à confirmer/i.test(lieu)) return '';
-  return `<div class="boutons"><a class="btn waze" href="${salleLien(cible, 'waze')}" target="_blank" rel="noopener">🚙 Waze</a><a class="btn" href="${salleLien(cible, 'maps')}" target="_blank" rel="noopener">🗺️ Plan</a></div>`;
+  const bouton = (type, texte, cls) => `<a class="btn${cls}" href="${salleLien(cible, type)}" data-appli="${esc(lienAppli(cible, type) || '')}" target="_blank" rel="noopener">${texte}</a>`;
+  return `<div class="boutons">${bouton('waze', '🚙 Waze', ' waze')}${bouton('maps', '🗺️ Plan', '')}</div>`;
 }
+// Lien qui ouvre directement l'appli Waze / Plans du téléphone, sans passer par le navigateur.
+// Android : lien « intent » (repli automatique sur le site si l'appli manque) ; iPhone : waze:// et Plans d'Apple.
+function lienAppli(s, type) {
+  if (plateforme === 'autre') return null;
+  const web = salleLien(s, type);
+  if (plateforme === 'android') {
+    const paquet = type === 'waze' ? 'com.waze' : 'com.google.android.apps.maps';
+    return `intent://${web.slice('https://'.length)}#Intent;scheme=https;package=${paquet};S.browser_fallback_url=${encodeURIComponent(web)};end`;
+  }
+  const pos = s.lat && s.lon ? `${s.lat},${s.lon}` : null;
+  const q = encodeURIComponent(s.adresse ? salleAdresse(s) : `${s.nom}, ${s.cp || ''} ${s.ville || ''}`);
+  if (type === 'waze') return `waze://?${pos ? `ll=${pos}` : `q=${q}`}&navigate=yes`;
+  return pos ? `maps://?ll=${pos}&q=${encodeURIComponent(s.nom || pos)}` : `maps://?q=${q}`;
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-appli]');
+  if (!a || !a.dataset.appli) return;
+  e.preventDefault();
+  const web = a.href;
+  location.href = a.dataset.appli;
+  // iPhone sans Waze : rien ne s'ouvre, on se rabat sur le site
+  if (plateforme === 'ios' && a.dataset.appli.startsWith('waze:')) setTimeout(() => { if (!document.hidden) location.href = web; }, 1500);
+});
 function blocScores(m, eq) {
   const res = scoresVus(m, eq.nomsFed || []);
   if (!res.length) return '';
