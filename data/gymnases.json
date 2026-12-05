@@ -659,30 +659,16 @@
  {
   "code": "34160-gbabethbertaud",
   "nom": "Gymnase Babeth Bertaud",
-  "adresse": "",
+  "adresse": "Route de Sommières",
   "cp": "34160",
   "ville": "Castries",
   "dep": "34",
-  "lat": 43.6800581,
-  "lon": 3.9881606,
-  "verification": "GPS de volley34.fr",
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)",
   "feds": [
+   "FFVB",
    "FSGT"
-  ],
-  "clubs": []
- },
- {
-  "code": "34160-gbertaud",
-  "nom": "Gymnase Bertaud",
-  "adresse": "Route de Sommieres",
-  "cp": "34160",
-  "ville": "Castries",
-  "dep": "34",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
-  "feds": [
-   "FFVB"
   ],
   "clubs": [
    "Entente Castries Volley Ball"

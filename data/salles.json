@@ -91,13 +91,13 @@
  },
  {
   "code": "0347228-gymnasebertaud",
-  "nom": "Gymnase Bertaud",
-  "adresse": "ROUTE DE SOMMIERES",
+  "nom": "Gymnase Babeth Bertaud",
+  "adresse": "Route de Sommières",
   "cp": "34160",
   "ville": "Castries",
-  "lat": 43.6800581,
-  "lon": 3.9881606,
-  "verification": "Adresse de l'annuaire FFVB ; GPS de volley34 (Gymnase Babeth BERTAUD (Castries))"
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
  },
  {
   "code": "0347482-gymnasedulido",

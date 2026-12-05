@@ -472,7 +472,7 @@
    "dom": "Castries",
    "ext": "Gigean",
    "domicile": false,
-   "lieu": "Gymnase Bertaud (Castries)",
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
    "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-02"
@@ -486,7 +486,7 @@
    "dom": "Entente Castries Volley Ball",
    "ext": "Arago de Sete Volley-Ball 5",
    "domicile": false,
-   "lieu": "Gymnase Bertaud (Castries)",
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
    "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-02"
@@ -692,7 +692,6 @@
    "scores": [],
    "reporte": true,
    "dateOrigine": "2026-12-09",
-   "dateDouteuse": true,
    "maj": "2026-12-03"
   },
   {

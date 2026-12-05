@@ -548,6 +548,18 @@
     "classement": [
      {
       "rang": 1,
+      "nom": "VCV/Jack'Ass",
+      "pts": 10,
+      "j": 5,
+      "g": 2,
+      "p": 3,
+      "f": 0,
+      "ds": 1,
+      "dp": 4,
+      "nous": false
+     },
+     {
+      "rang": 2,
       "nom": "VCCV/Les nouveaux",
       "pts": 9,
       "j": 3,
@@ -559,7 +571,7 @@
       "nous": false
      },
      {
-      "rang": 2,
+      "rang": 3,
       "nom": "ASVG/Club Dorothée",
       "pts": 9,
       "j": 3,
@@ -569,18 +581,6 @@
       "ds": 5,
       "dp": 50,
       "nous": true
-     },
-     {
-      "rang": 3,
-      "nom": "VCV/Jack'Ass",
-      "pts": 9,
-      "j": 4,
-      "g": 2,
-      "p": 2,
-      "f": 0,
-      "ds": 3,
-      "dp": 25,
-      "nous": false
      },
      {
       "rang": 4,
@@ -596,6 +596,18 @@
      },
      {
       "rang": 5,
+      "nom": "ASV2M/Money Time",
+      "pts": 5,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": 1,
+      "dp": 11,
+      "nous": false
+     },
+     {
+      "rang": 6,
       "nom": "CLAPIERS/What’s the FOX",
       "pts": 3,
       "j": 4,
@@ -604,18 +616,6 @@
       "f": 0,
       "ds": -7,
       "dp": -98,
-      "nous": false
-     },
-     {
-      "rang": 6,
-      "nom": "ASV2M/Money Time",
-      "pts": 2,
-      "j": 1,
-      "g": 0,
-      "p": 1,
-      "f": 0,
-      "ds": -1,
-      "dp": -10,
       "nous": false
      },
      {

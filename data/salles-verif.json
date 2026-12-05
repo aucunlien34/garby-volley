@@ -58,5 +58,32 @@
   "lat": 43.494141,
   "lon": 3.708543,
   "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
+ },
+ "0347228-gymnasebertaud": {
+  "nom": "Gymnase Babeth Bertaud",
+  "adresse": "Route de Sommières",
+  "cp": "34160",
+  "ville": "Castries",
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
+ },
+ "34160-gbabethbertaud": {
+  "nom": "Gymnase Babeth Bertaud",
+  "adresse": "Route de Sommières",
+  "cp": "34160",
+  "ville": "Castries",
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
+ },
+ "34160-gbertaud": {
+  "nom": "Gymnase Babeth Bertaud",
+  "adresse": "Route de Sommières",
+  "cp": "34160",
+  "ville": "Castries",
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
  }
 }

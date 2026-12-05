@@ -227,14 +227,15 @@ DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20261205T200000
 DTEND;TZID=Europe/Paris:20261205T220000
 SUMMARY:🏐 🚗 Arago 5 vs Entente Castries Volley Ball
-LOCATION:Gymnase Bertaud (Castries)\, ROUTE DE SOMMIERES\, 34160 Castries
-GEO:43.6800581;3.9881606
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
 DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nEnten
  te Castries Volley Ball reçoit Arago de Sete Volley-Ball 5\nLieu : Gymnas
- e Bertaud (Castries)\nAdresse : ROUTE DE SOMMIERES\, 34160 Castries\nWaze 
- : https://waze.com/ul?ll=43.6800581\,3.9881606&navigate=yes\nGoogle Maps :
-  https://www.google.com/maps/search/?api=1&query=43.6800581\,3.9881606\nAp
- pli : https://aucunlien34.github.io/garby-volley/
+ e Babeth Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castrie
+ s\nWaze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle 
+ Maps : https://www.google.com/maps/search/?api=1&query=43.680688\,3.989453
+ \nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 5 vs Entente Castries Volley Ball

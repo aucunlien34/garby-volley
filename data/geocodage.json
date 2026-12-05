@@ -265,9 +265,9 @@
  },
  "34160-gbertaud": {
   "adresse": "Route de Sommieres",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+  "lat": 43.680688,
+  "lon": 3.989453,
+  "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
  },
  "34170-romainbarras": {
   "adresse": "Pds Chaban Delmas, 515, Avenue de la Monnaie",
