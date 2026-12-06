@@ -103,3 +103,25 @@ details summary { cursor: pointer; color: var(--bleu); font-size: .9rem; margin-
 .icone-tuto { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; padding: 0 4px; border: 1px solid var(--ligne); border-radius: 6px; background: var(--fond); color: var(--bleu); font-weight: 700; line-height: 1; vertical-align: middle; }
 .lien-maj{background:none;border:0;padding:4px 0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;opacity:.8}
 .badge.alerte { background: rgba(224, 49, 49, .18); color: #ff8787; }
+.cliquable { cursor: pointer; }
+.res-matchs .cliquable:active, .carte.cliquable:active { opacity: .8; }
+dialog#fiche { border: 0; padding: 0; background: var(--carte); color: var(--texte); border-radius: var(--rayon); width: min(560px, calc(100% - 24px)); max-height: calc(100% - 40px); box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
+dialog#fiche::backdrop { background: rgba(0, 0, 0, .6); }
+.fiche { padding: 12px 16px 16px; }
+.fiche h2 { margin: 4px 0 2px; font-size: 1.2rem; }
+.fiche-haut { display: flex; align-items: center; justify-content: space-between; }
+.fermer { background: none; border: 0; color: var(--doux); font-size: 1.3rem; cursor: pointer; padding: 4px 8px; }
+.fiche-res { margin: 12px 0; }
+.fiche-res .res { font-weight: 650; }
+.fiche-res .res.g { color: var(--vert); }
+.fiche-res .res.p { color: var(--rouge); }
+table.sets { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+table.sets th { color: var(--doux); font-weight: 500; font-size: .75rem; }
+table.sets td, table.sets th { padding: 6px 3px; text-align: center; border-bottom: 1px solid var(--ligne); }
+table.sets td.nom { text-align: left; font-size: .88rem; max-width: 8em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+table.sets tr.nous td.nom { font-weight: 700; }
+table.sets td { color: var(--doux); }
+table.sets td.nom, table.sets td.gagne { color: var(--texte); }
+table.sets td.gagne { font-weight: 700; }
+table.sets td.total { border-left: 1px solid var(--ligne); font-size: 1.05rem; }
+table.sets td.total.gagne { color: var(--vert); }
