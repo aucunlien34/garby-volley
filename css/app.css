@@ -125,3 +125,15 @@ table.sets td.nom, table.sets td.gagne { color: var(--texte); }
 table.sets td.gagne { font-weight: 700; }
 table.sets td.total { border-left: 1px solid var(--ligne); font-size: 1.05rem; }
 table.sets td.total.gagne { color: var(--vert); }
+/* menu dépliant des personnes */
+.personnes { position: relative; display: block; overflow: visible; }
+.menu-choix { display: flex; align-items: center; gap: 8px; width: 100%; border: 1.5px solid var(--ligne); background: var(--fond); color: var(--texte); border-radius: 12px; padding: 8px 12px; font: inherit; font-size: .98rem; cursor: pointer; text-align: left; }
+.menu-choix .fleche { margin-left: auto; color: var(--doux); transition: transform .15s; }
+.menu-choix[aria-expanded="true"] .fleche { transform: rotate(180deg); }
+.point { flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
+.menu-liste { position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 10; list-style: none; margin: 0; padding: 6px; background: var(--carte); border: 1px solid var(--ligne); border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, .45); }
+.menu-liste li { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 8px; cursor: pointer; }
+.menu-liste li:hover, .menu-liste li[aria-selected="true"] { background: var(--bleu-clair); }
+.menu-liste li span:not(.point):not(.coche) { display: flex; flex-direction: column; min-width: 0; }
+.menu-liste small { color: var(--doux); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.menu-liste .coche { margin-left: auto; color: var(--bleu); font-weight: 700; }

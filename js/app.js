@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 11; // à augmenter avec CACHE dans sw.js
+const VERSION = 12; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -39,11 +39,19 @@ async function demarrer() {
 }
 
 // ---------- Filtre par personne ----------
-function afficherPersonnes() {
-  const puces = [{ id: 'tous', prenom: 'Toute la famille' }, ...D.config.personnes];
-  $('#personnes').innerHTML = puces.map(p => `<button class="puce" data-personne="${p.id}" style="--c:${p.couleur || 'var(--bleu)'}" aria-pressed="${etat.personne === p.id}">${esc(p.prenom)}</button>`).join('');
+// menu dépliant : le choix en cours, puis la liste (Famille, Marion, Bastien, Parents, Amis) avec leurs équipes
+function afficherPersonnes(ouvert = false) {
+  const choix = [{ id: 'tous', prenom: 'Famille', detail: 'Tous les matchs de la famille' }, ...D.config.personnes.map(p => ({
+    ...p, detail: p.equipes.map(id => D.equipes.get(id)?.court).filter(Boolean).join(' · '),
+  }))];
+  const actuel = choix.find(p => p.id === etat.personne) || choix[0];
+  const point = p => `<span class="point" style="--c:${p.couleur || 'var(--bleu)'}"></span>`;
+  $('#personnes').innerHTML = `<button class="menu-choix" data-menu aria-expanded="${ouvert}" aria-haspopup="listbox">${point(actuel)}<b>${esc(actuel.prenom)}</b><span class="fleche" aria-hidden="true">▾</span></button>
+    ${ouvert ? `<ul class="menu-liste" role="listbox">${choix.map(p => `<li role="option" aria-selected="${p.id === actuel.id}" data-personne="${p.id}">${point(p)}<span><b>${esc(p.prenom)}</b><small>${esc(p.detail)}</small></span>${p.id === actuel.id ? '<span class="coche">✓</span>' : ''}</li>`).join('')}</ul>` : ''}`;
 }
 $('#personnes').addEventListener('click', e => {
+  e.stopPropagation(); // sinon le clic d'ouverture refermerait aussitôt le menu
+  if (e.target.closest('[data-menu]')) { afficherPersonnes(!$('#personnes .menu-liste')); return; }
   const b = e.target.closest('[data-personne]');
   if (!b) return;
   etat.personne = b.dataset.personne;
@@ -51,6 +59,9 @@ $('#personnes').addEventListener('click', e => {
   afficherPersonnes();
   afficher();
 });
+// toucher ailleurs ou Échap : le menu se referme
+document.addEventListener('click', e => { if (D && $('#personnes .menu-liste') && !e.target.closest('#personnes')) afficherPersonnes(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && D && $('#personnes .menu-liste')) afficherPersonnes(); });
 // « Toute la famille » : sans les équipes suivies seulement par les Amis
 const deLaFamille = e => e.personnes.some(id => !D.personnes.get(id)?.horsFamille);
 const equipesVues = () => [...D.equipes.values()].filter(e => etat.personne === 'tous' ? deLaFamille(e) : e.personnes.includes(etat.personne));
