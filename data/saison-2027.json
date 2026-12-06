@@ -474,8 +474,17 @@
    "domicile": false,
    "lieu": "Gymnase Babeth Bertaud (Castries)",
    "salle": "0347228-gymnasebertaud",
-   "scores": [],
-   "maj": "2026-12-02"
+   "scores": [
+    {
+     "dom": "Castries",
+     "ext": "Gigean",
+     "sd": 2,
+     "se": 3,
+     "forfait": false,
+     "detail": "25-12 21-25 23-25 25-18 13-15"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "RMB053",
@@ -488,8 +497,17 @@
    "domicile": false,
    "lieu": "Gymnase Babeth Bertaud (Castries)",
    "salle": "0347228-gymnasebertaud",
-   "scores": [],
-   "maj": "2026-12-02"
+   "scores": [
+    {
+     "dom": "Entente Castries Volley Ball",
+     "ext": "Arago de Sete Volley-Ball 5",
+     "sd": 1,
+     "se": 3,
+     "forfait": false,
+     "detail": "19-25 18-25 26-24 19-25"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "2027-M000399",

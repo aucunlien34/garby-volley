@@ -184,22 +184,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CFCA013-marion-cf@garby-volley
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261205T180000
 DTEND;TZID=Europe/Paris:20261205T200000
-SUMMARY:🏐 🚗 Gigean vs Castries
+SUMMARY:🏐 🚗 Gigean vs Castries · ✅ 3-2
 LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
  stries
 GEO:43.680688;3.989453
 DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nCastr
- ies reçoit Gigean\nLieu : Gymnase Babeth Bertaud (Castries)\nAdresse : Ro
+ ies reçoit Gigean\nRésultat : victoire 3-2 contre Castries (25-12 21-25 
+ 23-25 25-18 13-15)\nLieu : Gymnase Babeth Bertaud (Castries)\nAdresse : Ro
  ute de Sommières\, 34160 Castries\nWaze : https://waze.com/ul?ll=43.68068
  8\,3.989453&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
  /?api=1&query=43.680688\,3.989453\nAppli : https://aucunlien34.github.io/g
  arby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 🚗 Gigean vs Castries
+DESCRIPTION:🏐 🚗 Gigean vs Castries · ✅ 3-2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

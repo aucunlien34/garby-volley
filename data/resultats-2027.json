@@ -20,45 +20,45 @@
      {
       "rang": 2,
       "nom": "Gigean",
-      "pts": 9,
-      "j": 4,
-      "g": 3,
+      "pts": 11,
+      "j": 5,
+      "g": 4,
       "p": 1,
       "f": 0,
-      "ds": 6,
+      "ds": 7,
       "nous": true
      },
      {
       "rang": 3,
-      "nom": "Castries",
-      "pts": 8,
-      "j": 4,
+      "nom": "Gignac",
+      "pts": 10,
+      "j": 5,
       "g": 3,
-      "p": 1,
+      "p": 2,
       "f": 0,
-      "ds": 3,
+      "ds": 4,
       "nous": false
      },
      {
       "rang": 4,
-      "nom": "Gignac",
-      "pts": 7,
-      "j": 4,
-      "g": 2,
+      "nom": "Castries",
+      "pts": 9,
+      "j": 5,
+      "g": 3,
       "p": 2,
       "f": 0,
-      "ds": 1,
+      "ds": 2,
       "nous": false
      },
      {
       "rang": 5,
       "nom": "Le Cres",
       "pts": 4,
-      "j": 5,
+      "j": 6,
       "g": 1,
-      "p": 4,
+      "p": 5,
       "f": 0,
-      "ds": -6,
+      "ds": -9,
       "nous": false
      },
      {
@@ -117,6 +117,17 @@
       "se": 2,
       "forfait": false,
       "detail": "15-25 25-18 15-25 25-20 16-14"
+     },
+     {
+      "code": "CFCA013",
+      "journee": "J5",
+      "date": "2026-12-05",
+      "dom": "Castries",
+      "ext": "Gigean",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-12 21-25 23-25 25-18 13-15"
      }
     ]
    }
@@ -363,23 +374,23 @@
      {
       "rang": 4,
       "nom": "Saint-Gely Volley-Ball 2",
-      "pts": 12,
-      "j": 6,
-      "g": 4,
+      "pts": 15,
+      "j": 7,
+      "g": 5,
       "p": 2,
       "f": 0,
-      "ds": 5,
+      "ds": 8,
       "nous": false
      },
      {
       "rang": 5,
       "nom": "Arago de Sete Volley-Ball 5",
-      "pts": 11,
-      "j": 6,
-      "g": 3,
+      "pts": 14,
+      "j": 7,
+      "g": 4,
       "p": 3,
       "f": 0,
-      "ds": 3,
+      "ds": 5,
       "nous": true
      },
      {
@@ -397,11 +408,11 @@
       "rang": 7,
       "nom": "Volley Olympique Mezois",
       "pts": 8,
-      "j": 7,
+      "j": 8,
       "g": 4,
-      "p": 2,
+      "p": 3,
       "f": 1,
-      "ds": 1,
+      "ds": -2,
       "nous": false
      },
      {
@@ -430,11 +441,11 @@
       "rang": 10,
       "nom": "Entente Castries Volley Ball",
       "pts": 6,
-      "j": 7,
+      "j": 8,
       "g": 2,
-      "p": 5,
+      "p": 6,
       "f": 0,
-      "ds": -7,
+      "ds": -9,
       "nous": false
      },
      {
@@ -537,6 +548,17 @@
       "se": 0,
       "forfait": false,
       "detail": "25-18 25-18 25-21"
+     },
+     {
+      "code": "RMB053",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Entente Castries Volley Ball",
+      "ext": "Arago de Sete Volley-Ball 5",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 18-25 26-24 19-25"
      }
     ]
    }
