@@ -85,6 +85,30 @@
    "nomsFed": [
     "Sete Volley-Ball Club 2"
    ]
+  },
+  {
+   "id": "amis-castries-r1f",
+   "fed": "FFVB",
+   "court": "Castries 1",
+   "libelle": "Régionale 1 féminine · Occitanie Est",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": [
+    "Entente Castries Volley Ball 1"
+   ]
+  },
+  {
+   "id": "amis-mauguio-m18f",
+   "fed": "FFVB",
+   "court": "Mauguio",
+   "libelle": "Juniors/Cadettes féminines (junior mixte) · Hérault",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": [
+    "Mauguio Junior Mixte"
+   ]
   }
  ],
  "matchs": [
@@ -133,6 +157,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RFA001",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-09-19",
+   "heure": "18:00",
+   "dom": "Perpignan Roussillon V.b 1",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Gymnase Alsina (Perpignan)",
+   "salle": "0668467-gymnasealsina",
+   "scores": [
+    {
+     "dom": "Perpignan Roussillon V.b 1",
+     "ext": "Entente Castries Volley Ball 1",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-18 16-25 25-16 25-21"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "PMA002",
@@ -253,6 +300,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA010",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-10-03",
+   "heure": "19:00",
+   "dom": "M.j.c. Coursan",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Michel Barriere (Coursan)",
+   "salle": "0119381-michelbarriere",
+   "scores": [
+    {
+     "dom": "M.j.c. Coursan",
+     "ext": "Entente Castries Volley Ball 1",
+     "sd": 1,
+     "se": 3,
+     "forfait": false,
+     "detail": "17-25 20-25 25-23 19-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB008",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -294,6 +364,29 @@
      "se": 0,
      "forfait": false,
      "detail": "25-20 25-16 25-19"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "CFDA001",
+   "equipe": "amis-mauguio-m18f",
+   "competition": "JUNIORS CADETTES 1ère phase POULE D",
+   "date": "2026-10-10",
+   "heure": "15:30",
+   "dom": "Mauguio Junior Mixte",
+   "ext": "Sete VBC",
+   "domicile": true,
+   "lieu": "Gymnase Etang de L'Or (Mauguio)",
+   "salle": "0348496-gymnaseetangdelor",
+   "scores": [
+    {
+     "dom": "Mauguio Junior Mixte",
+     "ext": "Sete VBC",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "18-25 20-25 23-25"
     }
    ],
    "maj": "2026-12-06"
@@ -363,6 +456,29 @@
      "se": 2,
      "forfait": false,
      "detail": "24-26 17-25 26-24 26-24 15-8"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA012",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-10-10",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Le Cres Volley-Ball 2",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [
+    {
+     "dom": "Entente Castries Volley Ball 1",
+     "ext": "Le Cres Volley-Ball 2",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-12 25-16 25-19"
     }
    ],
    "maj": "2026-12-06"
@@ -445,6 +561,29 @@
      "se": 3,
      "forfait": false,
      "detail": "21-25 21-25 13-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA019",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-10-17",
+   "heure": "18:00",
+   "dom": "Volley Ball de Gignac 2",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Halle des Sports Gilles Fermau (Gignac)",
+   "salle": "0348292-halledessportsgillesfermau",
+   "scores": [
+    {
+     "dom": "Volley Ball de Gignac 2",
+     "ext": "Entente Castries Volley Ball 1",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "29-27 25-12 19-25 25-17"
     }
    ],
    "maj": "2026-12-06"
@@ -533,6 +672,29 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CFDA006",
+   "equipe": "amis-mauguio-m18f",
+   "competition": "JUNIORS CADETTES 1ère phase POULE D",
+   "date": "2026-11-07",
+   "heure": "16:30",
+   "dom": "Asbam",
+   "ext": "Mauguio Junior Mixte",
+   "domicile": false,
+   "lieu": "Gymnase les Arts (Montpellier)",
+   "salle": "0345002-gymnaselesarts",
+   "scores": [
+    {
+     "dom": "Asbam",
+     "ext": "Mauguio Junior Mixte",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-14 25-16 25-20"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "PMA022",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -577,6 +739,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RFA023",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-11-07",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Bousquet Bedarieux V.b.",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [
+    {
+     "dom": "Entente Castries Volley Ball 1",
+     "ext": "Bousquet Bedarieux V.b.",
+     "sd": 2,
+     "se": 3,
+     "forfait": false,
+     "detail": "18-25 29-27 25-20 23-25 10-15"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "CFCA005",
@@ -646,6 +831,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "CFDA008",
+   "equipe": "amis-mauguio-m18f",
+   "competition": "JUNIORS CADETTES 1ère phase POULE D",
+   "date": "2026-11-15",
+   "heure": "10:30",
+   "dom": "Mauguio Junior Mixte",
+   "ext": "Montpellier Castelnau VB 2",
+   "domicile": true,
+   "lieu": "Gymnase Etang de L'Or (Mauguio)",
+   "salle": "0348496-gymnaseetangdelor",
+   "scores": [
+    {
+     "dom": "Mauguio Junior Mixte",
+     "ext": "Montpellier Castelnau VB 2",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "14-25 25-13 25-10 26-24"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "RG4002-RFX",
@@ -790,6 +998,29 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RFA028",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-11-21",
+   "heure": "19:30",
+   "dom": "Mhscvb Academy Lattes 3",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Gymnase Brigitte Geiler Safer (Lattes)",
+   "salle": "0349150-gymnasebrigittegeilersafer",
+   "scores": [
+    {
+     "dom": "Mhscvb Academy Lattes 3",
+     "ext": "Entente Castries Volley Ball 1",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "15-25 20-25 19-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "PMA029",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -835,6 +1066,29 @@
    "reporte": false,
    "dateOrigine": "2026-11-25",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "CFDA011",
+   "equipe": "amis-mauguio-m18f",
+   "competition": "JUNIORS CADETTES 1ère phase POULE D",
+   "date": "2026-11-28",
+   "heure": "14:00",
+   "dom": "Mhscvb Academy Lattes",
+   "ext": "Mauguio Junior Mixte",
+   "domicile": false,
+   "lieu": "Gymnase Brigitte Geiler Safer (Lattes)",
+   "salle": "0349150-gymnasebrigittegeilersafer",
+   "scores": [
+    {
+     "dom": "Mhscvb Academy Lattes",
+     "ext": "Mauguio Junior Mixte",
+     "sd": 1,
+     "se": 3,
+     "forfait": false,
+     "detail": "22-25 25-18 21-25 23-25"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "CFCA012",
@@ -929,6 +1183,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA034",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-11-28",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Arago de Sete Volley-Ball",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [
+    {
+     "dom": "Entente Castries Volley Ball 1",
+     "ext": "Arago de Sete Volley-Ball",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-15 25-18 22-25 25-22"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "PMA038",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -947,6 +1224,29 @@
      "se": 2,
      "forfait": false,
      "detail": "33-35 25-22 25-16 23-25 15-13"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "CFDA015",
+   "equipe": "amis-mauguio-m18f",
+   "competition": "JUNIORS CADETTES 1ère phase POULE D",
+   "date": "2026-12-05",
+   "heure": "15:30",
+   "dom": "Mauguio Junior Mixte",
+   "ext": "Marseillan",
+   "domicile": true,
+   "lieu": "Gymnase Etang de L'Or (Mauguio)",
+   "salle": "0348496-gymnaseetangdelor",
+   "scores": [
+    {
+     "dom": "Mauguio Junior Mixte",
+     "ext": "Marseillan",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-19 14-25 25-23 25-18"
     }
    ],
    "maj": "2026-12-06"
@@ -1035,6 +1335,20 @@
    "reporte": true,
    "dateOrigine": "2027-03-02",
    "maj": "2026-12-03"
+  },
+  {
+   "code": "RFA037",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2026-12-08",
+   "heure": "21:00",
+   "dom": "AS.sp. V.b Mauguio 2",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Gymnase de L'Etang de L'Or (Mauguio)",
+   "salle": "0348496-gymnasedeletangdelor",
+   "scores": [],
+   "maj": "2026-12-06"
   },
   {
    "code": "RFU007-RFX",
@@ -1149,6 +1463,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RFA045",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-01-09",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Asljcroix Argent Montpellier 2",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000379",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1189,6 +1517,20 @@
    "domicile": false,
    "lieu": "Gymnase Alain Colas (Montpellier)",
    "salle": "0344410-gymnasealaincolas",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA046",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-01-16",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Perpignan Roussillon V.b 1",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
   },
@@ -1281,6 +1623,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA055",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-01-30",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "M.j.c. Coursan",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000391",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1339,6 +1695,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA057",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-02-28",
+   "heure": "14:00",
+   "dom": "Le Cres Volley-Ball 2",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Gymnase Jean Moulin (Le Cres)",
+   "salle": "0348589-gymnasejeanmoulin",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000427",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1379,6 +1749,20 @@
    "domicile": true,
    "lieu": "Louis Marty (Sete)",
    "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA064",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-03-06",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Volley Ball de Gignac 2",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
   },
@@ -1455,6 +1839,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA068",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-03-20",
+   "heure": "20:00",
+   "dom": "Bousquet Bedarieux V.b.",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Rene Char (Bedarieux)",
+   "salle": "0348857-renechar",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMA072",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -1465,6 +1863,20 @@
    "domicile": false,
    "lieu": "Gymnase Alsina (Perpignan)",
    "salle": "0668467-gymnasealsina",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA073",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-03-27",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "Mhscvb Academy Lattes 3",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
   },
@@ -1497,6 +1909,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFA079",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-04-03",
+   "heure": "20:00",
+   "dom": "Arago de Sete Volley-Ball",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "PMA083",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -1507,6 +1933,20 @@
    "domicile": true,
    "lieu": "Louis Marty (Sete)",
    "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA082",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-04-24",
+   "heure": "20:30",
+   "dom": "Entente Castries Volley Ball 1",
+   "ext": "AS.sp. V.b Mauguio 2",
+   "domicile": true,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
   },
@@ -1535,6 +1975,20 @@
    "domicile": true,
    "lieu": "Gymnase Ferrari (Sete)",
    "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RFA090",
+   "equipe": "amis-castries-r1f",
+   "competition": "Régionale 1 Féminine Occitanie Est",
+   "date": "2027-05-08",
+   "heure": "20:30",
+   "dom": "Asljcroix Argent Montpellier 2",
+   "ext": "Entente Castries Volley Ball 1",
+   "domicile": false,
+   "lieu": "Gymnase Alain Colas (Montpellier)",
+   "salle": "0344410-gymnasealaincolas",
    "scores": [],
    "maj": "2026-12-06"
   },

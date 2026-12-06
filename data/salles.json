@@ -30,6 +30,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0119381-michelbarriere",
+  "nom": "Michel Barriere",
+  "adresse": "COLLEGE DES MAILHEULS",
+  "cp": "11110",
+  "ville": "Coursan",
+  "lat": 43.2317,
+  "lon": 3.061023,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0306996-halledessportsdeclaviere",
   "nom": "Halle des Sports de Claviere",
   "adresse": "14, AVENUE VINCENT D'INDY",
@@ -140,6 +150,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0345002-gymnaselesarts",
+  "nom": "Gymnase les Arts",
+  "adresse": "",
+  "cp": "34000",
+  "ville": "Montpellier",
+  "lat": 43.617923,
+  "lon": 3.882572,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ {
   "code": "0345657-gerardrigal",
   "nom": "Gerard Rigal",
   "adresse": "RUE JULIETTE ET EDOUARD MASSAL",
@@ -190,8 +210,28 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0348292-halledessportsgillesfermau",
+  "nom": "Halle des Sports Gilles Fermau",
+  "adresse": "243 AVENUE ARNAUD BELTRAME",
+  "cp": "34150",
+  "ville": "Gignac",
+  "lat": 43.647712,
+  "lon": 3.542423,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0348496-gymnasedeletangdelor",
   "nom": "Gymnase de L'Etang de L'Or",
+  "adresse": "RUE ALEXANDRE DUMAS",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "lat": 43.611268,
+  "lon": 4.008909,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0348496-gymnaseetangdelor",
+  "nom": "Gymnase Etang de L'Or",
   "adresse": "RUE ALEXANDRE DUMAS",
   "cp": "34130",
   "ville": "Mauguio",
@@ -208,6 +248,26 @@
   "lat": 43.648161,
   "lon": 3.942075,
   "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ {
+  "code": "0348857-renechar",
+  "nom": "Rene Char",
+  "adresse": "BOULEVARD JEAN MOULIN",
+  "cp": "34600",
+  "ville": "Bedarieux",
+  "lat": 43.611193,
+  "lon": 3.153647,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0349150-gymnasebrigittegeilersafer",
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "CHEMIN DES JARDINS DE MAGUELON",
+  "cp": "34970",
+  "ville": "Lattes",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
  },
  {
   "code": "0349271-sallemarieamelielefur",

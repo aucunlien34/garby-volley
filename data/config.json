@@ -3,7 +3,7 @@
   { "id": "marion", "prenom": "Marion", "couleur": "#d6336c", "equipes": ["marion-cf", "marion-cdf"] },
   { "id": "bastien", "prenom": "Bastien", "couleur": "#1c7ed6", "equipes": ["bastien-r2", "club-dorothee"] },
   { "id": "parents", "prenom": "Parents", "couleur": "#e67700", "equipes": ["club-dorothee"], "anciensIcs": ["matthieu", "aude"] },
-  { "id": "amis", "prenom": "Amis", "couleur": "#7048e8", "equipes": ["amis-arago-pn", "amis-arago-cdf", "amis-svbc-r1"], "horsFamille": true }
+  { "id": "amis", "prenom": "Amis", "couleur": "#7048e8", "equipes": ["amis-arago-pn", "amis-arago-cdf", "amis-svbc-r1", "amis-castries-r1f", "amis-mauguio-m18f"], "horsFamille": true }
  ],
  "equipes": [
   { "id": "marion-cf", "fed": "FFVB", "court": "Gigean", "libelle": "Juniors/Cadettes féminines · Hérault", "codent": "PTLR34", "club": "0340040", "poules": "^CF" },
@@ -12,6 +12,8 @@
   { "id": "club-dorothee", "fed": "FSGT", "court": "Club Dorothée", "libelle": "FSGT 34 · ASVG", "nom": "ASVG/Club Dorothée" },
   { "id": "amis-arago-pn", "fed": "FFVB", "court": "Arago 4", "libelle": "Prénationale masculine · Occitanie Est", "codent": "LILR", "club": "0343330", "numero": "4", "poules": "^PMA" },
   { "id": "amis-arago-cdf", "fed": "FFVB", "court": "Arago M18", "libelle": "Coupe de France M18 masculin", "codent": "ACJEUNES", "club": "0343330", "divisions": "M18 MASCULIN" },
-  { "id": "amis-svbc-r1", "fed": "FFVB", "court": "SVBC 2", "libelle": "Régionale 1 masculine · Occitanie Est", "codent": "LILR", "club": "0347482", "numero": "2", "poules": "^RMA" }
+  { "id": "amis-svbc-r1", "fed": "FFVB", "court": "SVBC 2", "libelle": "Régionale 1 masculine · Occitanie Est", "codent": "LILR", "club": "0347482", "numero": "2", "poules": "^RMA" },
+  { "id": "amis-castries-r1f", "fed": "FFVB", "court": "Castries 1", "libelle": "Régionale 1 féminine · Occitanie Est", "codent": "LILR", "club": "0347228", "numero": "1", "poules": "^RFA" },
+  { "id": "amis-mauguio-m18f", "fed": "FFVB", "court": "Mauguio", "libelle": "Juniors/Cadettes féminines (junior mixte) · Hérault", "codent": "PTLR34", "club": "0348496", "numero": "junior mixte", "poules": "^CF" }
  ]
 }

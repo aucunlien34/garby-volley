@@ -37,6 +37,16 @@
    {
     "poule": "RMA"
    }
+  ],
+  "amis-castries-r1f": [
+   {
+    "poule": "RFA"
+   }
+  ],
+  "amis-mauguio-m18f": [
+   {
+    "poule": "CFD"
+   }
   ]
  }
 }

@@ -46,6 +46,28 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA001-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20260919T180000
+DTEND;TZID=Europe/Paris:20260919T200000
+SUMMARY:🏐 🚗 Castries 1 vs Perpignan Roussillon V.b 1 · ❌ 1-3
+LOCATION:Gymnase Alsina (Perpignan)\, 20 AVENUE DU PRESIDENT DOUMER\, 66000
+  Perpignan
+GEO:42.693629;2.885336
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nPerpi
+ gnan Roussillon V.b 1 reçoit Entente Castries Volley Ball 1\nRésultat : 
+ défaite 1-3 contre Perpignan Roussillon V.b 1 (25-18 16-25 25-16 25-21)\n
+ Lieu : Gymnase Alsina (Perpignan)\nAdresse : 20 AVENUE DU PRESIDENT DOUMER
+ \, 66000 Perpignan\nWaze : https://waze.com/ul?ll=42.693629\,2.885336&navi
+ gate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=42
+ .693629\,2.885336\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Perpignan Roussillon V.b 1 · ❌ 1-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA002-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20260919T203000
@@ -113,6 +135,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA010-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261003T190000
+DTEND;TZID=Europe/Paris:20261003T210000
+SUMMARY:🏐 🚗 Castries 1 vs M.j.c. Coursan · ✅ 3-1
+LOCATION:Michel Barriere (Coursan)\, COLLEGE DES MAILHEULS\, 11110 Coursan
+GEO:43.2317;3.061023
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nM.j.c
+ . Coursan reçoit Entente Castries Volley Ball 1\nRésultat : victoire 3-1
+  contre M.j.c. Coursan (17-25 20-25 25-23 19-25)\nLieu : Michel Barriere (
+ Coursan)\nAdresse : COLLEGE DES MAILHEULS\, 11110 Coursan\nWaze : https://
+ waze.com/ul?ll=43.2317\,3.061023&navigate=yes\nGoogle Maps : https://www.g
+ oogle.com/maps/search/?api=1&query=43.2317\,3.061023\nAppli : https://aucu
+ nlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs M.j.c. Coursan · ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMA007-amis-svbc-r1@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261003T203000
@@ -130,6 +173,28 @@ DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nUnion
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 SVBC 2 vs Union Sportive Roubianaise 1 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFDA001-amis-mauguio-m18f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261010T153000
+DTEND;TZID=Europe/Paris:20261010T173000
+SUMMARY:🏐 🏠 Mauguio vs Sete VBC · ❌ 0-3
+LOCATION:Gymnase Etang de L'Or (Mauguio)\, RUE ALEXANDRE DUMAS\, 34130 Maug
+ uio
+GEO:43.611268;4.008909
+DESCRIPTION:Juniors/Cadettes féminines (junior mixte) · Hérault\nÀ domi
+ cile\nMauguio Junior Mixte reçoit Sete VBC\nRésultat : défaite 0-3 cont
+ re Sete VBC (18-25 20-25 23-25)\nLieu : Gymnase Etang de L'Or (Mauguio)\nA
+ dresse : RUE ALEXANDRE DUMAS\, 34130 Mauguio\nWaze : https://waze.com/ul?l
+ l=43.611268\,4.008909&navigate=yes\nGoogle Maps : https://www.google.com/m
+ aps/search/?api=1&query=43.611268\,4.008909\nAppli : https://aucunlien34.g
+ ithub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Mauguio vs Sete VBC · ❌ 0-3
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -156,6 +221,28 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 4 vs Montpellier Castelnau Volley-Ball 3 · ❌
   2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA012-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261010T203000
+DTEND;TZID=Europe/Paris:20261010T223000
+SUMMARY:🏐 🏠 Castries 1 vs Le Cres Volley-Ball 2 · ✅ 3-0
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Le Cres Volley-Ball 2\nRésultat : victoire 
+ 3-0 contre Le Cres Volley-Ball 2 (25-12 25-16 25-19)\nLieu : Gymnase Babet
+ h Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castries\nWaze
+  : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Maps : 
+ https://www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nAppli
+  : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Le Cres Volley-Ball 2 · ✅ 3-0
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -199,6 +286,28 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 SVBC 2 vs Montpellier Castelnau Volley-Ball 4 · ❌ 
  0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA019-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261017T180000
+DTEND;TZID=Europe/Paris:20261017T200000
+SUMMARY:🏐 🚗 Castries 1 vs Volley Ball de Gignac 2 · ❌ 1-3
+LOCATION:Halle des Sports Gilles Fermau (Gignac)\, 243 AVENUE ARNAUD BELTRA
+ ME\, 34150 Gignac
+GEO:43.647712;3.542423
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nVolle
+ y Ball de Gignac 2 reçoit Entente Castries Volley Ball 1\nRésultat : dé
+ faite 1-3 contre Volley Ball de Gignac 2 (29-27 25-12 19-25 25-17)\nLieu :
+  Halle des Sports Gilles Fermau (Gignac)\nAdresse : 243 AVENUE ARNAUD BELT
+ RAME\, 34150 Gignac\nWaze : https://waze.com/ul?ll=43.647712\,3.542423&nav
+ igate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=4
+ 3.647712\,3.542423\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Volley Ball de Gignac 2 · ❌ 1-3
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -251,6 +360,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:CFDA006-amis-mauguio-m18f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261107T163000
+DTEND;TZID=Europe/Paris:20261107T183000
+SUMMARY:🏐 🚗 Mauguio vs Asbam · ❌ 0-3
+LOCATION:Gymnase les Arts (Montpellier)\, 34000 Montpellier
+GEO:43.617923;3.882572
+DESCRIPTION:Juniors/Cadettes féminines (junior mixte) · Hérault\nÀ l'ex
+ térieur\nAsbam reçoit Mauguio Junior Mixte\nRésultat : défaite 0-3 con
+ tre Asbam (25-14 25-16 25-20)\nLieu : Gymnase les Arts (Montpellier)\nAdre
+ sse : 34000 Montpellier\nWaze : https://waze.com/ul?ll=43.617923\,3.882572
+ &navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&que
+ ry=43.617923\,3.882572\nAppli : https://aucunlien34.github.io/garby-volley
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Mauguio vs Asbam · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA022-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261107T180000
@@ -268,6 +398,28 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ domicile\nArago de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Arago 4 vs Agde Volley Ball 2 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA023-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261107T203000
+DTEND;TZID=Europe/Paris:20261107T223000
+SUMMARY:🏐 🏠 Castries 1 vs Bousquet Bedarieux V.b. · ❌ 2-3
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Bousquet Bedarieux V.b.\nRésultat : défait
+ e 2-3 contre Bousquet Bedarieux V.b. (18-25 29-27 25-20 23-25 10-15)\nLieu
+  : Gymnase Babeth Bertaud (Castries)\nAdresse : Route de Sommières\, 3416
+ 0 Castries\nWaze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes
+ \nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.680688\
+ ,3.989453\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Bousquet Bedarieux V.b. · ❌ 2-3
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -319,6 +471,28 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:CFDA008-amis-mauguio-m18f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261115T103000
+DTEND;TZID=Europe/Paris:20261115T123000
+SUMMARY:🏐 🏠 Mauguio vs Montpellier Castelnau VB 2 · ✅ 3-1
+LOCATION:Gymnase Etang de L'Or (Mauguio)\, RUE ALEXANDRE DUMAS\, 34130 Maug
+ uio
+GEO:43.611268;4.008909
+DESCRIPTION:Juniors/Cadettes féminines (junior mixte) · Hérault\nÀ domi
+ cile\nMauguio Junior Mixte reçoit Montpellier Castelnau VB 2\nRésultat :
+  victoire 3-1 contre Montpellier Castelnau VB 2 (14-25 25-13 25-10 26-24)\
+ nLieu : Gymnase Etang de L'Or (Mauguio)\nAdresse : RUE ALEXANDRE DUMAS\, 3
+ 4130 Mauguio\nWaze : https://waze.com/ul?ll=43.611268\,4.008909&navigate=y
+ es\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.61126
+ 8\,4.008909\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Mauguio vs Montpellier Castelnau VB 2 · ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMA027-amis-svbc-r1@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261121T170000
@@ -340,6 +514,28 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA028-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261121T193000
+DTEND;TZID=Europe/Paris:20261121T213000
+SUMMARY:🏐 🚗 Castries 1 vs Mhscvb Academy Lattes 3 · ✅ 3-0
+LOCATION:Gymnase Brigitte Geiler Safer (Lattes)\, CHEMIN DES JARDINS DE MAG
+ UELON\, 34970 Lattes
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nMhscv
+ b Academy Lattes 3 reçoit Entente Castries Volley Ball 1\nRésultat : vic
+ toire 3-0 contre Mhscvb Academy Lattes 3 (15-25 20-25 19-25)\nLieu : Gymna
+ se Brigitte Geiler Safer (Lattes)\nAdresse : CHEMIN DES JARDINS DE MAGUELO
+ N\, 34970 Lattes\nWaze : https://waze.com/ul?q=CHEMIN%20DES%20JARDINS%20DE
+ %20MAGUELON%2C%2034970%20Lattes&navigate=yes\nGoogle Maps : https://www.go
+ ogle.com/maps/search/?api=1&query=CHEMIN%20DES%20JARDINS%20DE%20MAGUELON%2
+ C%2034970%20Lattes\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Mhscvb Academy Lattes 3 · ✅ 3-0
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA029-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261121T210000
@@ -357,6 +553,29 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ l'extérieur\nLe C
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 4 vs Le Cres Volley-Ball 1 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFDA011-amis-mauguio-m18f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261128T140000
+DTEND;TZID=Europe/Paris:20261128T160000
+SUMMARY:🏐 🚗 Mauguio vs Mhscvb Academy Lattes · ✅ 3-1
+LOCATION:Gymnase Brigitte Geiler Safer (Lattes)\, CHEMIN DES JARDINS DE MAG
+ UELON\, 34970 Lattes
+DESCRIPTION:Juniors/Cadettes féminines (junior mixte) · Hérault\nÀ l'ex
+ térieur\nMhscvb Academy Lattes reçoit Mauguio Junior Mixte\nRésultat : 
+ victoire 3-1 contre Mhscvb Academy Lattes (22-25 25-18 21-25 23-25)\nLieu 
+ : Gymnase Brigitte Geiler Safer (Lattes)\nAdresse : CHEMIN DES JARDINS DE 
+ MAGUELON\, 34970 Lattes\nWaze : https://waze.com/ul?q=CHEMIN%20DES%20JARDI
+ NS%20DE%20MAGUELON%2C%2034970%20Lattes&navigate=yes\nGoogle Maps : https:/
+ /www.google.com/maps/search/?api=1&query=CHEMIN%20DES%20JARDINS%20DE%20MAG
+ UELON%2C%2034970%20Lattes\nAppli : https://aucunlien34.github.io/garby-vol
+ ley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Mauguio vs Mhscvb Academy Lattes · ✅ 3-1
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -405,6 +624,28 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA034-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261128T203000
+DTEND;TZID=Europe/Paris:20261128T223000
+SUMMARY:🏐 🏠 Castries 1 vs Arago de Sete Volley-Ball · ✅ 3-1
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Arago de Sete Volley-Ball\nRésultat : victo
+ ire 3-1 contre Arago de Sete Volley-Ball (25-15 25-18 22-25 25-22)\nLieu :
+  Gymnase Babeth Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 
+ Castries\nWaze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\n
+ Google Maps : https://www.google.com/maps/search/?api=1&query=43.680688\,3
+ .989453\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Arago de Sete Volley-Ball · ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA038-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261203T204500
@@ -422,6 +663,28 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ l'extérieur\nSete
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 4 vs Sete Volley-Ball Club 1 · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFDA015-amis-mauguio-m18f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261205T153000
+DTEND;TZID=Europe/Paris:20261205T173000
+SUMMARY:🏐 🏠 Mauguio vs Marseillan · ✅ 3-1
+LOCATION:Gymnase Etang de L'Or (Mauguio)\, RUE ALEXANDRE DUMAS\, 34130 Maug
+ uio
+GEO:43.611268;4.008909
+DESCRIPTION:Juniors/Cadettes féminines (junior mixte) · Hérault\nÀ domi
+ cile\nMauguio Junior Mixte reçoit Marseillan\nRésultat : victoire 3-1 co
+ ntre Marseillan (25-19 14-25 25-23 25-18)\nLieu : Gymnase Etang de L'Or (M
+ auguio)\nAdresse : RUE ALEXANDRE DUMAS\, 34130 Mauguio\nWaze : https://waz
+ e.com/ul?ll=43.611268\,4.008909&navigate=yes\nGoogle Maps : https://www.go
+ ogle.com/maps/search/?api=1&query=43.611268\,4.008909\nAppli : https://auc
+ unlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Mauguio vs Marseillan · ✅ 3-1
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -445,6 +708,27 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 SVBC 2 vs Gazelec Beziers Maraussan Volley-Ball · 
  ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA037-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261208T210000
+DTEND;TZID=Europe/Paris:20261208T230000
+SUMMARY:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2
+LOCATION:Gymnase de L'Etang de L'Or (Mauguio)\, RUE ALEXANDRE DUMAS\, 34130
+  Mauguio
+GEO:43.611268;4.008909
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nAS.sp
+ . V.b Mauguio 2 reçoit Entente Castries Volley Ball 1\nLieu : Gymnase de 
+ L'Etang de L'Or (Mauguio)\nAdresse : RUE ALEXANDRE DUMAS\, 34130 Mauguio\n
+ Waze : https://waze.com/ul?ll=43.611268\,4.008909&navigate=yes\nGoogle Map
+ s : https://www.google.com/maps/search/?api=1&query=43.611268\,4.008909\nA
+ ppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -511,6 +795,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA045-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270109T203000
+DTEND;TZID=Europe/Paris:20270109T223000
+SUMMARY:🏐 🏠 Castries 1 vs Asljcroix Argent Montpellier 2
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Asljcroix Argent Montpellier 2\nLieu : Gymna
+ se Babeth Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castri
+ es\nWaze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle
+  Maps : https://www.google.com/maps/search/?api=1&query=43.680688\,3.98945
+ 3\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Asljcroix Argent Montpellier 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA047-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270116T180000
@@ -548,6 +853,27 @@ DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nAsljc
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 SVBC 2 vs Asljcroix Argent Montpellier 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA046-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270116T203000
+DTEND;TZID=Europe/Paris:20270116T223000
+SUMMARY:🏐 🏠 Castries 1 vs Perpignan Roussillon V.b 1
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Perpignan Roussillon V.b 1\nLieu : Gymnase B
+ abeth Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castries\n
+ Waze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Map
+ s : https://www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nA
+ ppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Perpignan Roussillon V.b 1
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -593,6 +919,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA055-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270130T203000
+DTEND;TZID=Europe/Paris:20270130T223000
+SUMMARY:🏐 🏠 Castries 1 vs M.j.c. Coursan
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit M.j.c. Coursan\nLieu : Gymnase Babeth Bertau
+ d (Castries)\nAdresse : Route de Sommières\, 34160 Castries\nWaze : https
+ ://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Maps : https://
+ www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nAppli : https
+ ://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs M.j.c. Coursan
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA056-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270227T180000
@@ -630,6 +977,26 @@ DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nAsbam
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 SVBC 2 vs Asbam Montpellier 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA057-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270228T140000
+DTEND;TZID=Europe/Paris:20270228T160000
+SUMMARY:🏐 🚗 Castries 1 vs Le Cres Volley-Ball 2
+LOCATION:Gymnase Jean Moulin (Le Cres)\, 34920 Le Cres
+GEO:43.648161;3.942075
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nLe Cr
+ es Volley-Ball 2 reçoit Entente Castries Volley Ball 1\nLieu : Gymnase Je
+ an Moulin (Le Cres)\nAdresse : 34920 Le Cres\nWaze : https://waze.com/ul?l
+ l=43.648161\,3.942075&navigate=yes\nGoogle Maps : https://www.google.com/m
+ aps/search/?api=1&query=43.648161\,3.942075\nAppli : https://aucunlien34.g
+ ithub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Le Cres Volley-Ball 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -673,6 +1040,27 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ domicile\nArago de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Arago 4 vs VBC Clermontais 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA064-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270306T203000
+DTEND;TZID=Europe/Paris:20270306T223000
+SUMMARY:🏐 🏠 Castries 1 vs Volley Ball de Gignac 2
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Volley Ball de Gignac 2\nLieu : Gymnase Babe
+ th Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castries\nWaz
+ e : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nAppl
+ i : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Volley Ball de Gignac 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -738,6 +1126,26 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA068-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270320T200000
+DTEND;TZID=Europe/Paris:20270320T220000
+SUMMARY:🏐 🚗 Castries 1 vs Bousquet Bedarieux V.b.
+LOCATION:Rene Char (Bedarieux)\, BOULEVARD JEAN MOULIN\, 34600 Bedarieux
+GEO:43.611193;3.153647
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nBousq
+ uet Bedarieux V.b. reçoit Entente Castries Volley Ball 1\nLieu : Rene Cha
+ r (Bedarieux)\nAdresse : BOULEVARD JEAN MOULIN\, 34600 Bedarieux\nWaze : h
+ ttps://waze.com/ul?ll=43.611193\,3.153647&navigate=yes\nGoogle Maps : http
+ s://www.google.com/maps/search/?api=1&query=43.611193\,3.153647\nAppli : h
+ ttps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Bousquet Bedarieux V.b.
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMA072-amis-svbc-r1@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270327T200000
@@ -755,6 +1163,27 @@ DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nPerpi
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 SVBC 2 vs Perpignan Roussillon V.b 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA073-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270327T203000
+DTEND;TZID=Europe/Paris:20270327T223000
+SUMMARY:🏐 🏠 Castries 1 vs Mhscvb Academy Lattes 3
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit Mhscvb Academy Lattes 3\nLieu : Gymnase Babe
+ th Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castries\nWaz
+ e : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nAppl
+ i : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs Mhscvb Academy Lattes 3
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -799,6 +1228,26 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:RFA079-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270403T200000
+DTEND;TZID=Europe/Paris:20270403T220000
+SUMMARY:🏐 🚗 Castries 1 vs Arago de Sete Volley-Ball
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nArago
+  de Sete Volley-Ball reçoit Entente Castries Volley Ball 1\nLieu : Louis 
+ Marty (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze
+ .com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.goo
+ gle.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucu
+ nlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Arago de Sete Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA083-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270424T180000
@@ -815,6 +1264,27 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ domicile\nArago de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Arago 4 vs Sete Volley-Ball Club 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA082-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270424T203000
+DTEND;TZID=Europe/Paris:20270424T223000
+SUMMARY:🏐 🏠 Castries 1 vs AS.sp. V.b Mauguio 2
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
+ astries Volley Ball 1 reçoit AS.sp. V.b Mauguio 2\nLieu : Gymnase Babeth 
+ Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Castries\nWaze :
+  https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoogle Maps : ht
+ tps://www.google.com/maps/search/?api=1&query=43.680688\,3.989453\nAppli :
+  https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Castries 1 vs AS.sp. V.b Mauguio 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -856,6 +1326,27 @@ DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 SVBC 2 vs Narbonne Volley 4
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFA090-amis-castries-r1f@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270508T203000
+DTEND;TZID=Europe/Paris:20270508T223000
+SUMMARY:🏐 🚗 Castries 1 vs Asljcroix Argent Montpellier 2
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nAsljc
+ roix Argent Montpellier 2 reçoit Entente Castries Volley Ball 1\nLieu : G
+ ymnase Alain Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier\nWaze : https://waze.com/ul?ll=43.590153\,3.868275&navigate=yes\n
+ Google Maps : https://www.google.com/maps/search/?api=1&query=43.590153\,3
+ .868275\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Castries 1 vs Asljcroix Argent Montpellier 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
