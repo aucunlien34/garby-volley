@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 12; // à augmenter avec CACHE dans sw.js
+const VERSION = 13; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -42,7 +42,7 @@ async function demarrer() {
 // menu dépliant : le choix en cours, puis la liste (Famille, Marion, Bastien, Parents, Amis) avec leurs équipes
 function afficherPersonnes(ouvert = false) {
   const choix = [{ id: 'tous', prenom: 'Famille', detail: 'Tous les matchs de la famille' }, ...D.config.personnes.map(p => ({
-    ...p, detail: p.equipes.map(id => D.equipes.get(id)?.court).filter(Boolean).join(' · '),
+    ...p, detail: [...new Set(p.equipes.map(id => D.equipes.get(id)?.court).filter(Boolean))].join(' · '),
   }))];
   const actuel = choix.find(p => p.id === etat.personne) || choix[0];
   const point = p => `<span class="point" style="--c:${p.couleur || 'var(--bleu)'}"></span>`;
