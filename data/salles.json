@@ -1,5 +1,25 @@
 [
  {
+  "code": "0114939-palaisdutravail",
+  "nom": "Palais du Travail",
+  "adresse": "BOULEVARD FREDERIC MISTRAL",
+  "cp": "11100",
+  "ville": "Narbonne",
+  "lat": 43.185007,
+  "lon": 3.000459,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0115113-gymnasemunicipal",
+  "nom": "Gymnase Municipal",
+  "adresse": "AVENUE DES LOISIRS",
+  "cp": "11200",
+  "ville": "Roubia",
+  "lat": 43.246057,
+  "lon": 2.794862,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0115113-sallemunicipale",
   "nom": "Salle Municipale",
   "adresse": "AVENUE DES LOISIRS",
@@ -7,6 +27,26 @@
   "ville": "Roubia",
   "lat": 43.246057,
   "lon": 2.794862,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0306996-halledessportsdeclaviere",
+  "nom": "Halle des Sports de Claviere",
+  "adresse": "14, AVENUE VINCENT D'INDY",
+  "cp": "30100",
+  "ville": "Ales",
+  "lat": 44.134334,
+  "lon": 4.092885,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0340030-halleauxsportsdemaraussan",
+  "nom": "Halle Aux Sports de Maraussan",
+  "adresse": "3 RUE DE REVEL",
+  "cp": "34370",
+  "ville": "Maraussan",
+  "lat": 43.371423,
+  "lon": 3.151575,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
@@ -30,6 +70,26 @@
   "verification": "Adresse donnée par l'ASVG (seule salle de Gigean) ; GPS de volley34.fr"
  },
  {
+  "code": "0343330-gymnasemauricevie",
+  "nom": "Gymnase Maurice Vié",
+  "adresse": "RUE DES GERFAUTS",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0343330-halledessportslouismarty",
+  "nom": "Halle des Sports Louis Marty",
+  "adresse": "RUE DES GERFAUTS",
+  "cp": "34200",
+  "ville": "Sete",
+  "lat": 43.416075,
+  "lon": 3.671361,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0343330-louismarty",
   "nom": "Louis Marty",
   "adresse": "RUE DES GERFAUTS",
@@ -48,6 +108,16 @@
   "lat": 43.416075,
   "lon": 3.671361,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0344036-gymnasephilippecharrin",
+  "nom": "Gymnase Philippe Charrin",
+  "adresse": "COMPLEXE SPORTIF DES 7 FONTS, AVENUE JEAN MOULIN",
+  "cp": "34300",
+  "ville": "Agde",
+  "lat": 43.311708,
+  "lon": 3.483108,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
  },
  {
   "code": "0344410-gymnasealaincolas",
@@ -120,6 +190,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0348496-gymnasedeletangdelor",
+  "nom": "Gymnase de L'Etang de L'Or",
+  "adresse": "RUE ALEXANDRE DUMAS",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "lat": 43.611268,
+  "lon": 4.008909,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0348589-gymnasejeanmoulin",
   "nom": "Gymnase Jean Moulin",
   "adresse": "",
@@ -140,6 +220,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0349271-salleromainbarras",
+  "nom": "Salle Romain Barras",
+  "adresse": "P. DES SPORTS CHABAN DELMAS, 515 AVENUE DE LA MONNAIE",
+  "cp": "34170",
+  "ville": "Castelnau-le-Lez",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ {
   "code": "0349336-halledessports",
   "nom": "Halle des Sports",
   "adresse": "ALLÉE DES VERRIES",
@@ -147,6 +237,36 @@
   "ville": "Saint Gely du Fesc",
   "lat": 43.679813,
   "lon": 3.809165,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0668034-hallefrisonroche",
+  "nom": "Halle Frison Roche",
+  "adresse": "PLACE DE LA MEDITERANEE",
+  "cp": "66240",
+  "ville": "Saint Esteve",
+  "lat": 42.71534,
+  "lon": 2.838265,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ {
+  "code": "0668467-gymnasealsina",
+  "nom": "Gymnase Alsina",
+  "adresse": "20 AVENUE DU PRESIDENT DOUMER",
+  "cp": "66000",
+  "ville": "Perpignan",
+  "lat": 42.693629,
+  "lon": 2.885336,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0668643-complexedelagermanor",
+  "nom": "Complexe de la Germanor",
+  "adresse": "ROUTE DE SALEILLES",
+  "cp": "66330",
+  "ville": "Cabestany",
+  "lat": 42.676823,
+  "lon": 2.941114,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {

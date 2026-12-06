@@ -689,6 +689,623 @@
      }
     ]
    }
+  ],
+  "amis-arago-pn": [
+   {
+    "titre": "Prénationale Masculine Occitanie Est",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILR&poule=PMA",
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Asbam Montpellier 1",
+      "pts": 21,
+      "j": 8,
+      "g": 8,
+      "p": 0,
+      "f": 0,
+      "ds": 16,
+      "nous": false
+     },
+     {
+      "rang": 2,
+      "nom": "Montpellier Castelnau Volley-Ball 3",
+      "pts": 15,
+      "j": 8,
+      "g": 6,
+      "p": 2,
+      "f": 0,
+      "ds": 6,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "AS.sp. V.b Mauguio",
+      "pts": 14,
+      "j": 7,
+      "g": 4,
+      "p": 3,
+      "f": 0,
+      "ds": 8,
+      "nous": false
+     },
+     {
+      "rang": 4,
+      "nom": "VBC Clermontais 1",
+      "pts": 13,
+      "j": 8,
+      "g": 4,
+      "p": 4,
+      "f": 0,
+      "ds": 1,
+      "nous": false
+     },
+     {
+      "rang": 5,
+      "nom": "Agde Volley Ball 2",
+      "pts": 12,
+      "j": 8,
+      "g": 5,
+      "p": 3,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 6,
+      "nom": "Le Cres Volley-Ball 1",
+      "pts": 12,
+      "j": 8,
+      "g": 4,
+      "p": 4,
+      "f": 0,
+      "ds": 1,
+      "nous": false
+     },
+     {
+      "rang": 7,
+      "nom": "Sete Volley-Ball Club 1",
+      "pts": 10,
+      "j": 8,
+      "g": 3,
+      "p": 5,
+      "f": 0,
+      "ds": -3,
+      "nous": false
+     },
+     {
+      "rang": 8,
+      "nom": "Saint-Gely Volley-Ball 1",
+      "pts": 9,
+      "j": 7,
+      "g": 3,
+      "p": 4,
+      "f": 0,
+      "ds": -2,
+      "nous": false
+     },
+     {
+      "rang": 9,
+      "nom": "Arago de Sete Volley-Ball 4",
+      "pts": 9,
+      "j": 8,
+      "g": 2,
+      "p": 6,
+      "f": 0,
+      "ds": -6,
+      "nous": true
+     },
+     {
+      "rang": 10,
+      "nom": "Ales Agglo Volley Ball 1",
+      "pts": 1,
+      "j": 8,
+      "g": 0,
+      "p": 8,
+      "f": 0,
+      "ds": -21,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "PMA002",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Saint-Gely Volley-Ball 1",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 0,
+      "se": 3,
+      "forfait": true,
+      "detail": "0-25 0-25 0-25"
+     },
+     {
+      "code": "PMA010",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Arago de Sete Volley-Ball 4",
+      "ext": "Ales Agglo Volley Ball 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-21 25-18 31-33 25-17"
+     },
+     {
+      "code": "PMA011",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Montpellier Castelnau Volley-Ball 3",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "24-26 17-25 26-24 26-24 15-8"
+     },
+     {
+      "code": "PMA020",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "VBC Clermontais 1",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-20 25-19 25-22"
+     },
+     {
+      "code": "PMA022",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Arago de Sete Volley-Ball 4",
+      "ext": "Agde Volley Ball 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "24-26 27-25 10-25 25-18 10-15"
+     },
+     {
+      "code": "PMA029",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Le Cres Volley-Ball 1",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-18 25-20"
+     },
+     {
+      "code": "PMA033",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Asbam Montpellier 1",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-18 25-19 20-25 25-18"
+     },
+     {
+      "code": "PMA038",
+      "journee": "J8",
+      "date": "2026-12-03",
+      "dom": "Sete Volley-Ball Club 1",
+      "ext": "Arago de Sete Volley-Ball 4",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "33-35 25-22 25-16 23-25 15-13"
+     }
+    ]
+   }
+  ],
+  "amis-arago-cdf": [
+   {
+    "titre": "Coupe de France · tour 4",
+    "date": "2026-12-13",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=04",
+    "classement": [],
+    "matchs": []
+   },
+   {
+    "titre": "Coupe de France · tour 3",
+    "date": "2026-11-15",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=03",
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Arago de Sete Volley-Ball",
+      "pts": 4,
+      "j": 2,
+      "g": 2,
+      "p": 0,
+      "f": 0,
+      "ds": 4,
+      "nous": true
+     },
+     {
+      "rang": 2,
+      "nom": "Volley Ball St Esteve",
+      "pts": 3,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": -1,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Cabestany Olympique Culturel Volleyball",
+      "pts": 2,
+      "j": 2,
+      "g": 0,
+      "p": 2,
+      "f": 0,
+      "ds": -3,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "CXH008",
+      "journee": "Tour 3",
+      "date": "2026-11-15",
+      "dom": "Volley Ball St Esteve",
+      "ext": "Arago de Sete Volley-Ball",
+      "sd": 0,
+      "se": 2,
+      "forfait": false,
+      "detail": "17-25 13-25"
+     },
+     {
+      "code": "CXH009",
+      "journee": "Tour 3",
+      "date": "2026-11-15",
+      "dom": "Cabestany Olympique Culturel Volleyball",
+      "ext": "Arago de Sete Volley-Ball",
+      "sd": 0,
+      "se": 2,
+      "forfait": false,
+      "detail": "14-25 14-25"
+     }
+    ]
+   },
+   {
+    "titre": "Coupe de France · tour 2",
+    "date": "2026-10-18",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=02",
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Arago de Sete Volley-Ball",
+      "pts": 4,
+      "j": 2,
+      "g": 2,
+      "p": 0,
+      "f": 0,
+      "ds": 3,
+      "nous": true
+     },
+     {
+      "rang": 2,
+      "nom": "Asbam Montpellier",
+      "pts": 3,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": 1,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "VB Saint-Just/Saint-Marcel",
+      "pts": 2,
+      "j": 2,
+      "g": 0,
+      "p": 2,
+      "f": 0,
+      "ds": -4,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "CXX004",
+      "journee": "Tour 2",
+      "date": "2026-10-18",
+      "dom": "Asbam Montpellier",
+      "ext": "Arago de Sete Volley-Ball",
+      "sd": 1,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-18 19-25 14-16"
+     },
+     {
+      "code": "CXX005",
+      "journee": "Tour 2",
+      "date": "2026-10-18",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "VB Saint-Just/Saint-Marcel",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-7"
+     }
+    ]
+   },
+   {
+    "titre": "Coupe de France · tour 1",
+    "date": "2026-09-26",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=01",
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Arago de Sete Volley-Ball",
+      "pts": 4,
+      "j": 2,
+      "g": 2,
+      "p": 0,
+      "f": 0,
+      "ds": 4,
+      "nous": true
+     },
+     {
+      "rang": 2,
+      "nom": "Sete Volley-Ball Club",
+      "pts": 3,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": -1,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Saint-Gely Volley-Ball",
+      "pts": 2,
+      "j": 2,
+      "g": 0,
+      "p": 2,
+      "f": 0,
+      "ds": -3,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "CYJ001",
+      "journee": "Tour 1",
+      "date": "2026-09-26",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Sete Volley-Ball Club",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-15 25-12"
+     },
+     {
+      "code": "CYJ003",
+      "journee": "Tour 1",
+      "date": "2026-09-26",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Saint-Gely Volley-Ball",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-14 25-15"
+     }
+    ]
+   }
+  ],
+  "amis-svbc-r1": [
+   {
+    "titre": "Régionale 1 Masculine Occitanie Est",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=LILR&poule=RMA",
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Perpignan Roussillon V.b 1",
+      "pts": 20,
+      "j": 7,
+      "g": 7,
+      "p": 0,
+      "f": 0,
+      "ds": 16,
+      "nous": false
+     },
+     {
+      "rang": 2,
+      "nom": "Asljcroix Argent Montpellier 2",
+      "pts": 18,
+      "j": 7,
+      "g": 6,
+      "p": 1,
+      "f": 0,
+      "ds": 14,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Asbam Montpellier 2",
+      "pts": 15,
+      "j": 7,
+      "g": 5,
+      "p": 2,
+      "f": 0,
+      "ds": 8,
+      "nous": false
+     },
+     {
+      "rang": 4,
+      "nom": "Union Sportive Roubianaise 1",
+      "pts": 11,
+      "j": 8,
+      "g": 3,
+      "p": 5,
+      "f": 0,
+      "ds": -1,
+      "nous": false
+     },
+     {
+      "rang": 5,
+      "nom": "Le Cres Volley-Ball 2",
+      "pts": 10,
+      "j": 6,
+      "g": 4,
+      "p": 2,
+      "f": 0,
+      "ds": 4,
+      "nous": false
+     },
+     {
+      "rang": 6,
+      "nom": "Montpellier Castelnau Volley-Ball 4",
+      "pts": 9,
+      "j": 8,
+      "g": 3,
+      "p": 5,
+      "f": 0,
+      "ds": -7,
+      "nous": false
+     },
+     {
+      "rang": 7,
+      "nom": "Narbonne Volley 4",
+      "pts": 8,
+      "j": 7,
+      "g": 2,
+      "p": 5,
+      "f": 0,
+      "ds": -5,
+      "nous": false
+     },
+     {
+      "rang": 8,
+      "nom": "Volley Ball St Esteve",
+      "pts": 7,
+      "j": 7,
+      "g": 3,
+      "p": 4,
+      "f": 0,
+      "ds": -5,
+      "nous": false
+     },
+     {
+      "rang": 9,
+      "nom": "Gazelec Beziers Maraussan Volley-Ball",
+      "pts": 6,
+      "j": 7,
+      "g": 2,
+      "p": 5,
+      "f": 0,
+      "ds": -7,
+      "nous": false
+     },
+     {
+      "rang": 10,
+      "nom": "Sete Volley-Ball Club 2",
+      "pts": 4,
+      "j": 8,
+      "g": 1,
+      "p": 7,
+      "f": 0,
+      "ds": -17,
+      "nous": true
+     }
+    ],
+    "matchs": [
+     {
+      "code": "RMA004",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Sete Volley-Ball Club 2",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "13-25 18-25 20-25"
+     },
+     {
+      "code": "RMA007",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Union Sportive Roubianaise 1",
+      "ext": "Sete Volley-Ball Club 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-20 25-16 25-19"
+     },
+     {
+      "code": "RMA015",
+      "journee": "J3",
+      "date": "2026-10-11",
+      "dom": "Sete Volley-Ball Club 2",
+      "ext": "Asbam Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "24-26 17-25 20-25"
+     },
+     {
+      "code": "RMA016",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Sete Volley-Ball Club 2",
+      "ext": "Montpellier Castelnau Volley-Ball 4",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "21-25 21-25 13-25"
+     },
+     {
+      "code": "RMA025",
+      "journee": "J5",
+      "date": "2026-11-08",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Sete Volley-Ball Club 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-15 25-18"
+     },
+     {
+      "code": "RMA027",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Sete Volley-Ball Club 2",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 15-25 13-25"
+     },
+     {
+      "code": "RMA034",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Volley Ball St Esteve",
+      "ext": "Sete Volley-Ball Club 2",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-13 23-25 25-18 22-25 15-12"
+     },
+     {
+      "code": "RMA038",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Sete Volley-Ball Club 2",
+      "ext": "Gazelec Beziers Maraussan Volley-Ball",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-17 24-26 25-18 26-24"
+     }
+    ]
+   }
   ]
  }
 }

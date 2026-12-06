@@ -21,6 +21,22 @@
    {
     "poule": "RMB"
    }
+  ],
+  "amis-arago-pn": [
+   {
+    "poule": "PMA"
+   }
+  ],
+  "amis-arago-cdf": [
+   {
+    "division": "CMX",
+    "titre": "COUPE DE FRANCE M18 MASCULIN"
+   }
+  ],
+  "amis-svbc-r1": [
+   {
+    "poule": "RMA"
+   }
   ]
  }
 }

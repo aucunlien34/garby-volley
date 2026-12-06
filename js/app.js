@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 10; // à augmenter avec CACHE dans sw.js
+const VERSION = 11; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -26,6 +26,9 @@ async function demarrer() {
       salles: new Map(salles.map(x => [x.code, x])),
       personnes: new Map(config.personnes.map(p => [p.id, p])),
     };
+    // ancien choix (Matthieu ou Aude) → Parents
+    const regroupe = config.personnes.find(p => p.anciensIcs?.includes(etat.personne));
+    if (regroupe) etat.personne = regroupe.id;
     if (etat.personne !== 'tous' && !D.personnes.has(etat.personne)) etat.personne = 'tous';
     $('#saison').textContent = saisonLabel(s);
     afficherPersonnes();
@@ -48,7 +51,9 @@ $('#personnes').addEventListener('click', e => {
   afficherPersonnes();
   afficher();
 });
-const equipesVues = () => [...D.equipes.values()].filter(e => etat.personne === 'tous' || e.personnes.includes(etat.personne));
+// « Toute la famille » : sans les équipes suivies seulement par les Amis
+const deLaFamille = e => e.personnes.some(id => !D.personnes.get(id)?.horsFamille);
+const equipesVues = () => [...D.equipes.values()].filter(e => etat.personne === 'tous' ? deLaFamille(e) : e.personnes.includes(etat.personne));
 const matchsVus = () => { const ids = new Set(equipesVues().map(e => e.id)); return D.matchs.filter(m => ids.has(m.equipe)); };
 const pastilles = eq => eq.personnes.map(id => D.personnes.get(id)).filter(Boolean)
   .map(p => `<span class="pastille" style="--c:${p.couleur}">${esc(p.prenom)}</span>`).join('');

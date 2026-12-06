@@ -162,9 +162,13 @@ const sallesMap = new Map([...salles.values()].map(s => [s.code, s]));
 const equipesMap = new Map(equipes.map(e => [e.id, e]));
 const prenoms = id => config.personnes.filter(p => p.equipes.includes(id)).map(p => p.prenom).join(' & ');
 const base = { salles: sallesMap, equipes: equipesMap, prenoms };
-writeIfChanged(path.join(ICS, 'famille.ics'), construireICS({ ...base, nom: 'Volley · famille', matchs, avecPrenom: true }));
+// agenda famille : sans les équipes suivies seulement par des « hors famille » (Amis)
+const equipesFamille = new Set(config.personnes.filter(p => !p.horsFamille).flatMap(p => p.equipes));
+writeIfChanged(path.join(ICS, 'famille.ics'), construireICS({ ...base, nom: 'Volley · famille', matchs: matchs.filter(m => equipesFamille.has(m.equipe)), avecPrenom: true }));
 for (const p of config.personnes) {
-  writeIfChanged(path.join(ICS, `${p.id}.ics`), construireICS({ ...base, nom: `Volley · ${p.prenom}`, matchs: matchs.filter(m => p.equipes.includes(m.equipe)) }));
+  const ics = construireICS({ ...base, nom: `Volley · ${p.prenom}`, matchs: matchs.filter(m => p.equipes.includes(m.equipe)) });
+  // anciens agendas (ex. matthieu.ics et aude.ics, regroupés dans parents.ics) : toujours publiés pour les abonnements existants
+  for (const f of [p.id, ...(p.anciensIcs || [])]) writeIfChanged(path.join(ICS, `${f}.ics`), ics);
 }
 
 // ---------- Annuaire des gymnases (11, 30, 34, 48, 66) : une fois par semaine, ou avec --gymnases ----------

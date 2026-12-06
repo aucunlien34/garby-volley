@@ -44,15 +44,73 @@
    "libelle": "FSGT 34 · ASVG",
    "personnes": [
     "bastien",
-    "matthieu",
-    "aude"
+    "parents"
    ],
    "nomsFed": [
     "ASVG/Club Dorothée"
    ]
+  },
+  {
+   "id": "amis-arago-pn",
+   "fed": "FFVB",
+   "court": "Arago 4",
+   "libelle": "Prénationale masculine · Occitanie Est",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": [
+    "Arago de Sete Volley-Ball 4"
+   ]
+  },
+  {
+   "id": "amis-arago-cdf",
+   "fed": "FFVB",
+   "court": "Arago M18",
+   "libelle": "Coupe de France M18 masculin",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": [
+    "Arago de Sete Volley-Ball"
+   ]
+  },
+  {
+   "id": "amis-svbc-r1",
+   "fed": "FFVB",
+   "court": "SVBC 2",
+   "libelle": "Régionale 1 masculine · Occitanie Est",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": [
+    "Sete Volley-Ball Club 2"
+   ]
   }
  ],
  "matchs": [
+  {
+   "code": "RMA004",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-09-19",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Asljcroix Argent Montpellier 2",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 2",
+     "ext": "Asljcroix Argent Montpellier 2",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "13-25 18-25 20-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
   {
    "code": "RMB001",
    "equipe": "bastien-r2",
@@ -75,6 +133,65 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "PMA002",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-09-19",
+   "heure": "20:30",
+   "dom": "Saint-Gely Volley-Ball 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Halle des Sports (Saint Gely du Fesc)",
+   "salle": "0349336-halledessports",
+   "scores": [
+    {
+     "dom": "Saint-Gely Volley-Ball 1",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 0,
+     "se": 3,
+     "forfait": true,
+     "detail": "0-25 0-25 0-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "CYJ001-CMX",
+   "equipe": "amis-arago-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 1 (triangulaire)",
+   "date": "2026-09-26",
+   "heure": "14:30",
+   "dom": "Arago de Sete Volley-Ball",
+   "ext": "Sete Volley-Ball Club, Saint-Gely Volley-Ball",
+   "domicile": true,
+   "adversaires": [
+    "Sete Volley-Ball Club",
+    "Saint-Gely Volley-Ball"
+   ],
+   "lieu": "Gymnase Maurice Vié (Sete)",
+   "salle": "0343330-gymnasemauricevie",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball",
+     "ext": "Sete Volley-Ball Club",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-15 25-12"
+    },
+    {
+     "dom": "Arago de Sete Volley-Ball",
+     "ext": "Saint-Gely Volley-Ball",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-14 25-15"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "CHQ001-CFX",
@@ -113,6 +230,29 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA010",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-10-03",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Ales Agglo Volley Ball 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball 4",
+     "ext": "Ales Agglo Volley Ball 1",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-21 25-18 31-33 25-17"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB008",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -134,6 +274,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RMA007",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-10-03",
+   "heure": "20:30",
+   "dom": "Union Sportive Roubianaise 1",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Gymnase Municipal (Roubia)",
+   "salle": "0115113-gymnasemunicipal",
+   "scores": [
+    {
+     "dom": "Union Sportive Roubianaise 1",
+     "ext": "Sete Volley-Ball Club 2",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-20 25-16 25-19"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "CFCA003",
@@ -182,6 +345,52 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA011",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-10-10",
+   "heure": "20:00",
+   "dom": "Montpellier Castelnau Volley-Ball 3",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Salle Romain Barras (Castelnau-le-Lez)",
+   "salle": "0349271-salleromainbarras",
+   "scores": [
+    {
+     "dom": "Montpellier Castelnau Volley-Ball 3",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "24-26 17-25 26-24 26-24 15-8"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA015",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-10-11",
+   "heure": "10:30",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Asbam Montpellier 2",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 2",
+     "ext": "Asbam Montpellier 2",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "24-26 17-25 20-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RFT001-RFX",
    "equipe": "marion-cdf",
    "competition": "Challenge de France",
@@ -218,6 +427,88 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RMA016",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-10-17",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Montpellier Castelnau Volley-Ball 4",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 2",
+     "ext": "Montpellier Castelnau Volley-Ball 4",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "21-25 21-25 13-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA020",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-10-17",
+   "heure": "20:30",
+   "dom": "VBC Clermontais 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase N°2 (Clermont L'Herault)",
+   "salle": "0347099-gymnasen2",
+   "scores": [
+    {
+     "dom": "VBC Clermontais 1",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-20 25-19 25-22"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "CXX004-CMX",
+   "equipe": "amis-arago-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 2 (triangulaire)",
+   "date": "2026-10-18",
+   "heure": "14:30",
+   "dom": "Asbam Montpellier",
+   "ext": "Arago de Sete Volley-Ball",
+   "domicile": false,
+   "adversaires": [
+    "Asbam Montpellier",
+    "VB Saint-Just/Saint-Marcel"
+   ],
+   "lieu": "Gymnase des Arts (Montpellier)",
+   "salle": "0345002-gymnasedesarts",
+   "scores": [
+    {
+     "dom": "Asbam Montpellier",
+     "ext": "Arago de Sete Volley-Ball",
+     "sd": 1,
+     "se": 2,
+     "forfait": false,
+     "detail": "25-18 19-25 14-16"
+    },
+    {
+     "dom": "Arago de Sete Volley-Ball",
+     "ext": "VB Saint-Just/Saint-Marcel",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-16 25-7"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000407",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -240,6 +531,29 @@
    "reporte": false,
    "dateOrigine": "2026-11-04",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "PMA022",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-11-07",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Agde Volley Ball 2",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball 4",
+     "ext": "Agde Volley Ball 2",
+     "sd": 2,
+     "se": 3,
+     "forfait": false,
+     "detail": "24-26 27-25 10-25 25-18 10-15"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "RMB034",
@@ -286,6 +600,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RMA025",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-11-08",
+   "heure": "14:00",
+   "dom": "Le Cres Volley-Ball 2",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Gymnase Jean Moulin (Le Cres)",
+   "salle": "0348589-gymnasejeanmoulin",
+   "scores": [
+    {
+     "dom": "Le Cres Volley-Ball 2",
+     "ext": "Sete Volley-Ball Club 2",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-22 25-15 25-18"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "CFCA008",
@@ -347,6 +684,42 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CXH008-CMX",
+   "equipe": "amis-arago-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 3 (triangulaire)",
+   "date": "2026-11-15",
+   "heure": "",
+   "dom": "Cabestany Olympique Culturel Volleyball",
+   "ext": "Arago de Sete Volley-Ball",
+   "domicile": false,
+   "adversaires": [
+    "Volley Ball St Esteve",
+    "Cabestany Olympique Culturel Volleyball"
+   ],
+   "lieu": "Complexe de la Germanor (Cabestany)",
+   "salle": "0668643-complexedelagermanor",
+   "scores": [
+    {
+     "dom": "Volley Ball St Esteve",
+     "ext": "Arago de Sete Volley-Ball",
+     "sd": 0,
+     "se": 2,
+     "forfait": false,
+     "detail": "17-25 13-25"
+    },
+    {
+     "dom": "Cabestany Olympique Culturel Volleyball",
+     "ext": "Arago de Sete Volley-Ball",
+     "sd": 0,
+     "se": 2,
+     "forfait": false,
+     "detail": "14-25 14-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000415",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -371,6 +744,29 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RMA027",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-11-21",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Perpignan Roussillon V.b 1",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 2",
+     "ext": "Perpignan Roussillon V.b 1",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "16-25 15-25 13-25"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB040",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -392,6 +788,29 @@
     }
    ],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "PMA029",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-11-21",
+   "heure": "21:00",
+   "dom": "Le Cres Volley-Ball 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase Jean Moulin (Le Cres)",
+   "salle": "0348589-gymnasejeanmoulin",
+   "scores": [
+    {
+     "dom": "Le Cres Volley-Ball 1",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-22 25-18 25-20"
+    }
+   ],
+   "maj": "2026-12-06"
   },
   {
    "code": "2027-M000419",
@@ -464,6 +883,75 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA033",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-11-28",
+   "heure": "16:00",
+   "dom": "Asbam Montpellier 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase des Arts (Montpellier)",
+   "salle": "0345002-gymnasedesarts",
+   "scores": [
+    {
+     "dom": "Asbam Montpellier 1",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-18 25-19 20-25 25-18"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA034",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-11-28",
+   "heure": "20:00",
+   "dom": "Volley Ball St Esteve",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Halle Frison Roche (Saint Esteve)",
+   "salle": "0668034-hallefrisonroche",
+   "scores": [
+    {
+     "dom": "Volley Ball St Esteve",
+     "ext": "Sete Volley-Ball Club 2",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "25-13 23-25 25-18 22-25 15-12"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA038",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2026-12-03",
+   "heure": "20:45",
+   "dom": "Sete Volley-Ball Club 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 1",
+     "ext": "Arago de Sete Volley-Ball 4",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "33-35 25-22 25-16 23-25 15-13"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "CFCA013",
    "equipe": "marion-cf",
    "competition": "JUNIORS CADETTES 1ère phase POULE C",
@@ -510,6 +998,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RMA038",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2026-12-05",
+   "heure": "20:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Gazelec Beziers Maraussan Volley-Ball",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [
+    {
+     "dom": "Sete Volley-Ball Club 2",
+     "ext": "Gazelec Beziers Maraussan Volley-Ball",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-17 24-26 25-18 26-24"
+    }
+   ],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000399",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -545,6 +1056,25 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CX1010-CMX",
+   "equipe": "amis-arago-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 4 (triangulaire)",
+   "date": "2026-12-13",
+   "heure": "11:00",
+   "dom": "Arago de Sete Volley-Ball",
+   "ext": "Volley Olympique Mezois, Stade Montois",
+   "domicile": true,
+   "adversaires": [
+    "Volley Olympique Mezois",
+    "Stade Montois"
+   ],
+   "lieu": "Halle des Sports Louis Marty (Sete)",
+   "salle": "0343330-halledessportslouismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000431",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -577,6 +1107,34 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA044",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-01-09",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "AS.sp. V.b Mauguio",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA043",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-01-09",
+   "heure": "18:00",
+   "dom": "Narbonne Volley 4",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Palais du Travail (Narbonne)",
+   "salle": "0114939-palaisdutravail",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB060",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -605,6 +1163,34 @@
    "reporte": false,
    "dateOrigine": "2027-01-13",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "PMA047",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-01-16",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Saint-Gely Volley-Ball 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA049",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-01-16",
+   "heure": "20:30",
+   "dom": "Asljcroix Argent Montpellier 2",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Gymnase Alain Colas (Montpellier)",
+   "salle": "0344410-gymnasealaincolas",
+   "scores": [],
+   "maj": "2026-12-06"
   },
   {
    "code": "RMB066",
@@ -653,6 +1239,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RMA052",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-01-30",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Union Sportive Roubianaise 1",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB073",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -665,6 +1265,20 @@
    "salle": "0343330-mauricevie",
    "scores": [],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "PMA055",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-01-30",
+   "heure": "20:00",
+   "dom": "Ales Agglo Volley Ball 1",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Halle des Sports de Claviere (Ales)",
+   "salle": "0306996-halledessportsdeclaviere",
+   "scores": [],
+   "maj": "2026-12-06"
   },
   {
    "code": "2027-M000391",
@@ -683,6 +1297,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA056",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-02-27",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Montpellier Castelnau Volley-Ball 3",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB079",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -695,6 +1323,20 @@
    "salle": "0344410-gymnasealaincolas",
    "scores": [],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RMA060",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-02-27",
+   "heure": "20:30",
+   "dom": "Asbam Montpellier 2",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Gymnase des Arts (Montpellier)",
+   "salle": "0345002-gymnasedesarts",
+   "scores": [],
+   "maj": "2026-12-06"
   },
   {
    "code": "2027-M000427",
@@ -713,6 +1355,34 @@
    "maj": "2026-12-03"
   },
   {
+   "code": "RMA061",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-03-06",
+   "heure": "17:00",
+   "dom": "Montpellier Castelnau Volley-Ball 4",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Salle Romain Barras (Castelnau-le-Lez)",
+   "salle": "0349271-salleromainbarras",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA065",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-03-06",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "VBC Clermontais 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "2027-M000403",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -729,6 +1399,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "PMA074",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-03-13",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Le Cres Volley-Ball 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
    "code": "RMB086",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -741,6 +1425,132 @@
    "salle": "0343330-louismarty",
    "scores": [],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "RMA070",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-03-20",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Le Cres Volley-Ball 2",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA067",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-03-20",
+   "heure": "20:00",
+   "dom": "Agde Volley Ball 2",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase Philippe Charrin (Agde)",
+   "salle": "0344036-gymnasephilippecharrin",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA072",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-03-27",
+   "heure": "20:00",
+   "dom": "Perpignan Roussillon V.b 1",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Gymnase Alsina (Perpignan)",
+   "salle": "0668467-gymnasealsina",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA079",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-04-03",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Volley Ball St Esteve",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA078",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-04-03",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Asbam Montpellier 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA083",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-04-24",
+   "heure": "18:00",
+   "dom": "Arago de Sete Volley-Ball 4",
+   "ext": "Sete Volley-Ball Club 1",
+   "domicile": true,
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA083",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-04-24",
+   "heure": "21:00",
+   "dom": "Gazelec Beziers Maraussan Volley-Ball",
+   "ext": "Sete Volley-Ball Club 2",
+   "domicile": false,
+   "lieu": "Halle Aux Sports de Maraussan (Maraussan)",
+   "salle": "0340030-halleauxsportsdemaraussan",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "RMA088",
+   "equipe": "amis-svbc-r1",
+   "competition": "Régionale 1 Masculine Occitanie Est",
+   "date": "2027-05-08",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club 2",
+   "ext": "Narbonne Volley 4",
+   "domicile": true,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-06"
+  },
+  {
+   "code": "PMA089",
+   "equipe": "amis-arago-pn",
+   "competition": "Prénationale Masculine Occitanie Est",
+   "date": "2027-05-08",
+   "heure": "21:00",
+   "dom": "AS.sp. V.b Mauguio",
+   "ext": "Arago de Sete Volley-Ball 4",
+   "domicile": false,
+   "lieu": "Gymnase de L'Etang de L'Or (Mauguio)",
+   "salle": "0348496-gymnasedeletangdelor",
+   "scores": [],
+   "maj": "2026-12-06"
   }
  ]
 }
