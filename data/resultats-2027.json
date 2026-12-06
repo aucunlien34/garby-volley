@@ -363,12 +363,12 @@
      {
       "rang": 3,
       "nom": "Claira Salanque Volley-Ball",
-      "pts": 17,
-      "j": 7,
-      "g": 6,
+      "pts": 20,
+      "j": 8,
+      "g": 7,
       "p": 1,
       "f": 0,
-      "ds": 11,
+      "ds": 14,
       "nous": false
      },
      {
@@ -397,11 +397,11 @@
       "rang": 6,
       "nom": "Ales Agglo Volley Ball 2",
       "pts": 11,
-      "j": 6,
+      "j": 7,
       "g": 4,
-      "p": 2,
+      "p": 3,
       "f": 0,
-      "ds": 4,
+      "ds": 1,
       "nous": false
      },
      {
@@ -1139,6 +1139,17 @@
      },
      {
       "rang": 4,
+      "nom": "Le Cres Volley-Ball 2",
+      "pts": 13,
+      "j": 7,
+      "g": 5,
+      "p": 2,
+      "f": 0,
+      "ds": 7,
+      "nous": false
+     },
+     {
+      "rang": 5,
       "nom": "Union Sportive Roubianaise 1",
       "pts": 11,
       "j": 8,
@@ -1146,17 +1157,6 @@
       "p": 5,
       "f": 0,
       "ds": -1,
-      "nous": false
-     },
-     {
-      "rang": 5,
-      "nom": "Le Cres Volley-Ball 2",
-      "pts": 10,
-      "j": 6,
-      "g": 4,
-      "p": 2,
-      "f": 0,
-      "ds": 4,
       "nous": false
      },
      {
@@ -1185,11 +1185,11 @@
       "rang": 8,
       "nom": "Volley Ball St Esteve",
       "pts": 7,
-      "j": 7,
+      "j": 8,
       "g": 3,
-      "p": 4,
+      "p": 5,
       "f": 0,
-      "ds": -5,
+      "ds": -8,
       "nous": false
      },
      {
