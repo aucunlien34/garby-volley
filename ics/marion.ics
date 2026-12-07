@@ -206,19 +206,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:RFU007-RFX-marion-cdf@garby-volley
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T150000
 SUMMARY:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
-LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
-GEO:43.494141;3.708543
+LOCATION:Complexe Sportif Louis Boudou (AS Volley Gigeanais)
 DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
  nce · tour 3 (triangulaire)\nÀ domicile\nAdversaires : Narbonne Volley\,
-  U.s. Pontet Volley Avenir\nLieu : Halle Patrice Canayer (Gigean)\nAdresse
-  : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.4941
- 41\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com/maps/searc
- h/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/
- garby-volley/
+  U.s. Pontet Volley Avenir\nLieu : Complexe Sportif Louis Boudou (AS Volle
+ y Gigeanais)\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
