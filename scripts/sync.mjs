@@ -96,6 +96,13 @@ async function chargerFsgt(eq) {
       if (r.sd != null) m.scores = [{ dom: r.dom, ext: r.ext, sd: r.sd, se: r.se, detail: r.detail }];
     }
     en.matchs.sort((a, b) => (a.date || '9').localeCompare(b.date || '9') || a.journee.localeCompare(b.journee, 'fr', { numeric: true }));
+    // autres matchs de la poule : limités aux équipes du classement, datés avec le calendrier volley34
+    const noms = new Set(en.classement.map(r => norm(r.nom)));
+    en.autres = (en.autres || []).filter(m => !noms.size || (noms.has(norm(m.dom)) && noms.has(norm(m.ext))));
+    for (const m of en.autres) {
+      const e = events.find(x => norm(x.NomLocaux) === norm(m.dom) && norm(x.NomVisiteurs) === norm(m.ext));
+      if (e) { m.code = e.MatchCode; m.date = parisParts(parseNetDate(e.FinalDate || e.CalendarEventStartDate)).date; }
+    }
   }
   return { matchs, resultats: entrees, nomsFed: [eq.nom] };
 }

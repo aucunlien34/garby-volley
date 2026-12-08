@@ -713,22 +713,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:RFA037-amis-castries-r1f@garby-volley
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Paris:20261208T210000
 DTEND;TZID=Europe/Paris:20261208T230000
-SUMMARY:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2
+SUMMARY:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2 · ❌ 1-3
 LOCATION:Gymnase de L'Etang de L'Or (Mauguio)\, RUE ALEXANDRE DUMAS\, 34130
   Mauguio
 GEO:43.611268;4.008909
 DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nAS.sp
- . V.b Mauguio 2 reçoit Entente Castries Volley Ball 1\nLieu : Gymnase de 
- L'Etang de L'Or (Mauguio)\nAdresse : RUE ALEXANDRE DUMAS\, 34130 Mauguio\n
- Waze : https://waze.com/ul?ll=43.611268\,4.008909&navigate=yes\nGoogle Map
- s : https://www.google.com/maps/search/?api=1&query=43.611268\,4.008909\nA
- ppli : https://aucunlien34.github.io/garby-volley/
+ . V.b Mauguio 2 reçoit Entente Castries Volley Ball 1\nRésultat : défai
+ te 1-3 contre AS.sp. V.b Mauguio 2 (15-25 25-19 25-7 25-19)\nLieu : Gymnas
+ e de L'Etang de L'Or (Mauguio)\nAdresse : RUE ALEXANDRE DUMAS\, 34130 Maug
+ uio\nWaze : https://waze.com/ul?ll=43.611268\,4.008909&navigate=yes\nGoogl
+ e Maps : https://www.google.com/maps/search/?api=1&query=43.611268\,4.0089
+ 09\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2
+DESCRIPTION:🏐 🚗 Castries 1 vs AS.sp. V.b Mauguio 2 · ❌ 1-3
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

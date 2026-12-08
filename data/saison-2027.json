@@ -1347,8 +1347,17 @@
    "domicile": false,
    "lieu": "Gymnase de L'Etang de L'Or (Mauguio)",
    "salle": "0348496-gymnasedeletangdelor",
-   "scores": [],
-   "maj": "2026-12-06"
+   "scores": [
+    {
+     "dom": "AS.sp. V.b Mauguio 2",
+     "ext": "Entente Castries Volley Ball 1",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "15-25 25-19 25-7 25-19"
+    }
+   ],
+   "maj": "2026-12-08"
   },
   {
    "code": "RFU007-RFX",

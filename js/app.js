@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 14; // à augmenter avec CACHE dans sw.js
+const VERSION = 15; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -169,11 +169,7 @@ function tableSets(s, eq) {
 function ouvrirFiche(m, eq) {
   const s = D.salles.get(m.salle);
   const res = scoresVus(m, eq.nomsFed || []);
-  let dlg = $('#fiche');
-  if (!dlg) {
-    dlg = document.createElement('dialog'); dlg.id = 'fiche'; document.body.appendChild(dlg);
-    dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-fermer]')) dlg.close(); });
-  }
+  const dlg = dialogue();
   dlg.innerHTML = `<div class="fiche">
     <div class="fiche-haut"><span class="qui">${pastilles(eq)}</span><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
     <h2>${esc(eq.court)} vs ${esc(adversaire(m))}</h2>
@@ -214,6 +210,8 @@ function vueMatchs() {
 $('#vue').addEventListener('click', e => {
   const b = e.target.closest('[data-periode]');
   if (b) { etat.periode = b.dataset.periode; afficher(); return; }
+  const adv = e.target.closest('[data-adverse]');
+  if (adv) { const [eqId, ...nom] = adv.dataset.adverse.split('|'); ficheAdverse(eqId, nom.join('|')); return; }
   const fiche = e.target.closest('[data-match]');
   if (fiche && !e.target.closest('a, button, summary')) { ouvrirMatch(fiche.dataset.match); return; }
   const c = e.target.closest('[data-copier]');
@@ -224,10 +222,56 @@ $('#vue').addEventListener('click', e => {
 });
 
 // ---------- Résultats ----------
-function tableClassement(cl) {
+// fenêtre partagée : fiche d'un match, derniers matchs d'un adversaire
+function dialogue() {
+  let dlg = $('#fiche');
+  if (!dlg) {
+    dlg = document.createElement('dialog'); dlg.id = 'fiche'; document.body.appendChild(dlg);
+    dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-fermer]')) dlg.close(); });
+  }
+  return dlg;
+}
+// Derniers matchs d'une équipe adverse : ses matchs dans les poules de notre équipe (contre nous et contre les autres)
+function ficheAdverse(eqId, nom) {
+  const eq = D.equipes.get(eqId);
+  const n = norm(nom), nous = new Set((eq.nomsFed || []).map(norm));
+  const vus = new Set(), liste = [];
+  let rang = null;
+  for (const en of D.resultats[eqId] || []) {
+    const r = en.classement.find(x => norm(x.nom) === n);
+    if (r && !en.date) rang = { r, en };
+    for (const m of [...en.matchs, ...(en.autres || [])]) {
+      if (m.sd == null || (norm(m.dom) !== n && norm(m.ext) !== n)) continue;
+      const cle = m.code || `${en.titre}|${m.journee}|${m.dom}|${m.ext}`;
+      if (!vus.has(cle) && vus.add(cle)) liste.push({ m, en });
+    }
+  }
+  liste.sort((a, b) => (b.m.date || '').localeCompare(a.m.date || '') || (b.m.journee || '').localeCompare(a.m.journee || '', 'fr', { numeric: true }));
+  let v = 0;
+  const lignes = liste.map(({ m }) => {
+    const dom = norm(m.dom) === n;
+    const gagne = dom ? m.sd > m.se : m.se > m.sd;
+    if (gagne) v++;
+    const cls = x => (norm(x) === n ? 'lui' : nous.has(norm(x)) ? 'nous' : '');
+    return `<div class="adv-match"><div class="adv-haut"><span class="note" style="margin:0">${m.date ? fmtDateCourt(m.date) : ''}${m.journee ? `${m.date ? ' · ' : ''}${esc(m.journee)}` : ''}</span>
+      <span class="res ${gagne ? 'g' : 'p'}">${gagne ? 'Victoire' : 'Défaite'}</span></div>
+      <div class="adv-face"><span class="${cls(m.dom)}">${esc(m.dom)}</span><b>${m.sd}-${m.se}</b><span class="${cls(m.ext)}">${esc(m.ext)}</span></div>
+      ${m.detail ? `<small class="note" style="margin:0">${esc(m.detail)}</small>` : ''}</div>`;
+  });
+  const dlg = dialogue();
+  dlg.innerHTML = `<div class="fiche">
+    <div class="fiche-haut"><span class="qui">${pastilles(eq)}</span><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
+    <h2>${esc(nom)}</h2>
+    ${rang ? `<div class="compet">${rang.r.rang}<sup>${rang.r.rang === 1 ? 'er' : 'e'}</sup> sur ${rang.en.classement.length} · ${rang.r.pts} pts · ${esc(rang.en.titre)}</div>` : ''}
+    ${liste.length ? `<p class="note">${v} victoire${v > 1 ? 's' : ''}, ${liste.length - v} défaite${liste.length - v > 1 ? 's' : ''} · du plus récent au plus ancien</p>${lignes.join('')}`
+      : '<p class="note">Aucun match joué connu pour cette équipe.</p>'}
+  </div>`;
+  dlg.showModal();
+}
+function tableClassement(cl, eqId) {
   if (!cl.length) return '';
   return `<table><thead><tr><th>#</th><th class="nom">Équipe</th><th>Pts</th><th>J</th><th>G</th><th>P</th><th title="Différence de sets">±S</th></tr></thead><tbody>
-    ${cl.map(r => `<tr class="${r.nous ? 'nous' : ''}"><td>${r.rang}</td><td class="nom">${esc(r.nom)}</td><td>${r.pts}</td><td>${r.j}</td><td>${r.g}</td><td>${r.p}</td><td>${r.ds > 0 ? '+' : ''}${r.ds}</td></tr>`).join('')}
+    ${cl.map(r => `<tr class="${r.nous ? 'nous' : 'cliquable'}"${r.nous ? '' : ` data-adverse="${esc(eqId + '|' + r.nom)}"`}><td>${r.rang}</td><td class="nom">${esc(r.nom)}${r.nous ? '' : ' <span class="voir">›</span>'}</td><td>${r.pts}</td><td>${r.j}</td><td>${r.g}</td><td>${r.p}</td><td>${r.ds > 0 ? '+' : ''}${r.ds}</td></tr>`).join('')}
   </tbody></table>`;
 }
 function listeScores(ms, eq) {
@@ -238,7 +282,7 @@ function listeScores(ms, eq) {
     // le match du calendrier s'il existe (lieu, heure), sinon la ligne de résultat seule
     const lie = m.code && D.matchs.find(x => x.equipe === eq.id && x.code === m.code && x.scores.length);
     const ref = lie ? m.code : '#' + (fichesRes.push({ ...m, scores: [m], adversaires: [r.adversaire] }) - 1);
-    return `<div class="cliquable" data-match="${esc(eq.id + '|' + ref)}"><span class="j">${m.date ? fmtDateCourt(m.date).replace(/\/\d{4}$/, '') : esc(m.journee)}</span><span>${esc(r.adversaire)}</span><span class="s ${r.gagne ? 'g' : 'p'}" style="color:var(--${r.gagne ? 'vert' : 'rouge'})">${r.pour}-${r.contre}</span></div>`;
+    return `<div class="cliquable" data-match="${esc(eq.id + '|' + ref)}"><span class="j">${m.date ? fmtDateCourt(m.date).replace(/\/\d{4}$/, '') : esc(m.journee)}</span><span class="lien-adv" data-adverse="${esc(eq.id + '|' + r.adversaire)}">${esc(r.adversaire)}</span><span class="s ${r.gagne ? 'g' : 'p'}" style="color:var(--${r.gagne ? 'vert' : 'rouge'})">${r.pour}-${r.contre}</span></div>`;
   }).join('')}</div>`;
 }
 function vueResultats() {
@@ -247,7 +291,7 @@ function vueResultats() {
   return eqs.map(eq => {
     const entrees = [...(D.resultats[eq.id] || [])].filter(en => en.classement.length || en.matchs.length).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
     const blocs = entrees.length ? entrees.map((en, i) => {
-      const contenu = `${tableClassement(en.classement)}${listeScores(en.matchs, eq)}<p class="note"><a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>`;
+      const contenu = `${tableClassement(en.classement, eq.id)}${listeScores(en.matchs, eq)}<p class="note"><a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>`;
       // coupes : le tour le plus récent ouvert, les précédents repliés
       return i === 0 || !en.date ? `<h3 class="compet" style="margin:12px 0 0">${esc(en.titre)}</h3>${contenu}` : `<details><summary>${esc(en.titre)}</summary>${contenu}</details>`;
     }).join('') : '<p class="note">Pas encore de résultat.</p>';

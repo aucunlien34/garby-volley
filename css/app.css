@@ -137,3 +137,19 @@ table.sets td.total.gagne { color: var(--vert); }
 .menu-liste li span:not(.point):not(.coche) { display: flex; flex-direction: column; min-width: 0; }
 .menu-liste small { color: var(--doux); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .menu-liste .coche { margin-left: auto; color: var(--bleu); font-weight: 700; }
+/* derniers matchs d'un adversaire */
+tr.cliquable { cursor: pointer; }
+tr.cliquable:active td { background: var(--bleu-clair); }
+.voir { color: var(--doux); font-weight: 700; }
+.lien-adv { cursor: pointer; text-decoration: underline dotted var(--doux); text-underline-offset: 3px; }
+.adv-match { padding: 8px 0; border-bottom: 1px solid var(--ligne); }
+.adv-match:last-child { border-bottom: 0; }
+.adv-haut { display: flex; justify-content: space-between; align-items: center; }
+.adv-haut .res { font-size: .8rem; font-weight: 650; }
+.adv-haut .res.g { color: var(--vert); }
+.adv-haut .res.p { color: var(--rouge); }
+.adv-face { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; margin: 2px 0; font-size: .92rem; }
+.adv-face span:last-child { text-align: right; }
+.adv-face b { font-variant-numeric: tabular-nums; }
+.adv-face .lui { font-weight: 700; }
+.adv-face .nous { color: var(--bleu); font-weight: 600; }

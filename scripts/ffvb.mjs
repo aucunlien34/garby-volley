@@ -209,6 +209,8 @@ export async function chargerEquipe(eq, entrees, { saisonFfvb, salles, pdfjs }) 
       titre, source: urlPage,
       classement: table.map(r => ({ ...r, nous: noms.some(n => norm(r.nom) === norm(n)) })),
       matchs: nous.map(l => ({ code: l.Match, journee: `J${Number(l.Jo) || l.Jo}`, date: l.Date, ...scoreCsv(l) })).filter(m => m.dom),
+      // autres matchs joués de la poule (pour consulter les derniers matchs d'un adversaire)
+      autres: csv.filter(l => !ligneNous(eq, l)).map(l => ({ code: l.Match, journee: `J${Number(l.Jo) || l.Jo}`, date: l.Date, ...scoreCsv(l) })).filter(m => m.dom),
     });
     await pause(300);
   }
@@ -218,7 +220,8 @@ export async function chargerEquipe(eq, entrees, { saisonFfvb, salles, pdfjs }) 
 // ---------- Coupe / Challenge de France jeunes : tours en triangulaires ----------
 async function chargerCoupe(eq, { division, titre }, { saisonFfvb, salles, pdfjs, matchs, resultats, nomsFed }) {
   const competition = /challenge/i.test(titre) ? 'Challenge de France' : 'Coupe de France';
-  const csv = (await exporterCsv(eq.codent, '', saisonFfvb, division)).filter(l => ligneNous(eq, l));
+  const tousCsv = await exporterCsv(eq.codent, '', saisonFfvb, division);
+  const csv = tousCsv.filter(l => ligneNous(eq, l));
   const parJour = new Map();
   for (const l of csv) (parJour.get(l.Date) || parJour.set(l.Date, []).get(l.Date)).push(l);
   for (const [date, ls] of parJour) {
@@ -254,6 +257,9 @@ async function chargerCoupe(eq, { division, titre }, { saisonFfvb, salles, pdfjs
       titre: `${competition}${tour ? ` · tour ${tour}` : ''}`, date, source: urlTour,
       classement: table.map(r => ({ ...r, nous: norm(r.nom) === norm(nomNous) })),
       matchs: ls.map(l => ({ code: l.Match, journee: tour ? `Tour ${tour}` : '', date: l.Date, ...scoreCsv(l) })).filter(m => m.dom),
+      // autre(s) match(s) du même plateau entre nos adversaires
+      autres: tousCsv.filter(l => l.Date === date && !ligneNous(eq, l) && clubs.includes(l.EQA_no) && clubs.includes(l.EQB_no))
+        .map(l => ({ code: l.Match, journee: tour ? `Tour ${tour}` : '', date: l.Date, ...scoreCsv(l) })).filter(m => m.dom),
     });
     await pause(300);
   }

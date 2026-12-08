@@ -129,6 +129,118 @@
       "forfait": false,
       "detail": "25-12 21-25 23-25 25-18 13-15"
      }
+    ],
+    "autres": [
+     {
+      "code": "CFCA001",
+      "journee": "J1",
+      "date": "2026-10-10",
+      "dom": "Montpellier Castelnau VB 1",
+      "ext": "Castries",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-27 17-25 25-12 15-25"
+     },
+     {
+      "code": "CFCA002",
+      "journee": "J1",
+      "date": "2026-10-10",
+      "dom": "Sete VBC Junior",
+      "ext": "Gignac",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "18-25 8-25 18-25"
+     },
+     {
+      "code": "CFCA004",
+      "journee": "J2",
+      "date": "2026-11-07",
+      "dom": "Le Cres",
+      "ext": "Castries",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "21-25 18-25 25-20 25-18 14-16"
+     },
+     {
+      "code": "CFCA006",
+      "journee": "J2",
+      "date": "2026-11-07",
+      "dom": "Gignac",
+      "ext": "Montpellier Castelnau VB 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "20-25 18-25 17-25"
+     },
+     {
+      "code": "CFCA007",
+      "journee": "J3",
+      "date": "2026-11-21",
+      "dom": "Gignac",
+      "ext": "Castries",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "18-25 25-19 25-20 25-23"
+     },
+     {
+      "code": "CFCA009",
+      "journee": "J3",
+      "date": "2026-11-14",
+      "dom": "Sete VBC Junior",
+      "ext": "Le Cres",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-22 20-25 25-13 14-25 8-15"
+     },
+     {
+      "code": "CFCA010",
+      "journee": "J4",
+      "date": "2026-11-28",
+      "dom": "Sete VBC Junior",
+      "ext": "Castries",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-22 16-25 19-25 12-25"
+     },
+     {
+      "code": "CFCA011",
+      "journee": "J4",
+      "date": "2026-11-28",
+      "dom": "Le Cres",
+      "ext": "Montpellier Castelnau VB 1",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "15-25 25-14 12-25 15-25"
+     },
+     {
+      "code": "CFCA014",
+      "journee": "J5",
+      "date": "2026-12-05",
+      "dom": "Gignac",
+      "ext": "Le Cres",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-19 25-16 25-12"
+     },
+     {
+      "code": "CFCA015",
+      "journee": "J5",
+      "date": "2026-10-17",
+      "dom": "Montpellier Castelnau VB 1",
+      "ext": "Sete VBC Junior",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-17 25-19 25-21"
+     }
     ]
    }
   ],
@@ -195,6 +307,19 @@
       "forfait": false,
       "detail": "15-25 14-25"
      }
+    ],
+    "autres": [
+     {
+      "code": "CHQ002",
+      "journee": "Tour 1",
+      "date": "2026-09-27",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Perpignan Roussillon V.b",
+      "sd": 0,
+      "se": 2,
+      "forfait": false,
+      "detail": "14-25 16-25"
+     }
     ]
    },
    {
@@ -259,6 +384,19 @@
       "forfait": false,
       "detail": "25-22 25-14"
      }
+    ],
+    "autres": [
+     {
+      "code": "RFT003",
+      "journee": "Tour 1",
+      "date": "2026-10-17",
+      "dom": "Sete Volley-Ball Club",
+      "ext": "M.j.c. Coursan",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-13 25-23"
+     }
     ]
    },
    {
@@ -266,7 +404,8 @@
     "date": "2026-12-13",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=RFX&tour=03",
     "classement": [],
-    "matchs": []
+    "matchs": [],
+    "autres": []
    },
    {
     "titre": "Challenge de France · tour 2",
@@ -329,6 +468,19 @@
       "se": 0,
       "forfait": false,
       "detail": "25-7 25-22"
+     }
+    ],
+    "autres": [
+     {
+      "code": "RG4001",
+      "journee": "Tour 2",
+      "date": "2026-11-15",
+      "dom": "Union Sportive Roubianaise",
+      "ext": "Castres Massaguel Volley Ball Club",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-17 25-19"
      }
     ]
    }
@@ -560,6 +712,459 @@
       "forfait": false,
       "detail": "19-25 18-25 26-24 19-25"
      }
+    ],
+    "autres": [
+     {
+      "code": "RMB003",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Asljcroix Argent Montpellier 3",
+      "ext": "Perpignan Roussillon V.b 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-19 16-25 22-25 24-26"
+     },
+     {
+      "code": "RMB004",
+      "journee": "J1",
+      "date": "2026-09-20",
+      "dom": "Claira Salanque Volley-Ball",
+      "ext": "VBC Clermontais 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "18-25 25-23 25-23 25-15"
+     },
+     {
+      "code": "RMB005",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Union Sportive Roubianaise 2",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "19-25 31-33 25-21 25-23 15-9"
+     },
+     {
+      "code": "RMB006",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Mende Lozere Volley-Ball 2",
+      "ext": "Entente Castries Volley Ball",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 18-25 17-25"
+     },
+     {
+      "code": "RMB007",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Le Cres Volley-Ball 3",
+      "ext": "Asbam Montpellier 3",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "20-25 25-18 25-17 21-25 14-16"
+     },
+     {
+      "code": "RMB010",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Perpignan Roussillon V.b 2",
+      "ext": "Ales Agglo Volley Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-22 27-25"
+     },
+     {
+      "code": "RMB011",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "VBC Clermontais 2",
+      "ext": "Asljcroix Argent Montpellier 3",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-18 17-25 24-26 17-25"
+     },
+     {
+      "code": "RMB012",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Union Sportive Roubianaise 2",
+      "ext": "Claira Salanque Volley-Ball",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "18-25 17-25 25-20 14-25"
+     },
+     {
+      "code": "RMB013",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Entente Castries Volley Ball",
+      "ext": "Volley Olympique Mezois",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "24-26 25-21 19-25 24-26"
+     },
+     {
+      "code": "RMB014",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Asbam Montpellier 3",
+      "ext": "Mende Lozere Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-16 25-15"
+     },
+     {
+      "code": "RMB016",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Saint-Gely Volley-Ball 2",
+      "ext": "Perpignan Roussillon V.b 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "15-25 25-21 29-27 21-25 13-15"
+     },
+     {
+      "code": "RMB017",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Ales Agglo Volley Ball 2",
+      "ext": "VBC Clermontais 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-21 25-17"
+     },
+     {
+      "code": "RMB018",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Asljcroix Argent Montpellier 3",
+      "ext": "Union Sportive Roubianaise 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "26-24 25-16 25-18"
+     },
+     {
+      "code": "RMB019",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Claira Salanque Volley-Ball",
+      "ext": "Entente Castries Volley Ball",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-11 25-18 26-24"
+     },
+     {
+      "code": "RMB020",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Mende Lozere Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-5 25-13 25-21"
+     },
+     {
+      "code": "RMB022",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Perpignan Roussillon V.b 2",
+      "ext": "Le Cres Volley-Ball 3",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "28-26 26-24 25-23"
+     },
+     {
+      "code": "RMB023",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "VBC Clermontais 2",
+      "ext": "Saint-Gely Volley-Ball 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-20 26-24 21-25 25-21"
+     },
+     {
+      "code": "RMB024",
+      "journee": "J4",
+      "date": "2026-11-14",
+      "dom": "Union Sportive Roubianaise 2",
+      "ext": "Ales Agglo Volley Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-23 25-10"
+     },
+     {
+      "code": "RMB025",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Entente Castries Volley Ball",
+      "ext": "Asljcroix Argent Montpellier 3",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "21-25 20-25 21-25"
+     },
+     {
+      "code": "RMB026",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Mende Lozere Volley-Ball 2",
+      "ext": "Claira Salanque Volley-Ball",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "12-25 13-25 9-25"
+     },
+     {
+      "code": "RMB028",
+      "journee": "J4",
+      "date": "2026-11-14",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Asbam Montpellier 3",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "19-25 25-21 23-25 25-18 15-10"
+     },
+     {
+      "code": "RMB029",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Le Cres Volley-Ball 3",
+      "ext": "VBC Clermontais 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "26-24 14-25 22-25 23-25"
+     },
+     {
+      "code": "RMB030",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Saint-Gely Volley-Ball 2",
+      "ext": "Union Sportive Roubianaise 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-21 26-24 18-25 25-23"
+     },
+     {
+      "code": "RMB031",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Ales Agglo Volley Ball 2",
+      "ext": "Entente Castries Volley Ball",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-13 23-25 25-14 21-25 16-14"
+     },
+     {
+      "code": "RMB032",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Asljcroix Argent Montpellier 3",
+      "ext": "Mende Lozere Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-15 25-15 25-10"
+     },
+     {
+      "code": "RMB033",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Claira Salanque Volley-Ball",
+      "ext": "Volley Olympique Mezois",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "13-25 25-19 22-25 25-20 15-10"
+     },
+     {
+      "code": "RMB036",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Union Sportive Roubianaise 2",
+      "ext": "Le Cres Volley-Ball 3",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 15-25 25-20 23-25"
+     },
+     {
+      "code": "RMB037",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Entente Castries Volley Ball",
+      "ext": "Saint-Gely Volley-Ball 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-20 13-25 23-25 23-25"
+     },
+     {
+      "code": "RMB038",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Mende Lozere Volley-Ball 2",
+      "ext": "Ales Agglo Volley Ball 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 16-25 17-25"
+     },
+     {
+      "code": "RMB039",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Asljcroix Argent Montpellier 3",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "12-25 18-25 25-19 22-25"
+     },
+     {
+      "code": "RMB042",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Claira Salanque Volley-Ball",
+      "ext": "Asbam Montpellier 3",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-10 25-14 25-17"
+     },
+     {
+      "code": "RMB043",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Le Cres Volley-Ball 3",
+      "ext": "Entente Castries Volley Ball",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "22-25 25-19 25-20 21-25 14-16"
+     },
+     {
+      "code": "RMB044",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Saint-Gely Volley-Ball 2",
+      "ext": "Mende Lozere Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-14 25-18 25-16"
+     },
+     {
+      "code": "RMB045",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Ales Agglo Volley Ball 2",
+      "ext": "Volley Olympique Mezois",
+      "sd": 3,
+      "se": 0,
+      "forfait": true,
+      "detail": "25-0 25-0 25-0"
+     },
+     {
+      "code": "RMB046",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Asljcroix Argent Montpellier 3",
+      "ext": "Claira Salanque Volley-Ball",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "28-26 25-21 25-20"
+     },
+     {
+      "code": "RMB049",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Asbam Montpellier 3",
+      "ext": "Perpignan Roussillon V.b 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "14-25 20-25 25-20 17-25"
+     },
+     {
+      "code": "RMB050",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Mende Lozere Volley-Ball 2",
+      "ext": "Le Cres Volley-Ball 3",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "20-25 24-26 15-25"
+     },
+     {
+      "code": "RMB051",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Saint-Gely Volley-Ball 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "22-25 19-25 23-25"
+     },
+     {
+      "code": "RMB052",
+      "journee": "J8",
+      "date": "2026-12-06",
+      "dom": "Claira Salanque Volley-Ball",
+      "ext": "Ales Agglo Volley Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-23 25-13 25-17"
+     },
+     {
+      "code": "RMB055",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "VBC Clermontais 2",
+      "ext": "Perpignan Roussillon V.b 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "27-29 22-25 25-18 16-25"
+     },
+     {
+      "code": "RMB056",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Asljcroix Argent Montpellier 3",
+      "ext": "Asbam Montpellier 3",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-23 25-17"
+     }
     ]
    }
   ],
@@ -686,6 +1291,96 @@
       "brut": "",
       "code": "2027-M000419",
       "date": "2026-11-25"
+     }
+    ],
+    "autres": [
+     {
+      "journee": "J5",
+      "dom": "CLAPIERS/What’s the FOX",
+      "ext": "VLM/5A Paf Attack!",
+      "sd": 3,
+      "se": 1,
+      "detail": "25-22 25-20 23-25 25-23",
+      "brut": "",
+      "code": "2027-M000424",
+      "date": "2026-11-30"
+     },
+     {
+      "journee": "J5",
+      "dom": "VCV/Jack'Ass",
+      "ext": "ASV2M/Money Time",
+      "sd": 1,
+      "se": 3,
+      "detail": "26-24 16-25 22-25 14-25",
+      "brut": "",
+      "code": "2027-M000425",
+      "date": "2026-12-03"
+     },
+     {
+      "journee": "J4",
+      "dom": "VLM/5A Paf Attack!",
+      "ext": "VCCV/Les nouveaux",
+      "sd": 0,
+      "se": 3,
+      "detail": "08-25 24-26 18-25",
+      "brut": "",
+      "code": "2027-M000421",
+      "date": "2026-11-24"
+     },
+     {
+      "journee": "J4",
+      "dom": "ASVG/NEW TEAM ONTHE BLOCK",
+      "ext": "VCV/Jack'Ass",
+      "sd": 3,
+      "se": 1,
+      "detail": "25-15 22-25 25-14 25-07",
+      "brut": "",
+      "code": "2027-M000422",
+      "date": "2026-11-25"
+     },
+     {
+      "journee": "J3",
+      "dom": "VCCV/Les nouveaux",
+      "ext": "CLAPIERS/What’s the FOX",
+      "sd": 3,
+      "se": 0,
+      "detail": "25-09 25-12 25-19",
+      "brut": "",
+      "code": "2027-M000416",
+      "date": "2026-11-19"
+     },
+     {
+      "journee": "J3",
+      "dom": "VCV/Jack'Ass",
+      "ext": "VLM/5A Paf Attack!",
+      "sd": 3,
+      "se": 0,
+      "detail": "25-09 25-14 25-12",
+      "brut": "",
+      "code": "2027-M000418",
+      "date": "2026-11-19"
+     },
+     {
+      "journee": "J2",
+      "dom": "CLAPIERS/What’s the FOX",
+      "ext": "VCV/Jack'Ass",
+      "sd": 0,
+      "se": 3,
+      "detail": "05-25 18-25 17-25",
+      "brut": "",
+      "code": "2027-M000413",
+      "date": "2026-11-09"
+     },
+     {
+      "journee": "J1",
+      "dom": "VCV/Jack'Ass",
+      "ext": "VCCV/Les nouveaux",
+      "sd": 2,
+      "se": 3,
+      "detail": "16-25 14-25 25-19 25-23 13-15",
+      "brut": "",
+      "code": "2027-M000408",
+      "date": "2026-11-10"
      }
     ]
    }
@@ -895,6 +1590,349 @@
       "forfait": false,
       "detail": "33-35 25-22 25-16 23-25 15-13"
      }
+    ],
+    "autres": [
+     {
+      "code": "PMA001",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Ales Agglo Volley Ball 1",
+      "ext": "Montpellier Castelnau Volley-Ball 3",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-21 25-21 21-25 20-25 10-15"
+     },
+     {
+      "code": "PMA003",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "AS.sp. V.b Mauguio",
+      "ext": "VBC Clermontais 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-12 25-21 27-25"
+     },
+     {
+      "code": "PMA004",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Sete Volley-Ball Club 1",
+      "ext": "Agde Volley Ball 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 18-25 25-22 25-15 10-15"
+     },
+     {
+      "code": "PMA005",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Asbam Montpellier 1",
+      "ext": "Le Cres Volley-Ball 1",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-20 25-20 20-25 24-26 15-9"
+     },
+     {
+      "code": "PMA006",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Asbam Montpellier 1",
+      "ext": "Montpellier Castelnau Volley-Ball 3",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-21 25-14 20-25 25-19"
+     },
+     {
+      "code": "PMA007",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Le Cres Volley-Ball 1",
+      "ext": "Sete Volley-Ball Club 1",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-23 11-25 25-19 22-25 15-12"
+     },
+     {
+      "code": "PMA008",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Agde Volley Ball 2",
+      "ext": "AS.sp. V.b Mauguio",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "21-25 25-16 25-22 25-15"
+     },
+     {
+      "code": "PMA009",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "VBC Clermontais 1",
+      "ext": "Saint-Gely Volley-Ball 1",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-19 24-26 21-25 25-23 13-15"
+     },
+     {
+      "code": "PMA012",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Ales Agglo Volley Ball 1",
+      "ext": "VBC Clermontais 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 23-25 24-26"
+     },
+     {
+      "code": "PMA013",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Saint-Gely Volley-Ball 1",
+      "ext": "Agde Volley Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-21 29-27 26-24"
+     },
+     {
+      "code": "PMA014",
+      "journee": "J3",
+      "date": "2026-10-15",
+      "dom": "AS.sp. V.b Mauguio",
+      "ext": "Le Cres Volley-Ball 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-10 25-23 25-17"
+     },
+     {
+      "code": "PMA015",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Sete Volley-Ball Club 1",
+      "ext": "Asbam Montpellier 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 19-25 22-25"
+     },
+     {
+      "code": "PMA016",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Sete Volley-Ball Club 1",
+      "ext": "Montpellier Castelnau Volley-Ball 3",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "24-26 25-20 25-27 25-18 10-15"
+     },
+     {
+      "code": "PMA017",
+      "journee": "J4",
+      "date": "2026-11-14",
+      "dom": "Asbam Montpellier 1",
+      "ext": "AS.sp. V.b Mauguio",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "23-25 25-22 24-26 25-21 15-8"
+     },
+     {
+      "code": "PMA018",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Le Cres Volley-Ball 1",
+      "ext": "Saint-Gely Volley-Ball 1",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-19 25-22 22-25 20-25 15-11"
+     },
+     {
+      "code": "PMA019",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Agde Volley Ball 2",
+      "ext": "Ales Agglo Volley Ball 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-14 25-23 27-25"
+     },
+     {
+      "code": "PMA021",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Montpellier Castelnau Volley-Ball 3",
+      "ext": "VBC Clermontais 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-19 20-25 25-21 25-18"
+     },
+     {
+      "code": "PMA023",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Ales Agglo Volley Ball 1",
+      "ext": "Le Cres Volley-Ball 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 23-25 19-25"
+     },
+     {
+      "code": "PMA024",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Saint-Gely Volley-Ball 1",
+      "ext": "Asbam Montpellier 1",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-19 17-25 19-25 25-17 14-16"
+     },
+     {
+      "code": "PMA025",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "AS.sp. V.b Mauguio",
+      "ext": "Sete Volley-Ball Club 1",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-16 25-18 18-25 22-25 13-15"
+     },
+     {
+      "code": "PMA026",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "AS.sp. V.b Mauguio",
+      "ext": "Montpellier Castelnau Volley-Ball 3",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-18 25-22 25-21"
+     },
+     {
+      "code": "PMA027",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Sete Volley-Ball Club 1",
+      "ext": "Saint-Gely Volley-Ball 1",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-20 25-27 19-25 21-25"
+     },
+     {
+      "code": "PMA028",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Asbam Montpellier 1",
+      "ext": "Ales Agglo Volley Ball 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-18 25-14"
+     },
+     {
+      "code": "PMA030",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Agde Volley Ball 2",
+      "ext": "VBC Clermontais 1",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "23-25 17-25 26-24 23-25"
+     },
+     {
+      "code": "PMA031",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Montpellier Castelnau Volley-Ball 3",
+      "ext": "Agde Volley Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-13 25-20 25-23"
+     },
+     {
+      "code": "PMA032",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "VBC Clermontais 1",
+      "ext": "Le Cres Volley-Ball 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-22 25-15 18-25 25-18"
+     },
+     {
+      "code": "PMA034",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Ales Agglo Volley Ball 1",
+      "ext": "Sete Volley-Ball Club 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "23-25 19-25 9-25"
+     },
+     {
+      "code": "PMA036",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Saint-Gely Volley-Ball 1",
+      "ext": "Montpellier Castelnau Volley-Ball 3",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "23-25 16-25 18-25"
+     },
+     {
+      "code": "PMA037",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "AS.sp. V.b Mauguio",
+      "ext": "Ales Agglo Volley Ball 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-22 25-14"
+     },
+     {
+      "code": "PMA039",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Asbam Montpellier 1",
+      "ext": "VBC Clermontais 1",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-19 25-22 25-20"
+     },
+     {
+      "code": "PMA040",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Le Cres Volley-Ball 1",
+      "ext": "Agde Volley Ball 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "27-25 14-25 25-22 16-25 12-15"
+     }
     ]
    }
   ],
@@ -904,7 +1942,8 @@
     "date": "2026-12-13",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=04",
     "classement": [],
-    "matchs": []
+    "matchs": [],
+    "autres": []
    },
    {
     "titre": "Coupe de France · tour 3",
@@ -967,6 +2006,19 @@
       "se": 2,
       "forfait": false,
       "detail": "14-25 14-25"
+     }
+    ],
+    "autres": [
+     {
+      "code": "CXH007",
+      "journee": "Tour 3",
+      "date": "2026-11-15",
+      "dom": "Cabestany Olympique Culturel Volleyball",
+      "ext": "Volley Ball St Esteve",
+      "sd": 1,
+      "se": 2,
+      "forfait": false,
+      "detail": "18-25 25-21 12-15"
      }
     ]
    },
@@ -1032,6 +2084,19 @@
       "forfait": false,
       "detail": "25-16 25-7"
      }
+    ],
+    "autres": [
+     {
+      "code": "CXX006",
+      "journee": "Tour 2",
+      "date": "2026-10-18",
+      "dom": "Asbam Montpellier",
+      "ext": "VB Saint-Just/Saint-Marcel",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-10 25-10"
+     }
     ]
    },
    {
@@ -1095,6 +2160,19 @@
       "se": 0,
       "forfait": false,
       "detail": "25-14 25-15"
+     }
+    ],
+    "autres": [
+     {
+      "code": "CYJ002",
+      "journee": "Tour 1",
+      "date": "2026-09-26",
+      "dom": "Sete Volley-Ball Club",
+      "ext": "Saint-Gely Volley-Ball",
+      "sd": 2,
+      "se": 1,
+      "forfait": false,
+      "detail": "24-26 25-15 15-12"
      }
     ]
    }
@@ -1304,6 +2382,327 @@
       "forfait": false,
       "detail": "25-17 24-26 25-18 26-24"
      }
+    ],
+    "autres": [
+     {
+      "code": "RMA001",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Volley Ball St Esteve",
+      "ext": "Montpellier Castelnau Volley-Ball 4",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "14-25 25-22 23-25 25-21 15-11"
+     },
+     {
+      "code": "RMA002",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Gazelec Beziers Maraussan Volley-Ball",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-17 26-24 25-16"
+     },
+     {
+      "code": "RMA003",
+      "journee": "J1",
+      "date": "2026-09-20",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Narbonne Volley 4",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "23-25 21-25 25-19 25-20 15-12"
+     },
+     {
+      "code": "RMA005",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Asbam Montpellier 2",
+      "ext": "Union Sportive Roubianaise 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "16-25 25-23 25-22 25-23"
+     },
+     {
+      "code": "RMA006",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Asbam Montpellier 2",
+      "ext": "Montpellier Castelnau Volley-Ball 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-23 25-20 25-19"
+     },
+     {
+      "code": "RMA008",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-22 25-18 22-25 29-27"
+     },
+     {
+      "code": "RMA010",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Gazelec Beziers Maraussan Volley-Ball",
+      "ext": "Volley Ball St Esteve",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-15 25-20 25-22"
+     },
+     {
+      "code": "RMA011",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Montpellier Castelnau Volley-Ball 4",
+      "ext": "Gazelec Beziers Maraussan Volley-Ball",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-23 12-25 25-20 25-19"
+     },
+     {
+      "code": "RMA012",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Volley Ball St Esteve",
+      "ext": "Narbonne Volley 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-20 25-21 25-19"
+     },
+     {
+      "code": "RMA013",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-16 20-25 25-20 25-18"
+     },
+     {
+      "code": "RMA014",
+      "journee": "J3",
+      "date": "2026-10-11",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Union Sportive Roubianaise 1",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-19 14-25 18-25 25-21 15-11"
+     },
+     {
+      "code": "RMA018",
+      "journee": "J4",
+      "date": "2026-11-14",
+      "dom": "Union Sportive Roubianaise 1",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 25-17 25-22 17-25 11-15"
+     },
+     {
+      "code": "RMA019",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Volley Ball St Esteve",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-17 23-25 25-22 25-20"
+     },
+     {
+      "code": "RMA020",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Narbonne Volley 4",
+      "ext": "Gazelec Beziers Maraussan Volley-Ball",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-17 23-25 23-25 20-25"
+     },
+     {
+      "code": "RMA021",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Montpellier Castelnau Volley-Ball 4",
+      "ext": "Narbonne Volley 4",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "18-25 25-21 25-21 22-25 17-15"
+     },
+     {
+      "code": "RMA023",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Volley Ball St Esteve",
+      "ext": "Union Sportive Roubianaise 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "20-25 15-25 19-25"
+     },
+     {
+      "code": "RMA024",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Asbam Montpellier 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-18 25-12 21-25 25-23"
+     },
+     {
+      "code": "RMA026",
+      "journee": "J6",
+      "date": "2026-11-22",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Montpellier Castelnau Volley-Ball 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-18 25-23 25-14"
+     },
+     {
+      "code": "RMA028",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Asbam Montpellier 2",
+      "ext": "Volley Ball St Esteve",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-18 24-26 25-19 25-23"
+     },
+     {
+      "code": "RMA029",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Union Sportive Roubianaise 1",
+      "ext": "Gazelec Beziers Maraussan Volley-Ball",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "20-25 25-17 25-23 25-15"
+     },
+     {
+      "code": "RMA030",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Narbonne Volley 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-18 25-21 25-20"
+     },
+     {
+      "code": "RMA031",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Montpellier Castelnau Volley-Ball 4",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 26-28 14-25"
+     },
+     {
+      "code": "RMA032",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Narbonne Volley 4",
+      "ext": "Union Sportive Roubianaise 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-20 22-25 25-19 25-22"
+     },
+     {
+      "code": "RMA033",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Gazelec Beziers Maraussan Volley-Ball",
+      "ext": "Asbam Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "13-25 21-25 22-25"
+     },
+     {
+      "code": "RMA035",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-16 25-18 22-25 25-14"
+     },
+     {
+      "code": "RMA036",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Montpellier Castelnau Volley-Ball 4",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-23 25-17 25-20"
+     },
+     {
+      "code": "RMA037",
+      "journee": "J8",
+      "date": "2026-12-06",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Volley Ball St Esteve",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-21 26-24 25-19"
+     },
+     {
+      "code": "RMA039",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Narbonne Volley 4",
+      "ext": "Asbam Montpellier 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-23 25-16 25-14"
+     },
+     {
+      "code": "RMA040",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Union Sportive Roubianaise 1",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 25-27 25-27"
+     }
     ]
    }
   ],
@@ -1325,6 +2724,17 @@
      },
      {
       "rang": 2,
+      "nom": "AS.sp. V.b Mauguio 2",
+      "pts": 19,
+      "j": 8,
+      "g": 7,
+      "p": 1,
+      "f": 0,
+      "ds": 12,
+      "nous": false
+     },
+     {
+      "rang": 3,
       "nom": "Perpignan Roussillon V.b 1",
       "pts": 19,
       "j": 8,
@@ -1335,25 +2745,14 @@
       "nous": false
      },
      {
-      "rang": 3,
-      "nom": "AS.sp. V.b Mauguio 2",
-      "pts": 16,
-      "j": 7,
-      "g": 6,
-      "p": 1,
-      "f": 0,
-      "ds": 10,
-      "nous": false
-     },
-     {
       "rang": 4,
       "nom": "Entente Castries Volley Ball 1",
       "pts": 13,
-      "j": 7,
+      "j": 8,
       "g": 4,
-      "p": 3,
+      "p": 4,
       "f": 0,
-      "ds": 5,
+      "ds": 3,
       "nous": true
      },
      {
@@ -1500,6 +2899,371 @@
       "se": 1,
       "forfait": false,
       "detail": "25-15 25-18 22-25 25-22"
+     },
+     {
+      "code": "RFA037",
+      "journee": "J8",
+      "date": "2026-12-08",
+      "dom": "AS.sp. V.b Mauguio 2",
+      "ext": "Entente Castries Volley Ball 1",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "15-25 25-19 25-7 25-19"
+     }
+    ],
+    "autres": [
+     {
+      "code": "RFA002",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "M.j.c. Coursan",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 21-25 19-25"
+     },
+     {
+      "code": "RFA003",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "AS.sp. V.b Mauguio 2",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-17 25-15 25-16"
+     },
+     {
+      "code": "RFA004",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Volley Ball de Gignac 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "21-25 23-25 18-25"
+     },
+     {
+      "code": "RFA005",
+      "journee": "J1",
+      "date": "2026-09-19",
+      "dom": "Mhscvb Academy Lattes 3",
+      "ext": "Bousquet Bedarieux V.b.",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-16 21-25 25-14 22-25 15-17"
+     },
+     {
+      "code": "RFA006",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Mhscvb Academy Lattes 3",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 14-25 25-27"
+     },
+     {
+      "code": "RFA007",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Bousquet Bedarieux V.b.",
+      "ext": "Arago de Sete Volley-Ball",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "24-26 25-15 20-25 20-25"
+     },
+     {
+      "code": "RFA008",
+      "journee": "J2",
+      "date": "2026-10-03",
+      "dom": "Volley Ball de Gignac 2",
+      "ext": "AS.sp. V.b Mauguio 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-23 32-30 16-25 12-25 10-15"
+     },
+     {
+      "code": "RFA009",
+      "journee": "J2",
+      "date": "2026-10-04",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "15-25 20-25 18-25"
+     },
+     {
+      "code": "RFA011",
+      "journee": "J3",
+      "date": "2026-10-11",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "M.j.c. Coursan",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-18 25-21"
+     },
+     {
+      "code": "RFA013",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Volley Ball de Gignac 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "18-25 22-25 20-25"
+     },
+     {
+      "code": "RFA014",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "AS.sp. V.b Mauguio 2",
+      "ext": "Bousquet Bedarieux V.b.",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-20 25-16 16-25 25-20"
+     },
+     {
+      "code": "RFA015",
+      "journee": "J3",
+      "date": "2026-10-10",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Mhscvb Academy Lattes 3",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-15 25-20"
+     },
+     {
+      "code": "RFA016",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "22-25 19-25 25-27"
+     },
+     {
+      "code": "RFA017",
+      "journee": "J4",
+      "date": "2026-10-13",
+      "dom": "Mhscvb Academy Lattes 3",
+      "ext": "AS.sp. V.b Mauguio 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 12-25 17-25"
+     },
+     {
+      "code": "RFA018",
+      "journee": "J4",
+      "date": "2026-10-17",
+      "dom": "Bousquet Bedarieux V.b.",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "26-24 25-18 25-21"
+     },
+     {
+      "code": "RFA020",
+      "journee": "J4",
+      "date": "2026-10-18",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "M.j.c. Coursan",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 15-25 27-29"
+     },
+     {
+      "code": "RFA021",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-7 25-5 25-8"
+     },
+     {
+      "code": "RFA022",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "M.j.c. Coursan",
+      "ext": "Volley Ball de Gignac 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "20-25 12-25 20-25"
+     },
+     {
+      "code": "RFA024",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Mhscvb Academy Lattes 3",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-23 25-19 19-25 17-25 12-15"
+     },
+     {
+      "code": "RFA025",
+      "journee": "J5",
+      "date": "2026-11-07",
+      "dom": "AS.sp. V.b Mauguio 2",
+      "ext": "Arago de Sete Volley-Ball",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "25-17 23-25 15-25 25-11 15-10"
+     },
+     {
+      "code": "RFA026",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "AS.sp. V.b Mauguio 2",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "23-25 25-15 23-25 28-26 15-13"
+     },
+     {
+      "code": "RFA027",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-17 21-25 18-25 26-28"
+     },
+     {
+      "code": "RFA029",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Bousquet Bedarieux V.b.",
+      "ext": "M.j.c. Coursan",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-16 25-23"
+     },
+     {
+      "code": "RFA030",
+      "journee": "J6",
+      "date": "2026-11-21",
+      "dom": "Volley Ball de Gignac 2",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-16 25-21 25-12"
+     },
+     {
+      "code": "RFA031",
+      "journee": "J7",
+      "date": "2026-11-29",
+      "dom": "Perpignan Roussillon V.b 1",
+      "ext": "Volley Ball de Gignac 2",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-23 16-25 22-25 24-26"
+     },
+     {
+      "code": "RFA032",
+      "journee": "J7",
+      "date": "2026-11-29",
+      "dom": "Le Cres Volley-Ball 2",
+      "ext": "Bousquet Bedarieux V.b.",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 25-18 18-25 27-25 10-15"
+     },
+     {
+      "code": "RFA033",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "M.j.c. Coursan",
+      "ext": "Mhscvb Academy Lattes 3",
+      "sd": 3,
+      "se": 1,
+      "forfait": false,
+      "detail": "25-14 22-25 25-23 25-14"
+     },
+     {
+      "code": "RFA035",
+      "journee": "J7",
+      "date": "2026-11-28",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "AS.sp. V.b Mauguio 2",
+      "sd": 3,
+      "se": 2,
+      "forfait": false,
+      "detail": "21-25 25-22 13-25 30-28 15-12"
+     },
+     {
+      "code": "RFA036",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Asljcroix Argent Montpellier 2",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-21 21-25 14-25 17-25"
+     },
+     {
+      "code": "RFA038",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "M.j.c. Coursan",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-20 24-26 17-25 16-25"
+     },
+     {
+      "code": "RFA039",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Mhscvb Academy Lattes 3",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-22 25-18 25-14"
+     },
+     {
+      "code": "RFA040",
+      "journee": "J8",
+      "date": "2026-12-05",
+      "dom": "Bousquet Bedarieux V.b.",
+      "ext": "Volley Ball de Gignac 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "19-25 24-26 14-25"
      }
     ]
    }
@@ -1631,6 +3395,118 @@
       "se": 1,
       "forfait": false,
       "detail": "25-19 14-25 25-23 25-18"
+     }
+    ],
+    "autres": [
+     {
+      "code": "CFDA002",
+      "journee": "J1",
+      "date": "2026-10-10",
+      "dom": "Marseillan",
+      "ext": "Asbam",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "16-25 17-25 16-25"
+     },
+     {
+      "code": "CFDA003",
+      "journee": "J1",
+      "date": "2026-10-10",
+      "dom": "Mhscvb Academy Lattes",
+      "ext": "Montpellier Castelnau VB 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-20 25-21 25-21"
+     },
+     {
+      "code": "CFDA004",
+      "journee": "J2",
+      "date": "2026-11-07",
+      "dom": "Mhscvb Academy Lattes",
+      "ext": "Sete VBC",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "21-25 25-19 22-25 19-25"
+     },
+     {
+      "code": "CFDA005",
+      "journee": "J2",
+      "date": "2026-11-07",
+      "dom": "Montpellier Castelnau VB 2",
+      "ext": "Marseillan",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "11-25 13-25 8-25"
+     },
+     {
+      "code": "CFDA007",
+      "journee": "J3",
+      "date": "2026-11-14",
+      "dom": "Sete VBC",
+      "ext": "Asbam",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "23-25 25-22 13-25 12-25"
+     },
+     {
+      "code": "CFDA009",
+      "journee": "J3",
+      "date": "2026-11-14",
+      "dom": "Marseillan",
+      "ext": "Mhscvb Academy Lattes",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "25-13 25-15 19-25 17-25 10-15"
+     },
+     {
+      "code": "CFDA010",
+      "journee": "J4",
+      "date": "2026-11-28",
+      "dom": "Marseillan",
+      "ext": "Sete VBC",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "27-25 25-20 25-18"
+     },
+     {
+      "code": "CFDA012",
+      "journee": "J4",
+      "date": "2026-11-28",
+      "dom": "Montpellier Castelnau VB 2",
+      "ext": "Asbam",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "11-25 4-25 6-25"
+     },
+     {
+      "code": "CFDA013",
+      "journee": "J5",
+      "date": "2026-12-05",
+      "dom": "Sete VBC",
+      "ext": "Montpellier Castelnau VB 2",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-8 25-18 25-16"
+     },
+     {
+      "code": "CFDA014",
+      "journee": "J5",
+      "date": "2026-12-05",
+      "dom": "Asbam",
+      "ext": "Mhscvb Academy Lattes",
+      "sd": 3,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-9 25-9 25-22"
      }
     ]
    }

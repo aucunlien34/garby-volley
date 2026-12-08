@@ -40,7 +40,7 @@ const nombre = v => Number(String(v ?? '').replace(',', '.')) || 0;
 // Renvoie { [nom normalisé d'équipe] : [{ titre, source, classement, matchs }] } pour les équipes demandées
 export async function resultatsVolley34(nomsClub) {
   const cibles = new Set(nomsClub.map(norm));
-  const parEquipe = new Map();
+  const parEquipe = new Map(), parTitre = new Map();
   const entree = (cle, titre, source) => {
     const liste = parEquipe.get(cle) || parEquipe.set(cle, []).get(cle);
     let e = liste.find(x => x.titre === titre);
@@ -68,8 +68,14 @@ export async function resultatsVolley34(nomsClub) {
     for (const l of lignes(await page(urlRes)).filter(l => l.lblLoc != null)) {
       const sc = /(\d+)\s*-\s*(\d+)/.exec(l.lblResultat || '');
       const m = { journee: (/(\d+)/.exec(l.jour) || [])[1] ? `J${/(\d+)/.exec(l.jour)[1]}` : '', dom: l.lblLoc, ext: l.lblVis, sd: sc ? +sc[1] : null, se: sc ? +sc[2] : null, detail: l.lblDetail || '', brut: sc ? '' : l.lblResultat || '' };
-      for (const nom of [l.lblLoc, l.lblVis]) if (cibles.has(norm(nom))) entree(norm(nom), [l.comp, l.div].filter(Boolean).join(' · '), urlCl).matchs.push(m);
+      const titre = [l.comp, l.div].filter(Boolean).join(' · ');
+      (parTitre.get(titre) || parTitre.set(titre, []).get(titre)).push(m);
+      for (const nom of [l.lblLoc, l.lblVis]) if (cibles.has(norm(nom))) entree(norm(nom), titre, urlCl).matchs.push(m);
     }
+  }
+  // autres matchs joués de la poule (pour consulter les derniers matchs d'un adversaire)
+  for (const [cle, liste] of parEquipe) for (const e of liste) {
+    e.autres = (parTitre.get(e.titre) || []).filter(m => m.sd != null && norm(m.dom) !== cle && norm(m.ext) !== cle).map(m => ({ ...m }));
   }
   return parEquipe;
 }
