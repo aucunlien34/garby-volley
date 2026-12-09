@@ -657,7 +657,7 @@
   ]
  },
  {
-  "code": "34160-gbabethbertaud",
+  "code": "34160-gbertaud",
   "nom": "Gymnase Babeth Bertaud",
   "adresse": "Route de Sommières",
   "cp": "34160",
@@ -1194,6 +1194,21 @@
   "clubs": [
    "Asljcroix Argent Montpellier"
   ]
+ },
+ {
+  "code": "34080-garthurrimbaud",
+  "nom": "Gymnase Arthur Rimbaud",
+  "adresse": "118 Rue Mohamed V",
+  "cp": "34080",
+  "ville": "Montpellier",
+  "dep": "34",
+  "lat": 43.61659140217447,
+  "lon": 3.8231152738206724,
+  "verification": "GPS de volley34.fr",
+  "feds": [
+   "FSGT"
+  ],
+  "clubs": []
  },
  {
   "code": "34000-gcazaban",

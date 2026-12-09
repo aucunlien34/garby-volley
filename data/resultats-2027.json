@@ -1175,6 +1175,18 @@
     "classement": [
      {
       "rang": 1,
+      "nom": "ASVG/Club Dorothée",
+      "pts": 12,
+      "j": 4,
+      "g": 4,
+      "p": 0,
+      "f": 0,
+      "ds": 8,
+      "dp": 92,
+      "nous": true
+     },
+     {
+      "rang": 2,
       "nom": "VCV/Jack'Ass",
       "pts": 10,
       "j": 5,
@@ -1186,7 +1198,7 @@
       "nous": false
      },
      {
-      "rang": 2,
+      "rang": 3,
       "nom": "VCCV/Les nouveaux",
       "pts": 9,
       "j": 3,
@@ -1196,18 +1208,6 @@
       "ds": 7,
       "dp": 75,
       "nous": false
-     },
-     {
-      "rang": 3,
-      "nom": "ASVG/Club Dorothée",
-      "pts": 9,
-      "j": 3,
-      "g": 3,
-      "p": 0,
-      "f": 0,
-      "ds": 5,
-      "dp": 50,
-      "nous": true
      },
      {
       "rang": 4,
@@ -1249,12 +1249,12 @@
       "rang": 7,
       "nom": "VLM/5A Paf Attack!",
       "pts": 1,
-      "j": 3,
+      "j": 4,
       "g": 0,
-      "p": 3,
+      "p": 4,
       "f": 0,
-      "ds": -8,
-      "dp": -74,
+      "ds": -11,
+      "dp": -116,
       "nous": false
      }
     ],
@@ -1291,6 +1291,17 @@
       "brut": "",
       "code": "2027-M000419",
       "date": "2026-11-25"
+     },
+     {
+      "journee": "J6",
+      "dom": "VLM/5A Paf Attack!",
+      "ext": "ASVG/Club Dorothée",
+      "sd": 0,
+      "se": 3,
+      "detail": "08-25 14-25 11-25",
+      "brut": "",
+      "code": "2027-M000399",
+      "date": "2026-12-08"
      }
     ],
     "autres": [

@@ -1331,10 +1331,18 @@
    "domicile": false,
    "lieu": "Gymnase François RABELAIS (Alco)",
    "salle": "V34-MTP_RABELAIS",
-   "scores": [],
+   "scores": [
+    {
+     "dom": "VLM/5A Paf Attack!",
+     "ext": "ASVG/Club Dorothée",
+     "sd": 0,
+     "se": 3,
+     "detail": "08-25 14-25 11-25"
+    }
+   ],
    "reporte": true,
    "dateOrigine": "2027-03-02",
-   "maj": "2026-12-03"
+   "maj": "2026-12-09"
   },
   {
    "code": "RFA037",

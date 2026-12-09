@@ -438,23 +438,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-M000399-club-dorothee@garby-volley
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Paris:20261208T200000
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:🏐 Bastien & Parents · 🚗 Club Dorothée vs VLM/5A Paf Attack!
+  · ✅ 3-0
 LOCATION:Gymnase François RABELAIS (Alco)\, Rue de Malbosc\, 34070 Montpel
  lier
 GEO:43.624831;3.834872
 DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVLM/5A Paf Attack! reçoit AS
- VG/Club Dorothée\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue
-  de Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,
- 3.834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?a
- pi=1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garb
- y-volley/
+ VG/Club Dorothée\nRésultat : victoire 3-0 contre VLM/5A Paf Attack! (08-
+ 25 14-25 11-25)\nLieu : Gymnase François RABELAIS (Alco)\nAdresse : Rue d
+ e Malbosc\, 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.624831\,3.
+ 834872&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api
+ =1&query=43.624831\,3.834872\nAppli : https://aucunlien34.github.io/garby-
+ volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 Bastien & Parents · 🚗 Club Dorothée vs VLM/5A Paf Att
- ack!
+ ack! · ✅ 3-0
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
