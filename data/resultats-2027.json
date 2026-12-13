@@ -403,9 +403,78 @@
     "titre": "Challenge de France · tour 3",
     "date": "2026-12-13",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=RFX&tour=03",
-    "classement": [],
-    "matchs": [],
-    "autres": []
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "U.s. Pontet Volley Avenir",
+      "pts": 4,
+      "j": 2,
+      "g": 2,
+      "p": 0,
+      "f": 0,
+      "ds": 4,
+      "nous": false
+     },
+     {
+      "rang": 2,
+      "nom": "AS Volley Gigeanais",
+      "pts": 3,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": 0,
+      "nous": true
+     },
+     {
+      "rang": 3,
+      "nom": "Narbonne Volley",
+      "pts": 2,
+      "j": 2,
+      "g": 0,
+      "p": 2,
+      "f": 0,
+      "ds": -4,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "RFU007",
+      "journee": "Tour 3",
+      "date": "2026-12-13",
+      "dom": "AS Volley Gigeanais",
+      "ext": "Narbonne Volley",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-17 25-23"
+     },
+     {
+      "code": "RFU009",
+      "journee": "Tour 3",
+      "date": "2026-12-13",
+      "dom": "AS Volley Gigeanais",
+      "ext": "U.s. Pontet Volley Avenir",
+      "sd": 0,
+      "se": 2,
+      "forfait": false,
+      "detail": "10-25 9-25"
+     }
+    ],
+    "autres": [
+     {
+      "code": "RFU008",
+      "journee": "Tour 3",
+      "date": "2026-12-13",
+      "dom": "Narbonne Volley",
+      "ext": "U.s. Pontet Volley Avenir",
+      "sd": 0,
+      "se": 2,
+      "forfait": false,
+      "detail": "14-25 10-25"
+     }
+    ]
    },
    {
     "titre": "Challenge de France · tour 2",
@@ -1963,9 +2032,78 @@
     "titre": "Coupe de France · tour 4",
     "date": "2026-12-13",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=ACJEUNES&division=CMX&tour=04",
-    "classement": [],
-    "matchs": [],
-    "autres": []
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Arago de Sete Volley-Ball",
+      "pts": 4,
+      "j": 2,
+      "g": 2,
+      "p": 0,
+      "f": 0,
+      "ds": 4,
+      "nous": true
+     },
+     {
+      "rang": 2,
+      "nom": "Volley Olympique Mezois",
+      "pts": 3,
+      "j": 2,
+      "g": 1,
+      "p": 1,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Stade Montois",
+      "pts": 2,
+      "j": 2,
+      "g": 0,
+      "p": 2,
+      "f": 0,
+      "ds": -4,
+      "nous": false
+     }
+    ],
+    "matchs": [
+     {
+      "code": "CX1010",
+      "journee": "Tour 4",
+      "date": "2026-12-13",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Volley Olympique Mezois",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-11 25-14"
+     },
+     {
+      "code": "CX1012",
+      "journee": "Tour 4",
+      "date": "2026-12-13",
+      "dom": "Arago de Sete Volley-Ball",
+      "ext": "Stade Montois",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-18 25-14"
+     }
+    ],
+    "autres": [
+     {
+      "code": "CX1011",
+      "journee": "Tour 4",
+      "date": "2026-12-13",
+      "dom": "Volley Olympique Mezois",
+      "ext": "Stade Montois",
+      "sd": 2,
+      "se": 0,
+      "forfait": false,
+      "detail": "25-20 25-14"
+     }
+    ]
    },
    {
     "titre": "Coupe de France · tour 3",

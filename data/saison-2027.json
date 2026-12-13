@@ -1383,8 +1383,25 @@
    ],
    "lieu": "Villeveyrac (AS Volley Gigeanais)",
    "salle": null,
-   "scores": [],
-   "maj": "2026-12-08"
+   "scores": [
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Narbonne Volley",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-17 25-23"
+    },
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "U.s. Pontet Volley Avenir",
+     "sd": 0,
+     "se": 2,
+     "forfait": false,
+     "detail": "10-25 9-25"
+    }
+   ],
+   "maj": "2026-12-13"
   },
   {
    "code": "CX1010-CMX",
@@ -1402,8 +1419,25 @@
    ],
    "lieu": "Halle des Sports Louis Marty (Sete)",
    "salle": "0343330-halledessportslouismarty",
-   "scores": [],
-   "maj": "2026-12-06"
+   "scores": [
+    {
+     "dom": "Arago de Sete Volley-Ball",
+     "ext": "Volley Olympique Mezois",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-11 25-14"
+    },
+    {
+     "dom": "Arago de Sete Volley-Ball",
+     "ext": "Stade Montois",
+     "sd": 2,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-18 25-14"
+    }
+   ],
+   "maj": "2026-12-13"
   },
   {
    "code": "2027-M000431",
