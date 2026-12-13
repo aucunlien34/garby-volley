@@ -82,7 +82,7 @@ export async function construireAnnuaire({ pdfjs, gymsV34, geo, corrections = {}
   // corrections vérifiées à la main (sur le code de n'importe quelle salle fusionnée)
   for (const g of gardes) {
     const c = g.codes.map(k => corrections[k]).find(Boolean);
-    if (c) Object.assign(g, c);
+    if (c) { const { nomsFfvb, ...corr } = c; Object.assign(g, corr); }
     if (g.autresNoms) g.autresNoms = g.autresNoms.filter(n => norm(n) !== norm(g.nom));
     if (!g.autresNoms?.length) delete g.autresNoms;
     delete g.codes;

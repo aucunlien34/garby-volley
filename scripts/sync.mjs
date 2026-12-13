@@ -139,7 +139,15 @@ for (const eq of config.equipes) {
 writeJson(fPoules, poules);
 
 // ---------- Salles : corrections manuelles, puis localisation des nouvelles ----------
-for (const s of salles.values()) if (verif[s.code]) Object.assign(s, verif[s.code]);
+// salle annoncée par la FFVB mais absente de l'annuaire du club (ex. « Villeveyrac » pour Gigean) :
+// fiche de data/salles-verif.json retrouvée par son nom FFVB (nomsFfvb)
+for (const m of matchs) {
+  if (m.salle || !m.lieu) continue;
+  const nomSalle = norm(m.lieu.replace(/\s*\(.*\)$/, ''));
+  const code = Object.keys(verif).find(k => verif[k].nomsFfvb?.some(n => norm(n) === nomSalle));
+  if (code) { if (!salles.has(code)) salles.set(code, { code }); m.salle = code; }
+}
+for (const s of salles.values()) if (verif[s.code]) { const { nomsFfvb, ...c } = verif[s.code]; Object.assign(s, c); }
 const motsSalle = t => cleanSpaces(String(t)).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/).filter(w => w.length >= 5 && !/^(gymnase|salle|halle|halles|sports|palais|complexe|sportif)$/.test(w));
 for (const s of salles.values()) {
   if (!s.aLocaliser) continue;

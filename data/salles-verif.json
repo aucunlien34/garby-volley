@@ -85,5 +85,17 @@
   "lat": 43.680688,
   "lon": 3.989453,
   "verification": "Position vérifiée à la main (plus code MXJQ+7QG Castries)"
+ },
+ "34560-gmunicipal": {
+  "nom": "Gymnase municipal",
+  "adresse": "Rue des Oliviers (école Ferdinand Buisson)",
+  "cp": "34560",
+  "ville": "Villeveyrac",
+  "lat": 43.500253,
+  "lon": 3.598498,
+  "verification": "Salle au niveau de l'école primaire Ferdinand Buisson (indication de l'ASVG) ; GPS OpenStreetMap",
+  "nomsFfvb": [
+   "Villeveyrac"
+  ]
  }
 }

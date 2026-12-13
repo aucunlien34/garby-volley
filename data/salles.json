@@ -330,6 +330,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "34560-gmunicipal",
+  "nom": "Gymnase municipal",
+  "adresse": "Rue des Oliviers (école Ferdinand Buisson)",
+  "cp": "34560",
+  "ville": "Villeveyrac",
+  "lat": 43.500253,
+  "lon": 3.598498,
+  "verification": "Salle au niveau de l'école primaire Ferdinand Buisson (indication de l'ASVG) ; GPS OpenStreetMap"
+ },
+ {
   "code": "V34-CLAPIERS",
   "nom": "Gymnase Joël ABATI (Clapiers)",
   "nomSimple": "Gymnase Joël ABATI",

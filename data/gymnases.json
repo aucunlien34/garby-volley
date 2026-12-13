@@ -1723,14 +1723,14 @@
  },
  {
   "code": "34560-gmunicipal",
-  "nom": "Gymnase Municipal",
-  "adresse": "115 Route de Montagnac",
+  "nom": "Gymnase municipal",
+  "adresse": "Rue des Oliviers (école Ferdinand Buisson)",
   "cp": "34560",
   "ville": "Villeveyrac",
   "dep": "34",
-  "lat": 43.4994022,
-  "lon": 3.5979801,
-  "verification": "GPS de volley34.fr",
+  "lat": 43.500253,
+  "lon": 3.598498,
+  "verification": "Salle au niveau de l'école primaire Ferdinand Buisson (indication de l'ASVG) ; GPS OpenStreetMap",
   "feds": [
    "FSGT"
   ],
