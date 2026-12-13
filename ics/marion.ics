@@ -211,13 +211,18 @@ DTSTART;TZID=Europe/Paris:20261213T110000
 DTEND;TZID=Europe/Paris:20261213T150000
 SUMMARY:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir · 
  ✅ 2-0 ❌ 0-2
-LOCATION:Villeveyrac (AS Volley Gigeanais)
+LOCATION:Gymnase municipal (Villeveyrac)\, Rue des Oliviers (école Ferdina
+ nd Buisson)\, 34560 Villeveyrac
+GEO:43.500253;3.598498
 DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
  nce · tour 3 (triangulaire)\nÀ domicile\nAdversaires : Narbonne Volley\,
   U.s. Pontet Volley Avenir\nRésultat : victoire 2-0 contre Narbonne Volle
  y (25-17 25-23) \; défaite 0-2 contre U.s. Pontet Volley Avenir (10-25 9-
- 25)\nLieu : Villeveyrac (AS Volley Gigeanais)\nAppli : https://aucunlien34
- .github.io/garby-volley/
+ 25)\nLieu : Gymnase municipal (Villeveyrac)\nAdresse : Rue des Oliviers (
+ école Ferdinand Buisson)\, 34560 Villeveyrac\nWaze : https://waze.com/ul?
+ ll=43.500253\,3.598498&navigate=yes\nGoogle Maps : https://www.google.com/
+ maps/search/?api=1&query=43.500253\,3.598498\nAppli : https://aucunlien34.
+ github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Gigean vs Narbonne Volley\, U.s. Pontet Volley Avenir
