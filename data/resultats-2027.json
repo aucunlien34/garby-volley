@@ -1414,6 +1414,17 @@
      },
      {
       "rang": 2,
+      "nom": "AS.sp. V.b Mauguio",
+      "pts": 17,
+      "j": 8,
+      "g": 5,
+      "p": 3,
+      "f": 0,
+      "ds": 10,
+      "nous": false
+     },
+     {
+      "rang": 3,
       "nom": "Montpellier Castelnau Volley-Ball 3",
       "pts": 15,
       "j": 8,
@@ -1421,17 +1432,6 @@
       "p": 2,
       "f": 0,
       "ds": 6,
-      "nous": false
-     },
-     {
-      "rang": 3,
-      "nom": "AS.sp. V.b Mauguio",
-      "pts": 14,
-      "j": 7,
-      "g": 4,
-      "p": 3,
-      "f": 0,
-      "ds": 8,
       "nous": false
      },
      {
@@ -1482,11 +1482,11 @@
       "rang": 8,
       "nom": "Saint-Gely Volley-Ball 1",
       "pts": 9,
-      "j": 7,
+      "j": 8,
       "g": 3,
-      "p": 4,
+      "p": 5,
       "f": 0,
-      "ds": -2,
+      "ds": -4,
       "nous": false
      },
      {
@@ -1901,6 +1901,17 @@
       "detail": "23-25 19-25 9-25"
      },
      {
+      "code": "PMA035",
+      "journee": "J7",
+      "date": "2026-12-12",
+      "dom": "Saint-Gely Volley-Ball 1",
+      "ext": "AS.sp. V.b Mauguio",
+      "sd": 1,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 25-14 18-25 15-25"
+     },
+     {
       "code": "PMA036",
       "journee": "J8",
       "date": "2026-12-05",
@@ -2196,45 +2207,45 @@
      {
       "rang": 1,
       "nom": "Perpignan Roussillon V.b 1",
-      "pts": 20,
-      "j": 7,
-      "g": 7,
+      "pts": 22,
+      "j": 8,
+      "g": 8,
       "p": 0,
       "f": 0,
-      "ds": 16,
+      "ds": 17,
       "nous": false
      },
      {
       "rang": 2,
       "nom": "Asljcroix Argent Montpellier 2",
-      "pts": 18,
-      "j": 7,
-      "g": 6,
+      "pts": 21,
+      "j": 8,
+      "g": 7,
       "p": 1,
       "f": 0,
-      "ds": 14,
+      "ds": 17,
       "nous": false
      },
      {
       "rang": 3,
       "nom": "Asbam Montpellier 2",
-      "pts": 15,
-      "j": 7,
+      "pts": 16,
+      "j": 8,
       "g": 5,
-      "p": 2,
+      "p": 3,
       "f": 0,
-      "ds": 8,
+      "ds": 7,
       "nous": false
      },
      {
       "rang": 4,
       "nom": "Le Cres Volley-Ball 2",
-      "pts": 13,
-      "j": 7,
-      "g": 5,
+      "pts": 15,
+      "j": 8,
+      "g": 6,
       "p": 2,
       "f": 0,
-      "ds": 7,
+      "ds": 8,
       "nous": false
      },
      {
@@ -2262,12 +2273,12 @@
      {
       "rang": 7,
       "nom": "Narbonne Volley 4",
-      "pts": 8,
-      "j": 7,
+      "pts": 9,
+      "j": 8,
       "g": 2,
-      "p": 5,
+      "p": 6,
       "f": 0,
-      "ds": -5,
+      "ds": -6,
       "nous": false
      },
      {
@@ -2285,11 +2296,11 @@
       "rang": 9,
       "nom": "Gazelec Beziers Maraussan Volley-Ball",
       "pts": 6,
-      "j": 7,
+      "j": 8,
       "g": 2,
-      "p": 5,
+      "p": 6,
       "f": 0,
-      "ds": -7,
+      "ds": -10,
       "nous": false
      },
      {
@@ -2462,6 +2473,17 @@
       "detail": "25-22 25-18 22-25 29-27"
      },
      {
+      "code": "RMA009",
+      "journee": "J2",
+      "date": "2026-12-12",
+      "dom": "Narbonne Volley 4",
+      "ext": "Perpignan Roussillon V.b 1",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "13-25 25-21 25-14 20-25 9-15"
+     },
+     {
       "code": "RMA010",
       "journee": "J2",
       "date": "2026-10-03",
@@ -2517,6 +2539,17 @@
       "detail": "25-19 14-25 18-25 25-21 15-11"
      },
      {
+      "code": "RMA017",
+      "journee": "J4",
+      "date": "2026-12-12",
+      "dom": "Asbam Montpellier 2",
+      "ext": "Le Cres Volley-Ball 2",
+      "sd": 2,
+      "se": 3,
+      "forfait": false,
+      "detail": "17-25 19-25 25-19 25-23 5-15"
+     },
+     {
       "code": "RMA018",
       "journee": "J4",
       "date": "2026-11-14",
@@ -2559,6 +2592,17 @@
       "se": 2,
       "forfait": false,
       "detail": "18-25 25-21 25-21 22-25 17-15"
+     },
+     {
+      "code": "RMA022",
+      "journee": "J5",
+      "date": "2026-12-12",
+      "dom": "Gazelec Beziers Maraussan Volley-Ball",
+      "ext": "Asljcroix Argent Montpellier 2",
+      "sd": 0,
+      "se": 3,
+      "forfait": false,
+      "detail": "12-25 25-27 26-28"
      },
      {
       "code": "RMA023",
