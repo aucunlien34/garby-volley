@@ -821,6 +821,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:BF2A002-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Meze 2
+LOCATION:Gymnase Gerard Rigal (Meze)\, RUE JULIETTE ET EDOUARD MASSAL\, 341
+ 40 Meze
+GEO:43.425347;3.600333
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
+ ure à confirmer\nMeze 2 reçoit Arago Sete\nLieu : Gymnase Gerard Rigal (
+ Meze)\nAdresse : RUE JULIETTE ET EDOUARD MASSAL\, 34140 Meze\nWaze : https
+ ://waze.com/ul?ll=43.425347\,3.600333&navigate=yes\nGoogle Maps : https://
+ www.google.com/maps/search/?api=1&query=43.425347\,3.600333\nAppli : https
+ ://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Meze 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA047-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270116T180000
@@ -883,6 +904,47 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:BF2A006-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🏐 ⏰? 🏠 Arago M13 vs Mhscvb Academy Lattes 1
+LOCATION:Gymnase Maurice Vié (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ domicile · heure 
+ à confirmer\nArago Sete reçoit Mhscvb Academy Lattes 1\nLieu : Gymnase M
+ aurice Vié (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https:
+ //waze.com/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://w
+ ww.google.com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https:
+ //aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🏠 Arago M13 vs Mhscvb Academy Lattes 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2A007-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Croix D'Argent
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
+ ure à confirmer\nCroix D'Argent reçoit Arago Sete\nLieu : Gymnase Alain 
+ Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\, 34070 Montpellier\nWaz
+ e : https://waze.com/ul?ll=43.590153\,3.868275&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.590153\,3.868275\nAppl
+ i : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Croix D'Argent
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMA052-amis-svbc-r1@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270130T170000
@@ -941,6 +1003,28 @@ DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Castries 1 vs M.j.c. Coursan
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2A012-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Clermont
+LOCATION:Gymnase N°2 (Clermont L'Herault)\, CENTRE OMNISPORT\, AVENUE PAUL
+  VALERY\, 34800 Clermont L'Herault
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
+ ure à confirmer\nClermont reçoit Arago Sete\nLieu : Gymnase N°2 (Clermo
+ nt L'Herault)\nAdresse : CENTRE OMNISPORT\, AVENUE PAUL VALERY\, 34800 Cle
+ rmont L'Herault\nWaze : https://waze.com/ul?q=CENTRE%20OMNISPORT%2C%20AVEN
+ UE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault&navigate=yes\nGoogle 
+ Maps : https://www.google.com/maps/search/?api=1&query=CENTRE%20OMNISPORT%
+ 2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault\nAppli : htt
+ ps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Clermont
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -1070,6 +1154,26 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:BF2A014-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🏐 ⏰? 🏠 Arago M13 vs Saint Gely
+LOCATION:Gymnase Maurice Vié (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ domicile · heure 
+ à confirmer\nArago Sete reçoit Saint Gely\nLieu : Gymnase Maurice Vié (
+ Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/ul
+ ?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.com
+ /maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien34
+ .github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🏠 Arago M13 vs Saint Gely
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:PMA074-amis-arago-pn@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270313T180000
@@ -1086,6 +1190,26 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ domicile\nArago de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Arago 4 vs Le Cres Volley-Ball 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2R017-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🏐 ⏰? 🏠 Arago M13 vs Meze 2
+LOCATION:Gymnase Maurice Vié (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ domicile · heure 
+ à confirmer\nArago Sete reçoit Meze 2\nLieu : Gymnase Maurice Vié (Sete
+ )\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/ul?ll=
+ 43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.com/map
+ s/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien34.git
+ hub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🏠 Arago M13 vs Meze 2
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -1151,6 +1275,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:BF2R021-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Mhscvb Academy Lattes 1
+LOCATION:Gymnase Brigitte Geiler Safer (Lattes)\, CHEMIN DES JARDINS DE MAG
+ UELON\, 34970 Lattes
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
+ ure à confirmer\nMhscvb Academy Lattes 1 reçoit Arago Sete\nLieu : Gymna
+ se Brigitte Geiler Safer (Lattes)\nAdresse : CHEMIN DES JARDINS DE MAGUELO
+ N\, 34970 Lattes\nWaze : https://waze.com/ul?q=CHEMIN%20DES%20JARDINS%20DE
+ %20MAGUELON%2C%2034970%20Lattes&navigate=yes\nGoogle Maps : https://www.go
+ ogle.com/maps/search/?api=1&query=CHEMIN%20DES%20JARDINS%20DE%20MAGUELON%2
+ C%2034970%20Lattes\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Mhscvb Academy Lattes 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMA072-amis-svbc-r1@garby-volley
 DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20270327T200000
@@ -1189,6 +1334,26 @@ DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ domicile\nEntente C
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🏠 Castries 1 vs Mhscvb Academy Lattes 3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2R022-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:🏐 ⏰? 🏠 Arago M13 vs Croix D'Argent
+LOCATION:Gymnase Maurice Vié (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ domicile · heure 
+ à confirmer\nArago Sete reçoit Croix D'Argent\nLieu : Gymnase Maurice Vi
+ é (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.co
+ m/ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google
+ .com/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunli
+ en34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🏠 Arago M13 vs Croix D'Argent
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -1249,6 +1414,26 @@ DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nArago
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Castries 1 vs Arago de Sete Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2R027-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🏐 ⏰? 🏠 Arago M13 vs Clermont
+LOCATION:Gymnase Maurice Vié (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+GEO:43.416075;3.671361
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ domicile · heure 
+ à confirmer\nArago Sete reçoit Clermont\nLieu : Gymnase Maurice Vié (Se
+ te)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/ul?l
+ l=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.com/m
+ aps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien34.g
+ ithub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🏠 Arago M13 vs Clermont
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -1373,6 +1558,27 @@ DESCRIPTION:Prénationale masculine · Occitanie Est\nÀ l'extérieur\nAS.s
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 4 vs AS.sp. V.b Mauguio
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:BF2R029-amis-arago-m13f@garby-volley
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Saint Gely
+LOCATION:Halle des Sports Verries (Saint Gely du Fesc)\, 34980 Saint Gely d
+ u Fesc
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
+ ure à confirmer\nSaint Gely reçoit Arago Sete\nLieu : Halle des Sports V
+ erries (Saint Gely du Fesc)\nAdresse : 34980 Saint Gely du Fesc\nWaze : ht
+ tps://waze.com/ul?q=Halle%20des%20Sports%20Verries%2C%2034980%20Saint%20Ge
+ ly%20du%20Fesc&navigate=yes\nGoogle Maps : https://www.google.com/maps/sea
+ rch/?api=1&query=Halle%20des%20Sports%20Verries%2C%2034980%20Saint%20Gely%
+ 20du%20Fesc\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Saint Gely
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

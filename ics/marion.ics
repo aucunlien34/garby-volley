@@ -395,20 +395,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:CFEA044-marion-cf@garby-volley
 DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
-SUMMARY:🏐 ⏰? 🚗 Gigean vs Beziers Volley
-LOCATION:Palais des Sports (Beziers)\, 34500 Beziers
-GEO:43.362654;3.249827
-DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur · heu
- re à confirmer\nBeziers Volley reçoit Gigean\nLieu : Palais des Sports (
- Beziers)\nAdresse : 34500 Beziers\nWaze : https://waze.com/ul?ll=43.362654
- \,3.249827&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/
- ?api=1&query=43.362654\,3.249827\nAppli : https://aucunlien34.github.io/ga
- rby-volley/
+DTSTART;TZID=Europe/Paris:20270522T160000
+DTEND;TZID=Europe/Paris:20270522T180000
+SUMMARY:🏐 🚗 Gigean vs Beziers Volley
+LOCATION:Gymnase Lucie Aubrac (Beziers)\, BOULEVARD GEORGES CLEMENCEAU\, 34
+ 500 Beziers
+GEO:43.418774;3.165539
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nBezie
+ rs Volley reçoit Gigean\nLieu : Gymnase Lucie Aubrac (Beziers)\nAdresse :
+  BOULEVARD GEORGES CLEMENCEAU\, 34500 Beziers\nWaze : https://waze.com/ul?
+ ll=43.418774\,3.165539&navigate=yes\nGoogle Maps : https://www.google.com/
+ maps/search/?api=1&query=43.418774\,3.165539\nAppli : https://aucunlien34.
+ github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 ⏰? 🚗 Gigean vs Beziers Volley
+DESCRIPTION:🏐 🚗 Gigean vs Beziers Volley
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

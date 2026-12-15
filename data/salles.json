@@ -50,6 +50,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0340015-gymnaselucieaubrac",
+  "nom": "Gymnase Lucie Aubrac",
+  "adresse": "BOULEVARD GEORGES CLEMENCEAU",
+  "cp": "34500",
+  "ville": "Beziers",
+  "lat": 43.418774,
+  "lon": 3.165539,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0340015-palaisdessports",
   "nom": "Palais des Sports",
   "adresse": "",
@@ -190,6 +200,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0345657-gymnasegerardrigal",
+  "nom": "Gymnase Gerard Rigal",
+  "adresse": "RUE JULIETTE ET EDOUARD MASSAL",
+  "cp": "34140",
+  "ville": "Meze",
+  "lat": 43.425347,
+  "lon": 3.600333,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
   "code": "0347099-gymnasen2",
   "nom": "Gymnase N°2",
   "adresse": "CENTRE OMNISPORT, AVENUE PAUL VALERY",
@@ -318,6 +338,16 @@
   "lat": 43.679813,
   "lon": 3.809165,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0349336-halledessportsverries",
+  "nom": "Halle des Sports Verries",
+  "adresse": "",
+  "cp": "34980",
+  "ville": "Saint Gely du Fesc",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
  },
  {
   "code": "0668034-hallefrisonroche",

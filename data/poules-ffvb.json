@@ -47,6 +47,11 @@
    {
     "poule": "CFD"
    }
+  ],
+  "amis-arago-m13f": [
+   {
+    "poule": "BF2"
+   }
   ]
  }
 }

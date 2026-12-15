@@ -3711,6 +3711,15 @@
      }
     ]
    }
+  ],
+  "amis-arago-m13f": [
+   {
+    "titre": "BENJAMINES 2ème division",
+    "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=PTLR34&poule=BF2",
+    "classement": [],
+    "matchs": [],
+    "autres": []
+   }
   ]
  }
 }
