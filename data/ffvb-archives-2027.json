@@ -1,0 +1,379 @@
+{
+ "saison": 2027,
+ "equipes": {
+  "marion-cf": {
+   "CFC": {
+    "archive": "2026-12-15",
+    "nomsFed": [
+     "Gigean"
+    ],
+    "matchs": [
+     {
+      "code": "CFCA003",
+      "equipe": "marion-cf",
+      "competition": "JUNIORS CADETTES 1ère phase POULE C",
+      "date": "2026-10-10",
+      "heure": "16:00",
+      "dom": "Le Cres",
+      "ext": "Gigean",
+      "domicile": false,
+      "lieu": "Gymnase Jean Moulin (Le Cres)",
+      "salle": "0348589-gymnasejeanmoulin",
+      "scores": [
+       {
+        "dom": "Le Cres",
+        "ext": "Gigean",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "13-25 14-25 13-25"
+       }
+      ],
+      "maj": "2026-12-02"
+     },
+     {
+      "code": "CFCA005",
+      "equipe": "marion-cf",
+      "competition": "JUNIORS CADETTES 1ère phase POULE C",
+      "date": "2026-11-08",
+      "heure": "10:30",
+      "dom": "Sete VBC Junior",
+      "ext": "Gigean",
+      "domicile": false,
+      "lieu": "Gymnase Ferrari (Sete)",
+      "salle": "0347482-gymnaseferrari",
+      "scores": [
+       {
+        "dom": "Sete VBC Junior",
+        "ext": "Gigean",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "14-25 23-25 19-25"
+       }
+      ],
+      "maj": "2026-12-02"
+     },
+     {
+      "code": "CFCA008",
+      "equipe": "marion-cf",
+      "competition": "JUNIORS CADETTES 1ère phase POULE C",
+      "date": "2026-11-14",
+      "heure": "18:00",
+      "dom": "Montpellier Castelnau VB 1",
+      "ext": "Gigean",
+      "domicile": false,
+      "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
+      "salle": "0349271-sallemarieamelielefur",
+      "scores": [
+       {
+        "dom": "Montpellier Castelnau VB 1",
+        "ext": "Gigean",
+        "sd": 3,
+        "se": 2,
+        "forfait": false,
+        "detail": "25-17 15-25 25-12 21-25 16-14"
+       }
+      ],
+      "maj": "2026-12-02"
+     },
+     {
+      "code": "CFCA012",
+      "equipe": "marion-cf",
+      "competition": "JUNIORS CADETTES 1ère phase POULE C",
+      "date": "2026-11-28",
+      "heure": "16:00",
+      "dom": "Gigean",
+      "ext": "Gignac",
+      "domicile": true,
+      "lieu": "Halle Patrice Canayer (Gigean)",
+      "salle": "0340040-halledessports",
+      "scores": [
+       {
+        "dom": "Gigean",
+        "ext": "Gignac",
+        "sd": 3,
+        "se": 2,
+        "forfait": false,
+        "detail": "15-25 25-18 15-25 25-20 16-14"
+       }
+      ],
+      "maj": "2026-12-02"
+     },
+     {
+      "code": "CFCA013",
+      "equipe": "marion-cf",
+      "competition": "JUNIORS CADETTES 1ère phase POULE C",
+      "date": "2026-12-05",
+      "heure": "18:00",
+      "dom": "Castries",
+      "ext": "Gigean",
+      "domicile": false,
+      "lieu": "Gymnase Babeth Bertaud (Castries)",
+      "salle": "0347228-gymnasebertaud",
+      "scores": [
+       {
+        "dom": "Castries",
+        "ext": "Gigean",
+        "sd": 2,
+        "se": 3,
+        "forfait": false,
+        "detail": "25-12 21-25 23-25 25-18 13-15"
+       }
+      ],
+      "maj": "2026-12-06"
+     }
+    ],
+    "resultats": [
+     {
+      "titre": "JUNIORS CADETTES 1ère phase POULE C",
+      "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=PTLR34&poule=CFC",
+      "classement": [
+       {
+        "rang": 1,
+        "nom": "Montpellier Castelnau VB 1",
+        "pts": 11,
+        "j": 5,
+        "g": 4,
+        "p": 1,
+        "f": 0,
+        "ds": 7,
+        "nous": false
+       },
+       {
+        "rang": 2,
+        "nom": "Gigean",
+        "pts": 11,
+        "j": 5,
+        "g": 4,
+        "p": 1,
+        "f": 0,
+        "ds": 7,
+        "nous": true
+       },
+       {
+        "rang": 3,
+        "nom": "Gignac",
+        "pts": 10,
+        "j": 5,
+        "g": 3,
+        "p": 2,
+        "f": 0,
+        "ds": 4,
+        "nous": false
+       },
+       {
+        "rang": 4,
+        "nom": "Castries",
+        "pts": 9,
+        "j": 5,
+        "g": 3,
+        "p": 2,
+        "f": 0,
+        "ds": 2,
+        "nous": false
+       },
+       {
+        "rang": 5,
+        "nom": "Le Cres",
+        "pts": 3,
+        "j": 5,
+        "g": 1,
+        "p": 4,
+        "f": 0,
+        "ds": -8,
+        "nous": false
+       },
+       {
+        "rang": 6,
+        "nom": "Sete VBC Junior",
+        "pts": 1,
+        "j": 5,
+        "g": 0,
+        "p": 5,
+        "f": 0,
+        "ds": -12,
+        "nous": false
+       }
+      ],
+      "matchs": [
+       {
+        "code": "CFCA003",
+        "journee": "J1",
+        "date": "2026-10-10",
+        "dom": "Le Cres",
+        "ext": "Gigean",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "13-25 14-25 13-25"
+       },
+       {
+        "code": "CFCA005",
+        "journee": "J2",
+        "date": "2026-11-08",
+        "dom": "Sete VBC Junior",
+        "ext": "Gigean",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "14-25 23-25 19-25"
+       },
+       {
+        "code": "CFCA008",
+        "journee": "J3",
+        "date": "2026-11-14",
+        "dom": "Montpellier Castelnau VB 1",
+        "ext": "Gigean",
+        "sd": 3,
+        "se": 2,
+        "forfait": false,
+        "detail": "25-17 15-25 25-12 21-25 16-14"
+       },
+       {
+        "code": "CFCA012",
+        "journee": "J4",
+        "date": "2026-11-28",
+        "dom": "Gigean",
+        "ext": "Gignac",
+        "sd": 3,
+        "se": 2,
+        "forfait": false,
+        "detail": "15-25 25-18 15-25 25-20 16-14"
+       },
+       {
+        "code": "CFCA013",
+        "journee": "J5",
+        "date": "2026-12-05",
+        "dom": "Castries",
+        "ext": "Gigean",
+        "sd": 2,
+        "se": 3,
+        "forfait": false,
+        "detail": "25-12 21-25 23-25 25-18 13-15"
+       }
+      ],
+      "autres": [
+       {
+        "code": "CFCA001",
+        "journee": "J1",
+        "date": "2026-10-10",
+        "dom": "Montpellier Castelnau VB 1",
+        "ext": "Castries",
+        "sd": 1,
+        "se": 3,
+        "forfait": false,
+        "detail": "25-27 17-25 25-12 15-25"
+       },
+       {
+        "code": "CFCA002",
+        "journee": "J1",
+        "date": "2026-10-10",
+        "dom": "Sete VBC Junior",
+        "ext": "Gignac",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "18-25 8-25 18-25"
+       },
+       {
+        "code": "CFCA004",
+        "journee": "J2",
+        "date": "2026-11-07",
+        "dom": "Le Cres",
+        "ext": "Castries",
+        "sd": 2,
+        "se": 3,
+        "forfait": false,
+        "detail": "21-25 18-25 25-20 25-18 14-16"
+       },
+       {
+        "code": "CFCA006",
+        "journee": "J2",
+        "date": "2026-11-07",
+        "dom": "Gignac",
+        "ext": "Montpellier Castelnau VB 1",
+        "sd": 0,
+        "se": 3,
+        "forfait": false,
+        "detail": "20-25 18-25 17-25"
+       },
+       {
+        "code": "CFCA007",
+        "journee": "J3",
+        "date": "2026-11-21",
+        "dom": "Gignac",
+        "ext": "Castries",
+        "sd": 3,
+        "se": 1,
+        "forfait": false,
+        "detail": "18-25 25-19 25-20 25-23"
+       },
+       {
+        "code": "CFCA009",
+        "journee": "J3",
+        "date": "2026-11-14",
+        "dom": "Sete VBC Junior",
+        "ext": "Le Cres",
+        "sd": 2,
+        "se": 3,
+        "forfait": false,
+        "detail": "25-22 20-25 25-13 14-25 8-15"
+       },
+       {
+        "code": "CFCA010",
+        "journee": "J4",
+        "date": "2026-11-28",
+        "dom": "Sete VBC Junior",
+        "ext": "Castries",
+        "sd": 1,
+        "se": 3,
+        "forfait": false,
+        "detail": "25-22 16-25 19-25 12-25"
+       },
+       {
+        "code": "CFCA011",
+        "journee": "J4",
+        "date": "2026-11-28",
+        "dom": "Le Cres",
+        "ext": "Montpellier Castelnau VB 1",
+        "sd": 1,
+        "se": 3,
+        "forfait": false,
+        "detail": "15-25 25-14 12-25 15-25"
+       },
+       {
+        "code": "CFCA014",
+        "journee": "J5",
+        "date": "2026-12-05",
+        "dom": "Gignac",
+        "ext": "Le Cres",
+        "sd": 3,
+        "se": 0,
+        "forfait": false,
+        "detail": "25-19 25-16 25-12"
+       },
+       {
+        "code": "CFCA015",
+        "journee": "J5",
+        "date": "2026-10-17",
+        "dom": "Montpellier Castelnau VB 1",
+        "ext": "Sete VBC Junior",
+        "sd": 3,
+        "se": 0,
+        "forfait": false,
+        "detail": "25-17 25-19 25-21"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "marion-cdf": {},
+  "bastien-r2": {},
+  "amis-arago-pn": {},
+  "amis-arago-cdf": {},
+  "amis-svbc-r1": {},
+  "amis-castries-r1f": {}
+ }
+}

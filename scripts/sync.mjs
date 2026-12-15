@@ -107,6 +107,40 @@ async function chargerFsgt(eq) {
   return { matchs, resultats: entrees, nomsFed: [eq.nom] };
 }
 
+// ---------- Phases terminées (FFVB) ----------
+// Au changement de phase, la FFVB vide les pages de l'ancienne poule (ex. CFC puis CFE) : ses matchs, résultats et
+// classement sont archivés dans data/ffvb-archives-<saison>.json, puis ajoutés à la phase en cours.
+const fArchives = path.join(DATA, `ffvb-archives-${saison}.json`);
+const archives = readJson(fArchives, { saison, equipes: {} });
+let archivesModifiees = false;
+const pouleDuMatch = m => /^[A-Z0-9]{3}/.exec(m.code || '')?.[0];
+const pouleDuResultat = en => /[?&]poule=([A-Z0-9]+)/.exec(en.source || '')?.[1];
+function avecPhasesTerminees(eq, r, prec, poulesActuelles) {
+  const actuelles = new Set(poulesActuelles.map(p => p.poule).filter(Boolean));
+  const arch = archives.equipes[eq.id] ||= {};
+  // poules présentes dans les données précédentes mais plus suivies : archivées (une seule fois)
+  const anciennes = new Set([...prec.resultats.map(pouleDuResultat), ...prec.matchs.filter(m => !m.tour).map(pouleDuMatch)].filter(p => p && !actuelles.has(p)));
+  for (const p of anciennes) {
+    if (arch[p]) continue;
+    const ms = prec.matchs.filter(m => !m.tour && pouleDuMatch(m) === p);
+    const rs = prec.resultats.filter(en => pouleDuResultat(en) === p);
+    if (!ms.length && !rs.length) continue;
+    arch[p] = { archive: aujourdhui, nomsFed: prec.nomsFed, matchs: ms, resultats: rs };
+    archivesModifiees = true;
+    console.log(`${eq.id} : poule ${p} terminée, archivée (${ms.length} matchs)`);
+  }
+  // ajout des phases archivées à la phase en cours (phase en cours d'abord)
+  const out = { matchs: [...r.matchs], resultats: [...r.resultats], nomsFed: [...r.nomsFed] };
+  for (const [p, a] of Object.entries(arch)) {
+    if (actuelles.has(p)) continue;
+    const codes = new Set(out.matchs.map(m => m.code));
+    out.matchs.push(...a.matchs.filter(m => !codes.has(m.code)));
+    out.resultats.push(...a.resultats.filter(en => !out.resultats.some(x => x.source === en.source)).map(en => ({ ...en, termine: true })));
+    for (const n of a.nomsFed) if (!out.nomsFed.includes(n)) out.nomsFed.push(n);
+  }
+  return out;
+}
+
 // ---------- Toutes les équipes ----------
 let pdfjs = null;
 const poulesCache = readJson(fPoules, {});
@@ -127,6 +161,7 @@ for (const eq of config.equipes) {
       r = await chargerEquipe(eq, poules.equipes[eq.id] || [], { saisonFfvb, salles, pdfjs });
     } else r = await chargerFsgt(eq);
     if (!r.matchs.length && prec.matchs.length) { console.warn(`${eq.id} : aucun match trouvé, données précédentes conservées`); r = prec; }
+    if (eq.fed === 'FFVB' && r !== prec) r = avecPhasesTerminees(eq, r, prec, poules.equipes[eq.id] || []);
     console.log(`${eq.id} : ${r.matchs.length} matchs, ${r.matchs.filter(m => m.scores.length).length} joués${eq.fed === 'FFVB' ? ` (${(poules.equipes[eq.id] || []).map(p => p.poule || p.division).join(', ')})` : ''}`);
   } catch (e) {
     console.warn(`${eq.id} indisponible, données précédentes conservées : ${e.message}`);
@@ -137,6 +172,7 @@ for (const eq of config.equipes) {
   if (r.resultats.length) resultats[eq.id] = r.resultats;
 }
 writeJson(fPoules, poules);
+if (archivesModifiees) writeJson(fArchives, archives);
 
 // ---------- Salles : corrections manuelles, puis localisation des nouvelles ----------
 // salle annoncée par la FFVB mais absente de l'annuaire du club (ex. « Villeveyrac » pour Gigean) :
