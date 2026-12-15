@@ -50,6 +50,16 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0340015-palaisdessports",
+  "nom": "Palais des Sports",
+  "adresse": "",
+  "cp": "34500",
+  "ville": "Beziers",
+  "lat": 43.362654,
+  "lon": 3.249827,
+  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle"
+ },
+ {
   "code": "0340030-halleauxsportsdemaraussan",
   "nom": "Halle Aux Sports de Maraussan",
   "adresse": "3 RUE DE REVEL",
@@ -58,6 +68,16 @@
   "lat": 43.371423,
   "lon": 3.151575,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0340038-gymnaseboudou",
+  "nom": "Gymnase Boudou",
+  "adresse": "D32E8 - ROUTE DE FLORENSAC",
+  "cp": "34340",
+  "ville": "Marseillan",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
  },
  {
   "code": "0340040-halledessports",

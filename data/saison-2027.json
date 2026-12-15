@@ -392,29 +392,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "CFCA003",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère phase POULE C",
-   "date": "2026-10-10",
-   "heure": "16:00",
-   "dom": "Le Cres",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Gymnase Jean Moulin (Le Cres)",
-   "salle": "0348589-gymnasejeanmoulin",
-   "scores": [
-    {
-     "dom": "Le Cres",
-     "ext": "Gigean",
-     "sd": 0,
-     "se": 3,
-     "forfait": false,
-     "detail": "13-25 14-25 13-25"
-    }
-   ],
-   "maj": "2026-12-02"
-  },
-  {
    "code": "RMB021",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -764,29 +741,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "CFCA005",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère phase POULE C",
-   "date": "2026-11-08",
-   "heure": "10:30",
-   "dom": "Sete VBC Junior",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Gymnase Ferrari (Sete)",
-   "salle": "0347482-gymnaseferrari",
-   "scores": [
-    {
-     "dom": "Sete VBC Junior",
-     "ext": "Gigean",
-     "sd": 0,
-     "se": 3,
-     "forfait": false,
-     "detail": "14-25 23-25 19-25"
-    }
-   ],
-   "maj": "2026-12-02"
-  },
-  {
    "code": "RMA025",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -808,29 +762,6 @@
     }
    ],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "CFCA008",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère phase POULE C",
-   "date": "2026-11-14",
-   "heure": "18:00",
-   "dom": "Montpellier Castelnau VB 1",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
-   "salle": "0349271-sallemarieamelielefur",
-   "scores": [
-    {
-     "dom": "Montpellier Castelnau VB 1",
-     "ext": "Gigean",
-     "sd": 3,
-     "se": 2,
-     "forfait": false,
-     "detail": "25-17 15-25 25-12 21-25 16-14"
-    }
-   ],
-   "maj": "2026-12-02"
   },
   {
    "code": "CFDA008",
@@ -1091,29 +1022,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "CFCA012",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère phase POULE C",
-   "date": "2026-11-28",
-   "heure": "16:00",
-   "dom": "Gigean",
-   "ext": "Gignac",
-   "domicile": true,
-   "lieu": "Halle Patrice Canayer (Gigean)",
-   "salle": "0340040-halledessports",
-   "scores": [
-    {
-     "dom": "Gigean",
-     "ext": "Gignac",
-     "sd": 3,
-     "se": 2,
-     "forfait": false,
-     "detail": "15-25 25-18 15-25 25-20 16-14"
-    }
-   ],
-   "maj": "2026-12-02"
-  },
-  {
    "code": "RMB047",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -1247,29 +1155,6 @@
      "se": 1,
      "forfait": false,
      "detail": "25-19 14-25 25-23 25-18"
-    }
-   ],
-   "maj": "2026-12-06"
-  },
-  {
-   "code": "CFCA013",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère phase POULE C",
-   "date": "2026-12-05",
-   "heure": "18:00",
-   "dom": "Castries",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Gymnase Babeth Bertaud (Castries)",
-   "salle": "0347228-gymnasebertaud",
-   "scores": [
-    {
-     "dom": "Castries",
-     "ext": "Gigean",
-     "sd": 2,
-     "se": 3,
-     "forfait": false,
-     "detail": "25-12 21-25 23-25 25-18 13-15"
     }
    ],
    "maj": "2026-12-06"
@@ -1600,6 +1485,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CFEA003",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-16",
+   "heure": "",
+   "dom": "Gigean",
+   "ext": "Bedarieux",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-15"
+  },
+  {
    "code": "2027-M000383",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1614,6 +1513,20 @@
    "reporte": false,
    "dateOrigine": "2027-01-21",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "CFEA008",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-23",
+   "heure": "",
+   "dom": "Marseillan Junior",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Boudou (Marseillan)",
+   "salle": "0340038-gymnaseboudou",
+   "scores": [],
+   "maj": "2026-12-15"
   },
   {
    "code": "2027-M000387",
@@ -1688,6 +1601,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "CFEA014",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-30",
+   "heure": "",
+   "dom": "Gigean",
+   "ext": "Meze",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-15"
+  },
+  {
    "code": "2027-M000391",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1744,6 +1671,20 @@
    "salle": "0345002-gymnasedesarts",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "CFEA017",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-02-27",
+   "heure": "",
+   "dom": "Sete VBC",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-15"
   },
   {
    "code": "RFA057",
@@ -1818,6 +1759,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "CFEA025",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-03-06",
+   "heure": "",
+   "dom": "Gigean",
+   "ext": "Asbam",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-15"
+  },
+  {
    "code": "2027-M000403",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1860,6 +1815,20 @@
    "salle": "0343330-louismarty",
    "scores": [],
    "maj": "2026-12-02"
+  },
+  {
+   "code": "CFEA026",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-03-13",
+   "heure": "",
+   "dom": "Gigean",
+   "ext": "Clermont",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-15"
   },
   {
    "code": "RMA070",
@@ -1930,6 +1899,20 @@
    "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "CFEA035",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-03-27",
+   "heure": "",
+   "dom": "Montpellier Castelnau VB 1",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
+   "salle": "0349271-sallemarieamelielefur",
+   "scores": [],
+   "maj": "2026-12-15"
   },
   {
    "code": "RMA079",
@@ -2016,6 +1999,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "CFEA037",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-04-24",
+   "heure": "",
+   "dom": "Gigean",
+   "ext": "Gignac",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-15"
+  },
+  {
    "code": "RMA088",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -2056,6 +2053,20 @@
    "salle": "0348496-gymnasedeletangdelor",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "CFEA044",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-05-22",
+   "heure": "",
+   "dom": "Beziers Volley",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Palais des Sports (Beziers)",
+   "salle": "0340015-palaisdessports",
+   "scores": [],
+   "maj": "2026-12-15"
   }
  ]
 }
