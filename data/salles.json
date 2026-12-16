@@ -302,12 +302,12 @@
  {
   "code": "0349150-gymnasebrigittegeilersafer",
   "nom": "Gymnase Brigitte Geiler Safer",
-  "adresse": "CHEMIN DES JARDINS DE MAGUELON",
+  "adresse": "Impasse des Sports, Maurin",
   "cp": "34970",
   "ville": "Lattes",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)"
  },
  {
   "code": "0349271-sallemarieamelielefur",
@@ -332,22 +332,22 @@
  {
   "code": "0349336-halledessports",
   "nom": "Halle des Sports",
-  "adresse": "ALLÉE DES VERRIES",
+  "adresse": "Allée des Verriès",
   "cp": "34980",
-  "ville": "Saint Gely du Fesc",
-  "lat": 43.679813,
-  "lon": 3.809165,
-  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
  },
  {
   "code": "0349336-halledessportsverries",
-  "nom": "Halle des Sports Verries",
-  "adresse": "",
+  "nom": "Halle des Sports Verriès",
+  "adresse": "Allée des Verriès",
   "cp": "34980",
-  "ville": "Saint Gely du Fesc",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
  },
  {
   "code": "0668034-hallefrisonroche",

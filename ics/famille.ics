@@ -26,21 +26,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:RMB001-bastien-r2@garby-volley
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Paris:20260919T173000
 DTEND;TZID=Europe/Paris:20260919T193000
 SUMMARY:🏐 Bastien · 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌ 2-3
-LOCATION:Halle des Sports (Saint Gely du Fesc)\, ALLÉE DES VERRIES\, 34980
-  Saint Gely du Fesc
-GEO:43.679813;3.809165
+LOCATION:Halle des Sports (Saint-Gély-du-Fesc)\, Allée des Verriès\, 349
+ 80 Saint-Gély-du-Fesc
+GEO:43.680129;3.809738
 DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nSaint
  -Gely Volley-Ball 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défa
  ite 2-3 contre Saint-Gely Volley-Ball 2 (25-23 22-25 21-25 25-20 15-13)\nL
- ieu : Halle des Sports (Saint Gely du Fesc)\nAdresse : ALLÉE DES VERRIES\
- , 34980 Saint Gely du Fesc\nWaze : https://waze.com/ul?ll=43.679813\,3.809
- 165&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&
- query=43.679813\,3.809165\nAppli : https://aucunlien34.github.io/garby-vol
- ley/
+ ieu : Halle des Sports (Saint-Gély-du-Fesc)\nAdresse : Allée des Verriè
+ s\, 34980 Saint-Gély-du-Fesc\nWaze : https://waze.com/ul?ll=43.680129\,3.
+ 809738&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api
+ =1&query=43.680129\,3.809738\nAppli : https://aucunlien34.github.io/garby-
+ volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 Bastien · 🚗 Arago 5 vs Saint-Gely Volley-Ball 2 · ❌

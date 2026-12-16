@@ -139,16 +139,16 @@ DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Paris:20261121T193000
 DTEND;TZID=Europe/Paris:20261121T213000
 SUMMARY:🏐 🚗 Castries 1 vs Mhscvb Academy Lattes 3 · ✅ 3-0
-LOCATION:Gymnase Brigitte Geiler Safer (Lattes)\, CHEMIN DES JARDINS DE MAG
- UELON\, 34970 Lattes
+LOCATION:Gymnase Brigitte Geiler Safer (Lattes)\, Impasse des Sports\, Maur
+ in\, 34970 Lattes
+GEO:43.556231;3.876668
 DESCRIPTION:Régionale 1 féminine · Occitanie Est\nÀ l'extérieur\nMhscv
  b Academy Lattes 3 reçoit Entente Castries Volley Ball 1\nRésultat : vic
  toire 3-0 contre Mhscvb Academy Lattes 3 (15-25 20-25 19-25)\nLieu : Gymna
- se Brigitte Geiler Safer (Lattes)\nAdresse : CHEMIN DES JARDINS DE MAGUELO
- N\, 34970 Lattes\nWaze : https://waze.com/ul?q=CHEMIN%20DES%20JARDINS%20DE
- %20MAGUELON%2C%2034970%20Lattes&navigate=yes\nGoogle Maps : https://www.go
- ogle.com/maps/search/?api=1&query=CHEMIN%20DES%20JARDINS%20DE%20MAGUELON%2
- C%2034970%20Lattes\nAppli : https://aucunlien34.github.io/garby-volley/
+ se Brigitte Geiler Safer (Lattes)\nAdresse : Impasse des Sports\, Maurin\,
+  34970 Lattes\nWaze : https://waze.com/ul?ll=43.556231\,3.876668&navigate=
+ yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.5562
+ 31\,3.876668\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Castries 1 vs Mhscvb Academy Lattes 3 · ✅ 3-0

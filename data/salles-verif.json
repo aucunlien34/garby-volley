@@ -115,5 +115,68 @@
   "lat": 43.633437,
   "lon": 3.431562,
   "verification": "Position vérifiée à la main (plus code JCMJ+9J Clermont-l'Hérault)"
+ },
+ "34980-hdessports": {
+  "nom": "Halle des Sports",
+  "adresse": "Allée des Verriès",
+  "cp": "34980",
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
+ },
+ "34980-hdessportsverries": {
+  "nom": "Halle des Sports Verriès",
+  "adresse": "Allée des Verriès",
+  "cp": "34980",
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
+ },
+ "0349336-halledessports": {
+  "nom": "Halle des Sports",
+  "adresse": "Allée des Verriès",
+  "cp": "34980",
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
+ },
+ "0349336-halledessportsverries": {
+  "nom": "Halle des Sports Verriès",
+  "adresse": "Allée des Verriès",
+  "cp": "34980",
+  "ville": "Saint-Gély-du-Fesc",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)"
+ },
+ "34970-brigittegeiler": {
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "Impasse des Sports, Maurin",
+  "cp": "34970",
+  "ville": "Lattes",
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)"
+ },
+ "34970-gbrigittegeilersafer": {
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "Impasse des Sports, Maurin",
+  "cp": "34970",
+  "ville": "Lattes",
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)"
+ },
+ "0349150-gymnasebrigittegeilersafer": {
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "Impasse des Sports, Maurin",
+  "cp": "34970",
+  "ville": "Lattes",
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)"
  }
 }

@@ -849,14 +849,14 @@
  },
  {
   "code": "34970-brigittegeiler",
-  "nom": "Brigitte Geiler",
-  "adresse": "Chemin des Jardins de Maguelon, Quartier Maurin",
+  "nom": "Gymnase Brigitte Geiler Safer",
+  "adresse": "Impasse des Sports, Maurin",
   "cp": "34970",
   "ville": "Lattes",
   "dep": "34",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)",
   "feds": [
    "FFVB"
   ],
@@ -867,13 +867,13 @@
  {
   "code": "34970-gbrigittegeilersafer",
   "nom": "Gymnase Brigitte Geiler Safer",
-  "adresse": "Chemin des Jardins de Maguelon",
+  "adresse": "Impasse des Sports, Maurin",
   "cp": "34970",
   "ville": "Lattes",
   "dep": "34",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "lat": 43.556231,
+  "lon": 3.876668,
+  "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)",
   "feds": [
    "FFVB"
   ],
@@ -1460,13 +1460,13 @@
  {
   "code": "34980-hdessports",
   "nom": "Halle des Sports",
-  "adresse": "Allée des Verries",
+  "adresse": "Allée des Verriès",
   "cp": "34980",
-  "ville": "Saint Gely du Fesc",
+  "ville": "Saint-Gély-du-Fesc",
   "dep": "34",
-  "lat": 43.679813,
-  "lon": 3.809165,
-  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)",
   "feds": [
    "FFVB"
   ],
@@ -1476,14 +1476,14 @@
  },
  {
   "code": "34980-hdessportsverries",
-  "nom": "Halle des Sports Verries",
-  "adresse": "",
+  "nom": "Halle des Sports Verriès",
+  "adresse": "Allée des Verriès",
   "cp": "34980",
-  "ville": "Saint Gely du Fesc",
+  "ville": "Saint-Gély-du-Fesc",
   "dep": "34",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
+  "lat": 43.680129,
+  "lon": 3.809738,
+  "verification": "Position vérifiée à la main (à la gendarmerie, allée des Verriès)",
   "feds": [
    "FFVB"
   ],
