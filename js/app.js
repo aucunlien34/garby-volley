@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 17; // à augmenter avec CACHE dans sw.js
+const VERSION = 18; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -239,7 +239,7 @@ function ficheAdverse(eqId, nom) {
   let rang = null;
   for (const en of D.resultats[eqId] || []) {
     const r = en.classement.find(x => norm(x.nom) === n);
-    if (r && !en.date && !(rang && en.termine)) rang = { r, en }; // classement de la phase en cours d'abord
+    if (r && !en.date && !en.provisoire && !(rang && en.termine)) rang = { r, en }; // classement de la phase en cours d'abord
     for (const m of [...en.matchs, ...(en.autres || [])]) {
       if (m.sd == null || (norm(m.dom) !== n && norm(m.ext) !== n)) continue;
       const cle = m.code || `${en.titre}|${m.journee}|${m.dom}|${m.ext}`;
@@ -290,9 +290,9 @@ function vueResultats() {
   const eqs = equipesVues();
   return eqs.map(eq => {
     const entrees = [...(D.resultats[eq.id] || [])].filter(en => en.classement.length || en.matchs.length).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-    const enCours = entrees.some(en => !en.termine); // phase terminée repliée seulement si la suivante a déjà des résultats
+    const enCours = entrees.some(en => !en.termine && !en.provisoire); // phase terminée repliée seulement si la suivante a déjà des résultats
     const blocs = entrees.length ? entrees.map((en, i) => {
-      const contenu = `${tableClassement(en.classement, eq.id)}${listeScores(en.matchs, eq)}<p class="note"><a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>`;
+      const contenu = `${en.provisoire ? '<p class="note">Tirage de la poule : classement provisoire, en attente du 1<sup>er</sup> match.</p>' : ''}${tableClassement(en.classement, eq.id)}${listeScores(en.matchs, eq)}<p class="note"><a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>`;
       // coupes : le tour le plus récent ouvert, les précédents repliés
       return (i === 0 || !en.date) && (!en.termine || !enCours) ? `<h3 class="compet" style="margin:12px 0 0">${esc(en.titre)}</h3>${contenu}` : `<details><summary>${esc(en.titre)}${en.termine ? " (phase terminée)" : ""}</summary>${contenu}</details>`;
     }).join('') : '<p class="note">Pas encore de résultat.</p>';

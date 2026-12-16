@@ -5,7 +5,119 @@
    {
     "titre": "JUNIORS CADETTES 1ère division",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=PTLR34&poule=CFE",
-    "classement": [],
+    "provisoire": true,
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Gignac",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 2,
+      "nom": "Montpellier Castelnau VB 1",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Gigean",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": true
+     },
+     {
+      "rang": 4,
+      "nom": "Asbam",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 5,
+      "nom": "Sete VBC",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 6,
+      "nom": "Meze",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 7,
+      "nom": "Marseillan Junior",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 8,
+      "nom": "Bedarieux",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 9,
+      "nom": "Beziers Volley",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 10,
+      "nom": "Clermont",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     }
+    ],
     "matchs": [],
     "autres": []
    },
@@ -1289,49 +1401,49 @@
      {
       "rang": 4,
       "nom": "ASVG/NEW TEAM ONTHE BLOCK",
-      "pts": 5,
-      "j": 2,
-      "g": 1,
+      "pts": 8,
+      "j": 3,
+      "g": 2,
       "p": 1,
       "f": 0,
-      "ds": 1,
-      "dp": 32,
+      "ds": 4,
+      "dp": 64,
       "nous": false
      },
      {
       "rang": 5,
       "nom": "ASV2M/Money Time",
-      "pts": 5,
-      "j": 2,
-      "g": 1,
+      "pts": 8,
+      "j": 3,
+      "g": 2,
       "p": 1,
       "f": 0,
-      "ds": 1,
-      "dp": 11,
+      "ds": 4,
+      "dp": 47,
       "nous": false
      },
      {
       "rang": 6,
       "nom": "CLAPIERS/What’s the FOX",
       "pts": 3,
-      "j": 4,
+      "j": 5,
       "g": 1,
-      "p": 3,
+      "p": 4,
       "f": 0,
-      "ds": -7,
-      "dp": -98,
+      "ds": -10,
+      "dp": -134,
       "nous": false
      },
      {
       "rang": 7,
       "nom": "VLM/5A Paf Attack!",
       "pts": 1,
-      "j": 4,
+      "j": 5,
       "g": 0,
-      "p": 4,
+      "p": 5,
       "f": 0,
-      "ds": -11,
-      "dp": -116,
+      "ds": -14,
+      "dp": -148,
       "nous": false
      }
     ],
@@ -1382,6 +1494,28 @@
      }
     ],
     "autres": [
+     {
+      "journee": "J7",
+      "dom": "VLM/5A Paf Attack!",
+      "ext": "ASVG/NEW TEAM ONTHE BLOCK",
+      "sd": 0,
+      "se": 3,
+      "detail": "13-25 13-25 17-25",
+      "brut": "",
+      "code": "2027-M000432",
+      "date": "2026-12-15"
+     },
+     {
+      "journee": "J7",
+      "dom": "CLAPIERS/What’s the FOX",
+      "ext": "ASV2M/Money Time",
+      "sd": 0,
+      "se": 3,
+      "detail": "16-25 10-25 13-25",
+      "brut": "",
+      "code": "2027-M000434",
+      "date": "2026-12-14"
+     },
      {
       "journee": "J5",
       "dom": "CLAPIERS/What’s the FOX",
@@ -3716,7 +3850,75 @@
    {
     "titre": "BENJAMINES 2ème division",
     "source": "https://www.ffvbbeach.org/ffvbapp/resu/vbspo_calendrier.php?saison=2026/2027&codent=PTLR34&poule=BF2",
-    "classement": [],
+    "provisoire": true,
+    "classement": [
+     {
+      "rang": 1,
+      "nom": "Mhscvb Academy Lattes 1",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 2,
+      "nom": "Meze 2",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 3,
+      "nom": "Saint Gely",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 4,
+      "nom": "Clermont",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     },
+     {
+      "rang": 5,
+      "nom": "Arago Sete",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": true
+     },
+     {
+      "rang": 6,
+      "nom": "Croix D'Argent",
+      "pts": 0,
+      "j": 0,
+      "g": 0,
+      "p": 0,
+      "f": 0,
+      "ds": 0,
+      "nous": false
+     }
+    ],
     "matchs": [],
     "autres": []
    }

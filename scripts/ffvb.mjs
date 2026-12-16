@@ -156,6 +156,17 @@ function classementsPage(html) {
   return tables;
 }
 // Score d'une ligne du CSV (« 3/1 », « 2/P » = forfait) ; null si pas encore joué
+// Composition de la poule (équipes et numéros du tirage), toutes à 0
+function compositionPage(html) {
+  const i = html.indexOf('Composition de la Poule');
+  if (i < 0) return [];
+  const bloc = html.slice(i, html.indexOf('</table>', i) > 0 ? html.indexOf('</table>', i) : undefined);
+  return [...bloc.matchAll(/<td class='liengris_pt'[^>]*>([^<]+)<\/td><td class='liengris_pt'[^>]*>\s*(\d+)\s*<\/td>/g)]
+    .map(m => ({ tirage: Number(m[2]), nom: joliNom(cleanSpaces(m[1])) }))
+    .sort((a, b) => a.tirage - b.tirage)
+    .map(({ nom }, k) => ({ rang: k + 1, nom, pts: 0, j: 0, g: 0, p: 0, f: 0, ds: 0 }));
+}
+
 function scoreCsv(l) {
   const s = /([0-9PF])\s*\/\s*([0-9PF])/.exec(l.Set || '');
   if (!s) return null;
@@ -204,9 +215,12 @@ export async function chargerEquipe(eq, entrees, { saisonFfvb, salles, pdfjs }) 
         scores: sc ? [sc] : [],
       });
     }
-    const table = classementsPage(page).find(t => t.some(r => noms.some(n => norm(r.nom) === norm(n)))) || [];
+    let table = classementsPage(page).find(t => t.some(r => noms.some(n => norm(r.nom) === norm(n)))) || [];
+    // avant le 1er match, pas de tableau : classement provisoire tiré de la composition de la poule (ordre du tirage)
+    const provisoire = !table.length && !csv.some(l => scoreCsv(l));
+    if (provisoire) table = compositionPage(page);
     resultats.push({
-      titre, source: urlPage,
+      titre, source: urlPage, ...(provisoire && table.length ? { provisoire: true } : {}),
       classement: table.map(r => ({ ...r, nous: noms.some(n => norm(r.nom) === norm(n)) })),
       matchs: nous.map(l => ({ code: l.Match, journee: `J${Number(l.Jo) || l.Jo}`, date: l.Date, ...scoreCsv(l) })).filter(m => m.dom),
       // autres matchs joués de la poule (pour consulter les derniers matchs d'un adversaire)
