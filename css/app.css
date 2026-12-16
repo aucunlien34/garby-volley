@@ -126,7 +126,11 @@ table.sets td.gagne { font-weight: 700; }
 table.sets td.total { border-left: 1px solid var(--ligne); font-size: 1.05rem; }
 table.sets td.total.gagne { color: var(--vert); }
 /* menu dépliant des personnes */
-.personnes { position: relative; display: block; overflow: visible; }
+.personnes { display: flex; flex-direction: column; gap: 6px; overflow: visible; }
+.personnes .menu { position: relative; }
+.menu-choix .sous { color: var(--doux); margin-left: 4px; }
+.menu-choix b { flex: none; white-space: nowrap; }
+.menu-choix .menu-detail { flex: 1; color: var(--doux); font-size: .8rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 .menu-choix { display: flex; align-items: center; gap: 8px; width: 100%; border: 1.5px solid var(--ligne); background: var(--fond); color: var(--texte); border-radius: 12px; padding: 8px 12px; font: inherit; font-size: .98rem; cursor: pointer; text-align: left; }
 .menu-choix .fleche { margin-left: auto; color: var(--doux); transition: transform .15s; }
 .menu-choix[aria-expanded="true"] .fleche { transform: rotate(180deg); }

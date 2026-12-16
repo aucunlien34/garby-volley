@@ -3,7 +3,7 @@
   { "id": "marion", "prenom": "Marion", "couleur": "#d6336c", "equipes": ["marion-cf", "marion-cdf"] },
   { "id": "bastien", "prenom": "Bastien", "couleur": "#1c7ed6", "equipes": ["bastien-r2", "club-dorothee"] },
   { "id": "parents", "prenom": "Parents", "couleur": "#e67700", "equipes": ["club-dorothee"], "anciensIcs": ["matthieu", "aude"] },
-  { "id": "amis", "prenom": "Amis", "couleur": "#7048e8", "equipes": ["amis-arago-pn", "amis-arago-cdf", "amis-svbc-r1", "amis-castries-r1f", "amis-mauguio-m18f", "amis-arago-m13f"], "horsFamille": true }
+  { "id": "amis", "prenom": "Amis", "couleur": "#7048e8", "equipes": ["amis-arago-pn", "amis-arago-cdf", "amis-svbc-r1", "amis-castries-r1f", "amis-mauguio-m18f", "amis-arago-m13f"], "horsFamille": true, "parEquipe": true }
  ],
  "equipes": [
   { "id": "marion-cf", "fed": "FFVB", "court": "Gigean", "libelle": "Juniors/Cadettes féminines · Hérault", "codent": "PTLR34", "club": "0340040", "poules": "^CF" },

@@ -1,0 +1,407 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Garby Volley//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Volley · SVBC 2 (Régionale 1 masculine · Occitanie Est)
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:RMA004-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20260919T170000
+DTEND;TZID=Europe/Paris:20260919T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Asljcroix Argent Montpellier 2 · ❌ 0-3
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Asljcroix Argent Montpellier 2\nRésultat : défait
+ e 0-3 contre Asljcroix Argent Montpellier 2 (13-25 18-25 20-25)\nLieu : Gy
+ mnase Ferrari (Sete)\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://
+ waze.com/ul?ll=43.409352\,3.699162&navigate=yes\nGoogle Maps : https://www
+ .google.com/maps/search/?api=1&query=43.409352\,3.699162\nAppli : https://
+ aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Asljcroix Argent Montpellier 2 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA007-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261003T203000
+DTEND;TZID=Europe/Paris:20261003T223000
+SUMMARY:🏐 🚗 SVBC 2 vs Union Sportive Roubianaise 1 · ❌ 0-3
+LOCATION:Gymnase Municipal (Roubia)\, AVENUE DES LOISIRS\, 11200 Roubia
+GEO:43.246057;2.794862
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nUnion
+  Sportive Roubianaise 1 reçoit Sete Volley-Ball Club 2\nRésultat : défa
+ ite 0-3 contre Union Sportive Roubianaise 1 (25-20 25-16 25-19)\nLieu : Gy
+ mnase Municipal (Roubia)\nAdresse : AVENUE DES LOISIRS\, 11200 Roubia\nWaz
+ e : https://waze.com/ul?ll=43.246057\,2.794862&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=43.246057\,2.794862\nAppl
+ i : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Union Sportive Roubianaise 1 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA015-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261011T103000
+DTEND;TZID=Europe/Paris:20261011T123000
+SUMMARY:🏐 🏠 SVBC 2 vs Asbam Montpellier 2 · ❌ 0-3
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Asbam Montpellier 2\nRésultat : défaite 0-3 contr
+ e Asbam Montpellier 2 (24-26 17-25 20-25)\nLieu : Gymnase Ferrari (Sete)\n
+ Adresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.4093
+ 52\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/searc
+ h/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.io/
+ garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Asbam Montpellier 2 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA016-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261017T170000
+DTEND;TZID=Europe/Paris:20261017T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Montpellier Castelnau Volley-Ball 4 · ❌ 0-3
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Montpellier Castelnau Volley-Ball 4\nRésultat : d
+ éfaite 0-3 contre Montpellier Castelnau Volley-Ball 4 (21-25 21-25 13-25)
+ \nLieu : Gymnase Ferrari (Sete)\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze
+  : https://waze.com/ul?ll=43.409352\,3.699162&navigate=yes\nGoogle Maps : 
+ https://www.google.com/maps/search/?api=1&query=43.409352\,3.699162\nAppli
+  : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Montpellier Castelnau Volley-Ball 4 · ❌ 
+ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA025-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261108T140000
+DTEND;TZID=Europe/Paris:20261108T160000
+SUMMARY:🏐 🚗 SVBC 2 vs Le Cres Volley-Ball 2 · ❌ 0-3
+LOCATION:Gymnase Jean Moulin (Le Cres)\, 34920 Le Cres
+GEO:43.648161;3.942075
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nLe Cr
+ es Volley-Ball 2 reçoit Sete Volley-Ball Club 2\nRésultat : défaite 0-3
+  contre Le Cres Volley-Ball 2 (25-22 25-15 25-18)\nLieu : Gymnase Jean Mou
+ lin (Le Cres)\nAdresse : 34920 Le Cres\nWaze : https://waze.com/ul?ll=43.6
+ 48161\,3.942075&navigate=yes\nGoogle Maps : https://www.google.com/maps/se
+ arch/?api=1&query=43.648161\,3.942075\nAppli : https://aucunlien34.github.
+ io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Le Cres Volley-Ball 2 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA027-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261121T170000
+DTEND;TZID=Europe/Paris:20261121T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Perpignan Roussillon V.b 1 · ❌ 0-3
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Perpignan Roussillon V.b 1\nRésultat : défaite 0-
+ 3 contre Perpignan Roussillon V.b 1 (16-25 15-25 13-25)\nLieu : Gymnase Fe
+ rrari (Sete)\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com
+ /ul?ll=43.409352\,3.699162&navigate=yes\nGoogle Maps : https://www.google.
+ com/maps/search/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlie
+ n34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Perpignan Roussillon V.b 1 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA034-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261128T200000
+DTEND;TZID=Europe/Paris:20261128T220000
+SUMMARY:🏐 🚗 SVBC 2 vs Volley Ball St Esteve · ❌ 2-3
+LOCATION:Halle Frison Roche (Saint Esteve)\, PLACE DE LA MEDITERANEE\, 6624
+ 0 Saint Esteve
+GEO:42.71534;2.838265
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nVolle
+ y Ball St Esteve reçoit Sete Volley-Ball Club 2\nRésultat : défaite 2-3
+  contre Volley Ball St Esteve (25-13 23-25 25-18 22-25 15-12)\nLieu : Hall
+ e Frison Roche (Saint Esteve)\nAdresse : PLACE DE LA MEDITERANEE\, 66240 S
+ aint Esteve\nWaze : https://waze.com/ul?ll=42.71534\,2.838265&navigate=yes
+ \nGoogle Maps : https://www.google.com/maps/search/?api=1&query=42.71534\,
+ 2.838265\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Volley Ball St Esteve · ❌ 2-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA038-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20261205T200000
+DTEND;TZID=Europe/Paris:20261205T220000
+SUMMARY:🏐 🏠 SVBC 2 vs Gazelec Beziers Maraussan Volley-Ball · ✅ 3-
+ 1
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Gazelec Beziers Maraussan Volley-Ball\nRésultat : 
+ victoire 3-1 contre Gazelec Beziers Maraussan Volley-Ball (25-17 24-26 25-
+ 18 26-24)\nLieu : Gymnase Ferrari (Sete)\nAdresse : 2 RUE BAUDIN\, 34200 S
+ ete\nWaze : https://waze.com/ul?ll=43.409352\,3.699162&navigate=yes\nGoogl
+ e Maps : https://www.google.com/maps/search/?api=1&query=43.409352\,3.6991
+ 62\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Gazelec Beziers Maraussan Volley-Ball · 
+ ✅ 3-1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA043-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270109T180000
+DTEND;TZID=Europe/Paris:20270109T200000
+SUMMARY:🏐 🚗 SVBC 2 vs Narbonne Volley 4
+LOCATION:Palais du Travail (Narbonne)\, BOULEVARD FREDERIC MISTRAL\, 11100 
+ Narbonne
+GEO:43.185007;3.000459
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nNarbo
+ nne Volley 4 reçoit Sete Volley-Ball Club 2\nLieu : Palais du Travail (Na
+ rbonne)\nAdresse : BOULEVARD FREDERIC MISTRAL\, 11100 Narbonne\nWaze : htt
+ ps://waze.com/ul?ll=43.185007\,3.000459&navigate=yes\nGoogle Maps : https:
+ //www.google.com/maps/search/?api=1&query=43.185007\,3.000459\nAppli : htt
+ ps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Narbonne Volley 4
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA049-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270116T203000
+DTEND;TZID=Europe/Paris:20270116T223000
+SUMMARY:🏐 🚗 SVBC 2 vs Asljcroix Argent Montpellier 2
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nAsljc
+ roix Argent Montpellier 2 reçoit Sete Volley-Ball Club 2\nLieu : Gymnase 
+ Alain Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\, 34070 Montpellie
+ r\nWaze : https://waze.com/ul?ll=43.590153\,3.868275&navigate=yes\nGoogle 
+ Maps : https://www.google.com/maps/search/?api=1&query=43.590153\,3.868275
+ \nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Asljcroix Argent Montpellier 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA052-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270130T170000
+DTEND;TZID=Europe/Paris:20270130T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Union Sportive Roubianaise 1
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Union Sportive Roubianaise 1\nLieu : Gymnase Ferrar
+ i (Sete)\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?
+ ll=43.409352\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/
+ maps/search/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.
+ github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Union Sportive Roubianaise 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA060-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270227T203000
+DTEND;TZID=Europe/Paris:20270227T223000
+SUMMARY:🏐 🚗 SVBC 2 vs Asbam Montpellier 2
+LOCATION:Gymnase des Arts (Montpellier)\, 36 RUE DE LA CAVALERIE\, 34090 Mo
+ ntpellier
+GEO:43.618012;3.88235
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nAsbam
+  Montpellier 2 reçoit Sete Volley-Ball Club 2\nLieu : Gymnase des Arts (M
+ ontpellier)\nAdresse : 36 RUE DE LA CAVALERIE\, 34090 Montpellier\nWaze : 
+ https://waze.com/ul?ll=43.618012\,3.88235&navigate=yes\nGoogle Maps : http
+ s://www.google.com/maps/search/?api=1&query=43.618012\,3.88235\nAppli : ht
+ tps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Asbam Montpellier 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA061-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270306T170000
+DTEND;TZID=Europe/Paris:20270306T190000
+SUMMARY:🏐 🚗 SVBC 2 vs Montpellier Castelnau Volley-Ball 4
+LOCATION:Salle Romain Barras (Castelnau-le-Lez)\, P. DES SPORTS CHABAN DELM
+ AS\, 515 AVENUE DE LA MONNAIE\, 34170 Castelnau-le-Lez
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nMontp
+ ellier Castelnau Volley-Ball 4 reçoit Sete Volley-Ball Club 2\nLieu : Sal
+ le Romain Barras (Castelnau-le-Lez)\nAdresse : P. DES SPORTS CHABAN DELMAS
+ \, 515 AVENUE DE LA MONNAIE\, 34170 Castelnau-le-Lez\nWaze : https://waze.
+ com/ul?q=P.%20DES%20SPORTS%20CHABAN%20DELMAS%2C%20515%20AVENUE%20DE%20LA%2
+ 0MONNAIE%2C%2034170%20Castelnau-le-Lez&navigate=yes\nGoogle Maps : https:/
+ /www.google.com/maps/search/?api=1&query=P.%20DES%20SPORTS%20CHABAN%20DELM
+ AS%2C%20515%20AVENUE%20DE%20LA%20MONNAIE%2C%2034170%20Castelnau-le-Lez\nAp
+ pli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Montpellier Castelnau Volley-Ball 4
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA070-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270320T170000
+DTEND;TZID=Europe/Paris:20270320T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Le Cres Volley-Ball 2
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Le Cres Volley-Ball 2\nLieu : Gymnase Ferrari (Sete
+ )\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.4
+ 09352\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/se
+ arch/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.
+ io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Le Cres Volley-Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA072-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270327T200000
+DTEND;TZID=Europe/Paris:20270327T220000
+SUMMARY:🏐 🚗 SVBC 2 vs Perpignan Roussillon V.b 1
+LOCATION:Gymnase Alsina (Perpignan)\, 20 AVENUE DU PRESIDENT DOUMER\, 66000
+  Perpignan
+GEO:42.693629;2.885336
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nPerpi
+ gnan Roussillon V.b 1 reçoit Sete Volley-Ball Club 2\nLieu : Gymnase Alsi
+ na (Perpignan)\nAdresse : 20 AVENUE DU PRESIDENT DOUMER\, 66000 Perpignan\
+ nWaze : https://waze.com/ul?ll=42.693629\,2.885336&navigate=yes\nGoogle Ma
+ ps : https://www.google.com/maps/search/?api=1&query=42.693629\,2.885336\n
+ Appli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Perpignan Roussillon V.b 1
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA079-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270403T170000
+DTEND;TZID=Europe/Paris:20270403T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Volley Ball St Esteve
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Volley Ball St Esteve\nLieu : Gymnase Ferrari (Sete
+ )\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.4
+ 09352\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/se
+ arch/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.
+ io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Volley Ball St Esteve
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA083-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270424T210000
+DTEND;TZID=Europe/Paris:20270424T230000
+SUMMARY:🏐 🚗 SVBC 2 vs Gazelec Beziers Maraussan Volley-Ball
+LOCATION:Halle Aux Sports de Maraussan (Maraussan)\, 3 RUE DE REVEL\, 34370
+  Maraussan
+GEO:43.371423;3.151575
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ l'extérieur\nGazel
+ ec Beziers Maraussan Volley-Ball reçoit Sete Volley-Ball Club 2\nLieu : H
+ alle Aux Sports de Maraussan (Maraussan)\nAdresse : 3 RUE DE REVEL\, 34370
+  Maraussan\nWaze : https://waze.com/ul?ll=43.371423\,3.151575&navigate=yes
+ \nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.371423\
+ ,3.151575\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 SVBC 2 vs Gazelec Beziers Maraussan Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RMA088-amis-svbc-r1@garby-volley
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Paris:20270508T170000
+DTEND;TZID=Europe/Paris:20270508T190000
+SUMMARY:🏐 🏠 SVBC 2 vs Narbonne Volley 4
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 1 masculine · Occitanie Est\nÀ domicile\nSete Voll
+ ey-Ball Club 2 reçoit Narbonne Volley 4\nLieu : Gymnase Ferrari (Sete)\nA
+ dresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.40935
+ 2\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
+ /?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.io/g
+ arby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 SVBC 2 vs Narbonne Volley 4
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

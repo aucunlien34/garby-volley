@@ -220,6 +220,11 @@ for (const p of config.personnes) {
   const ics = construireICS({ ...base, nom: `Volley · ${p.prenom}`, matchs: matchs.filter(m => p.equipes.includes(m.equipe)) });
   // anciens agendas (ex. matthieu.ics et aude.ics, regroupés dans parents.ics) : toujours publiés pour les abonnements existants
   for (const f of [p.id, ...(p.anciensIcs || [])]) writeIfChanged(path.join(ICS, `${f}.ics`), ics);
+  // sous-menu par équipe (Amis) : un agenda par équipe en plus
+  if (p.parEquipe) for (const id of p.equipes) {
+    const eq = equipesMap.get(id);
+    if (eq) writeIfChanged(path.join(ICS, `equipe-${id}.ics`), construireICS({ ...base, nom: `Volley · ${eq.court} (${eq.libelle})`, matchs: matchs.filter(m => m.equipe === id) }));
+  }
 }
 
 // ---------- Annuaire des gymnases (11, 30, 34, 48, 66) : une fois par semaine, ou avec --gymnases ----------

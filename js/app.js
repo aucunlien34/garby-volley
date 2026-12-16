@@ -4,10 +4,11 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 18; // à augmenter avec CACHE dans sw.js
+const VERSION = 19; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
+  equipe: localStorage.getItem('equipe') || '', // sous-menu par équipe (Amis) : '' = toutes
   onglet: localStorage.getItem('onglet') || 'matchs',
   periode: 'avenir',
 };
@@ -40,22 +41,41 @@ async function demarrer() {
 
 // ---------- Filtre par personne ----------
 // menu dépliant : le choix en cours, puis la liste (Famille, Marion, Bastien, Parents, Amis) avec leurs équipes
+// personne choisie, si elle a un sous-menu par équipe (Amis)
+const personneParEquipe = () => { const p = D.personnes.get(etat.personne); return p?.parEquipe ? p : null; };
+const equipeChoisie = () => { const p = personneParEquipe(); return p && p.equipes.includes(etat.equipe) ? D.equipes.get(etat.equipe) : null; };
 function afficherPersonnes(ouvert = false) {
   const choix = [{ id: 'tous', prenom: 'Famille', detail: 'Tous les matchs de la famille' }, ...D.config.personnes.map(p => ({
     ...p, detail: [...new Set(p.equipes.map(id => D.equipes.get(id)?.court).filter(Boolean))].join(' · '),
   }))];
   const actuel = choix.find(p => p.id === etat.personne) || choix[0];
   const point = p => `<span class="point" style="--c:${p.couleur || 'var(--bleu)'}"></span>`;
-  $('#personnes').innerHTML = `<button class="menu-choix" data-menu aria-expanded="${ouvert}" aria-haspopup="listbox">${point(actuel)}<b>${esc(actuel.prenom)}</b><span class="fleche" aria-hidden="true">▾</span></button>
-    ${ouvert ? `<ul class="menu-liste" role="listbox">${choix.map(p => `<li role="option" aria-selected="${p.id === actuel.id}" data-personne="${p.id}">${point(p)}<span><b>${esc(p.prenom)}</b><small>${esc(p.detail)}</small></span>${p.id === actuel.id ? '<span class="coche">✓</span>' : ''}</li>`).join('')}</ul>` : ''}`;
+  const menu = (cle, titre, options, attr) => `<div class="menu"><button class="menu-choix" data-menu="${cle}" aria-expanded="${ouvert === cle}" aria-haspopup="listbox">${titre}<span class="fleche" aria-hidden="true">▾</span></button>
+    ${ouvert === cle ? `<ul class="menu-liste" role="listbox">${options.map(o => `<li role="option" aria-selected="${o.choisi}" ${attr}="${esc(o.id)}">${o.point || ''}<span><b>${esc(o.titre)}</b><small>${esc(o.detail)}</small></span>${o.choisi ? '<span class="coche">✓</span>' : ''}</li>`).join('')}</ul>` : ''}</div>`;
+  let html = menu('personne', `${point(actuel)}<b>${esc(actuel.prenom)}</b>`,
+    choix.map(p => ({ id: p.id, titre: p.prenom, detail: p.detail, point: point(p), choisi: p.id === actuel.id })), 'data-personne');
+  const p = personneParEquipe();
+  if (p) {
+    const eqs = p.equipes.map(id => D.equipes.get(id)).filter(Boolean);
+    const eqC = equipeChoisie();
+    html += menu('equipe', `<span class="sous" aria-hidden="true">↳</span><b>${esc(eqC ? eqC.court : 'Toutes les équipes')}</b>${eqC ? `<small class="menu-detail">${esc(eqC.libelle)}</small>` : ''}`,
+      [{ id: '', titre: 'Toutes les équipes', detail: `${eqs.length} équipes suivies`, choisi: !eqC }, ...eqs.map(e => ({ id: e.id, titre: e.court, detail: e.libelle, choisi: eqC?.id === e.id }))], 'data-equipe');
+  }
+  $('#personnes').innerHTML = html;
 }
 $('#personnes').addEventListener('click', e => {
   e.stopPropagation(); // sinon le clic d'ouverture refermerait aussitôt le menu
-  if (e.target.closest('[data-menu]')) { afficherPersonnes(!$('#personnes .menu-liste')); return; }
+  const m = e.target.closest('[data-menu]');
+  if (m) { afficherPersonnes(m.getAttribute('aria-expanded') === 'true' ? false : m.dataset.menu); return; }
   const b = e.target.closest('[data-personne]');
-  if (!b) return;
-  etat.personne = b.dataset.personne;
-  localStorage.setItem('personne', etat.personne);
+  const q = e.target.closest('[data-equipe]');
+  if (b) {
+    if (b.dataset.personne !== etat.personne) etat.equipe = '';
+    etat.personne = b.dataset.personne;
+    localStorage.setItem('personne', etat.personne);
+  } else if (q) etat.equipe = q.dataset.equipe;
+  else return;
+  localStorage.setItem('equipe', etat.equipe);
   afficherPersonnes();
   afficher();
 });
@@ -64,7 +84,7 @@ document.addEventListener('click', e => { if (D && $('#personnes .menu-liste') &
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && D && $('#personnes .menu-liste')) afficherPersonnes(); });
 // « Toute la famille » : sans les équipes suivies seulement par les Amis
 const deLaFamille = e => e.personnes.some(id => !D.personnes.get(id)?.horsFamille);
-const equipesVues = () => [...D.equipes.values()].filter(e => etat.personne === 'tous' ? deLaFamille(e) : e.personnes.includes(etat.personne));
+const equipesVues = () => { const eqC = equipeChoisie(); return eqC ? [eqC] : [...D.equipes.values()].filter(e => etat.personne === 'tous' ? deLaFamille(e) : e.personnes.includes(etat.personne)); };
 const matchsVus = () => { const ids = new Set(equipesVues().map(e => e.id)); return D.matchs.filter(m => ids.has(m.equipe)); };
 const pastilles = eq => eq.personnes.map(id => D.personnes.get(id)).filter(Boolean)
   .map(p => `<span class="pastille" style="--c:${p.couleur}">${esc(p.prenom)}</span>`).join('');
@@ -386,7 +406,9 @@ function vueAgendas() {
   return `<h2>S'abonner aux matchs</h2>
     <p class="note">L'agenda se met à jour tout seul : nouveaux matchs, changements d'horaire ou de salle, et score une fois le match joué. Rappel la veille de chaque match.</p>
     ${etat.personne === 'tous' ? carteAgenda('famille.ics', 'Toute la famille', 'Tous les matchs, avec le prénom dans le titre') : ''}
-    ${personnes.map(p => carteAgenda(`${p.id}.ics`, p.prenom, equipesDe(p), p.couleur)).join('')}
+    ${equipeChoisie() ? carteAgenda(`equipe-${equipeChoisie().id}.ics`, equipeChoisie().court, equipeChoisie().libelle, personnes[0].couleur)
+      : personnes.map(p => carteAgenda(`${p.id}.ics`, p.prenom, equipesDe(p), p.couleur)).join('')}
+    ${personneParEquipe() && !equipeChoisie() ? '<p class="note">Pour suivre une seule équipe, choisissez-la dans le menu sous « ' + esc(personneParEquipe().prenom) + ' ».</p>' : ''}
     <section class="carte aide"><b>📱 Sur iPhone</b><ol><li>Touchez « iPhone / iPad ».</li><li>Confirmez avec « S'abonner », puis « Ajouter ».</li></ol>
     <p>Pour régler la fréquence de mise à jour : Réglages › Calendrier › Comptes › Abonnements.</p></section>
     <section class="carte aide"><b>🤖 Sur Android</b><ol><li>Touchez « Android (Google Agenda) » : la page Google Agenda s'ouvre dans le navigateur. Elle doit être connectée au même compte Google que le téléphone.</li>
