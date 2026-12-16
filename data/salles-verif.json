@@ -178,5 +178,23 @@
   "lat": 43.556231,
   "lon": 3.876668,
   "verification": "Position vérifiée à la main (gymnase de la SAFER à Maurin, OpenStreetMap)"
+ },
+ "34340-gboudou": {
+  "nom": "Gymnase Louis Boudou",
+  "adresse": "Chemin de Trinquat (à côté du collège)",
+  "cp": "34340",
+  "ville": "Marseillan",
+  "lat": 43.363294,
+  "lon": 3.522303,
+  "verification": "Position vérifiée à la main (complexe sportif Louis Boudou, à côté du collège, OpenStreetMap)"
+ },
+ "0340038-gymnaseboudou": {
+  "nom": "Gymnase Louis Boudou",
+  "adresse": "Chemin de Trinquat (à côté du collège)",
+  "cp": "34340",
+  "ville": "Marseillan",
+  "lat": 43.363294,
+  "lon": 3.522303,
+  "verification": "Position vérifiée à la main (complexe sportif Louis Boudou, à côté du collège, OpenStreetMap)"
  }
 }

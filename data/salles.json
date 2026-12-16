@@ -81,13 +81,13 @@
  },
  {
   "code": "0340038-gymnaseboudou",
-  "nom": "Gymnase Boudou",
-  "adresse": "D32E8 - ROUTE DE FLORENSAC",
+  "nom": "Gymnase Louis Boudou",
+  "adresse": "Chemin de Trinquat (à côté du collège)",
   "cp": "34340",
   "ville": "Marseillan",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+  "lat": 43.363294,
+  "lon": 3.522303,
+  "verification": "Position vérifiée à la main (complexe sportif Louis Boudou, à côté du collège, OpenStreetMap)"
  },
  {
   "code": "0340040-halledessports",

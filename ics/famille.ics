@@ -632,19 +632,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CFEA008-marion-cf@garby-volley
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:🏐 Marion · ⏰? 🚗 Gigean vs Marseillan Junior
-LOCATION:Gymnase Boudou (Marseillan)\, D32E8 - ROUTE DE FLORENSAC\, 34340 M
- arseillan
+LOCATION:Gymnase Louis Boudou (Marseillan)\, Chemin de Trinquat (à côté 
+ du collège)\, 34340 Marseillan
+GEO:43.363294;3.522303
 DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur · heu
- re à confirmer\nMarseillan Junior reçoit Gigean\nLieu : Gymnase Boudou (
- Marseillan)\nAdresse : D32E8 - ROUTE DE FLORENSAC\, 34340 Marseillan\nWaze
-  : https://waze.com/ul?q=D32E8%20-%20ROUTE%20DE%20FLORENSAC%2C%2034340%20M
- arseillan&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?
- api=1&query=D32E8%20-%20ROUTE%20DE%20FLORENSAC%2C%2034340%20Marseillan\nAp
- pli : https://aucunlien34.github.io/garby-volley/
+ re à confirmer\nMarseillan Junior reçoit Gigean\nLieu : Gymnase Louis Bo
+ udou (Marseillan)\nAdresse : Chemin de Trinquat (à côté du collège)\, 
+ 34340 Marseillan\nWaze : https://waze.com/ul?ll=43.363294\,3.522303&naviga
+ te=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.3
+ 63294\,3.522303\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 Marion · ⏰? 🚗 Gigean vs Marseillan Junior
