@@ -1700,6 +1700,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CFEA014",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-30",
+   "heure": "16:00",
+   "dom": "Gigean",
+   "ext": "Meze",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-16"
+  },
+  {
    "code": "RMA052",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -1754,20 +1768,6 @@
    "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "CFEA014",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-01-30",
-   "heure": "",
-   "dom": "Gigean",
-   "ext": "Meze",
-   "domicile": true,
-   "lieu": "Halle Patrice Canayer (Gigean)",
-   "salle": "0340040-halledessports",
-   "scores": [],
-   "maj": "2026-12-15"
   },
   {
    "code": "BF2A007",
@@ -2196,6 +2196,20 @@
    "maj": "2026-12-15"
   },
   {
+   "code": "CFEA037",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-04-24",
+   "heure": "14:00",
+   "dom": "Gigean",
+   "ext": "Gignac",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-16"
+  },
+  {
    "code": "PMA083",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -2236,20 +2250,6 @@
    "salle": "0340030-halleauxsportsdemaraussan",
    "scores": [],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "CFEA037",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-04-24",
-   "heure": "",
-   "dom": "Gigean",
-   "ext": "Gignac",
-   "domicile": true,
-   "lieu": "Halle Patrice Canayer (Gigean)",
-   "salle": "0340040-halledessports",
-   "scores": [],
-   "maj": "2026-12-15"
   },
   {
    "code": "BF2R027",

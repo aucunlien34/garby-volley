@@ -215,6 +215,12 @@
   "lon": 4.008909,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
+ "34130-getangdelor": {
+  "adresse": "",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
  "34130-gjeanpaulbeugnot": {
   "adresse": "Avenue du Souvenir Francais",
   "lat": 43.623017,

@@ -1052,23 +1052,6 @@
   ]
  },
  {
-  "code": "34130-collegedeletangdelor",
-  "nom": "College de L'Etang de L'Or",
-  "adresse": "",
-  "cp": "34130",
-  "ville": "Mauguio",
-  "dep": "34",
-  "lat": 43.612093,
-  "lon": 4.007812,
-  "verification": "Localisée avec OpenStreetMap à partir du nom de la salle",
-  "feds": [
-   "FFVB"
-  ],
-  "clubs": [
-   "AS.sp. V.b Mauguio"
-  ]
- },
- {
   "code": "34130-gdeletangdelor",
   "nom": "Gymnase de L'Etang de L'Or",
   "adresse": "Rue Alexandre Dumas",
@@ -1078,6 +1061,23 @@
   "lat": 43.611268,
   "lon": 4.008909,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "AS.sp. V.b Mauguio"
+  ]
+ },
+ {
+  "code": "34130-getangdelor",
+  "nom": "Gymnase Etang de L'Or",
+  "adresse": "",
+  "cp": "34130",
+  "ville": "Mauguio",
+  "dep": "34",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)",
   "feds": [
    "FFVB"
   ],
@@ -1652,8 +1652,8 @@
   "clubs": []
  },
  {
-  "code": "34740-gymjacqueschiracvendargues",
-  "nom": "Gym Jacques Chirac Vendargues",
+  "code": "34740-gjacqueschirac",
+  "nom": "Gymnase Jacques Chirac",
   "adresse": "Rue de la Cave Cooperative",
   "cp": "34740",
   "ville": "Vendargues",
@@ -1662,15 +1662,9 @@
   "lon": 3.9718141,
   "verification": "GPS de volley34.fr",
   "feds": [
-   "FFVB",
    "FSGT"
   ],
-  "clubs": [
-   "Entente Castries Volley Ball"
-  ],
-  "autresNoms": [
-   "Gymnase Jacques Chirac"
-  ]
+  "clubs": []
  },
  {
   "code": "34350-gfrancoisegiroud",
