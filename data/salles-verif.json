@@ -97,5 +97,23 @@
   "nomsFfvb": [
    "Villeveyrac"
   ]
+ },
+ "0347099-gymnasen2": {
+  "nom": "Gymnase N°2",
+  "adresse": "Centre Omnisport, Avenue Paul Valéry",
+  "cp": "34800",
+  "ville": "Clermont-l'Hérault",
+  "lat": 43.633437,
+  "lon": 3.431562,
+  "verification": "Position vérifiée à la main (plus code JCMJ+9J Clermont-l'Hérault)"
+ },
+ "34800-gn2": {
+  "nom": "Gymnase N°2",
+  "adresse": "Centre Omnisport, Avenue Paul Valéry",
+  "cp": "34800",
+  "ville": "Clermont-l'Hérault",
+  "lat": 43.633437,
+  "lon": 3.431562,
+  "verification": "Position vérifiée à la main (plus code JCMJ+9J Clermont-l'Hérault)"
  }
 }

@@ -212,12 +212,12 @@
  {
   "code": "0347099-gymnasen2",
   "nom": "Gymnase N°2",
-  "adresse": "CENTRE OMNISPORT, AVENUE PAUL VALERY",
+  "adresse": "Centre Omnisport, Avenue Paul Valéry",
   "cp": "34800",
-  "ville": "Clermont L'Herault",
-  "lat": null,
-  "lon": null,
-  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+  "ville": "Clermont-l'Hérault",
+  "lat": 43.633437,
+  "lon": 3.431562,
+  "verification": "Position vérifiée à la main (plus code JCMJ+9J Clermont-l'Hérault)"
  },
  {
   "code": "0347228-gymnasebertaud",

@@ -157,21 +157,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:RMB040-bastien-r2@garby-volley
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Paris:20261121T180000
 DTEND;TZID=Europe/Paris:20261121T200000
 SUMMARY:🏐 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3
-LOCATION:Gymnase N°2 (Clermont L'Herault)\, CENTRE OMNISPORT\, AVENUE PAUL
-  VALERY\, 34800 Clermont L'Herault
+LOCATION:Gymnase N°2 (Clermont-l'Hérault)\, Centre Omnisport\, Avenue Pau
+ l Valéry\, 34800 Clermont-l'Hérault
+GEO:43.633437;3.431562
 DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ l'extérieur\nVBC C
  lermontais 2 reçoit Arago de Sete Volley-Ball 5\nRésultat : défaite 2-3
   contre VBC Clermontais 2 (18-25 25-14 24-26 25-17 15-8)\nLieu : Gymnase N
- °2 (Clermont L'Herault)\nAdresse : CENTRE OMNISPORT\, AVENUE PAUL VALERY\
- , 34800 Clermont L'Herault\nWaze : https://waze.com/ul?q=CENTRE%20OMNISPOR
- T%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault&navigate=y
- es\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=CENTRE%2
- 0OMNISPORT%2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault\n
- Appli : https://aucunlien34.github.io/garby-volley/
+ °2 (Clermont-l'Hérault)\nAdresse : Centre Omnisport\, Avenue Paul Valér
+ y\, 34800 Clermont-l'Hérault\nWaze : https://waze.com/ul?ll=43.633437\,3.
+ 431562&navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api
+ =1&query=43.633437\,3.431562\nAppli : https://aucunlien34.github.io/garby-
+ volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 🚗 Arago 5 vs VBC Clermontais 2 · ❌ 2-3

@@ -609,7 +609,7 @@
    "dom": "VBC Clermontais 1",
    "ext": "Arago de Sete Volley-Ball 4",
    "domicile": false,
-   "lieu": "Gymnase N°2 (Clermont L'Herault)",
+   "lieu": "Gymnase N°2 (Clermont-l'Hérault)",
    "salle": "0347099-gymnasen2",
    "scores": [
     {
@@ -621,7 +621,7 @@
      "detail": "25-20 25-19 25-22"
     }
    ],
-   "maj": "2026-12-06"
+   "maj": "2026-12-16"
   },
   {
    "code": "CXX004-CMX",
@@ -995,7 +995,7 @@
    "dom": "VBC Clermontais 2",
    "ext": "Arago de Sete Volley-Ball 5",
    "domicile": false,
-   "lieu": "Gymnase N°2 (Clermont L'Herault)",
+   "lieu": "Gymnase N°2 (Clermont-l'Hérault)",
    "salle": "0347099-gymnasen2",
    "scores": [
     {
@@ -1007,7 +1007,7 @@
      "detail": "18-25 25-14 24-26 25-17 15-8"
     }
    ],
-   "maj": "2026-12-02"
+   "maj": "2026-12-16"
   },
   {
    "code": "RFA028",
@@ -1864,10 +1864,10 @@
    "dom": "Clermont",
    "ext": "Arago Sete",
    "domicile": false,
-   "lieu": "Gymnase N°2 (Clermont L'Herault)",
+   "lieu": "Gymnase N°2 (Clermont-l'Hérault)",
    "salle": "0347099-gymnasen2",
    "scores": [],
-   "maj": "2026-12-15"
+   "maj": "2026-12-16"
   },
   {
    "code": "RFA057",

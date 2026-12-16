@@ -88,20 +88,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BF2A012-amis-arago-m13f@garby-volley
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261216T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Clermont
-LOCATION:Gymnase N°2 (Clermont L'Herault)\, CENTRE OMNISPORT\, AVENUE PAUL
-  VALERY\, 34800 Clermont L'Herault
+LOCATION:Gymnase N°2 (Clermont-l'Hérault)\, Centre Omnisport\, Avenue Pau
+ l Valéry\, 34800 Clermont-l'Hérault
+GEO:43.633437;3.431562
 DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
  ure à confirmer\nClermont reçoit Arago Sete\nLieu : Gymnase N°2 (Clermo
- nt L'Herault)\nAdresse : CENTRE OMNISPORT\, AVENUE PAUL VALERY\, 34800 Cle
- rmont L'Herault\nWaze : https://waze.com/ul?q=CENTRE%20OMNISPORT%2C%20AVEN
- UE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault&navigate=yes\nGoogle 
- Maps : https://www.google.com/maps/search/?api=1&query=CENTRE%20OMNISPORT%
- 2C%20AVENUE%20PAUL%20VALERY%2C%2034800%20Clermont%20L'Herault\nAppli : htt
- ps://aucunlien34.github.io/garby-volley/
+ nt-l'Hérault)\nAdresse : Centre Omnisport\, Avenue Paul Valéry\, 34800 C
+ lermont-l'Hérault\nWaze : https://waze.com/ul?ll=43.633437\,3.431562&navi
+ gate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43
+ .633437\,3.431562\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Clermont
