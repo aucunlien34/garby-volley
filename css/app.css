@@ -18,6 +18,11 @@ button { font: inherit; color: inherit; }
 .titre img { border-radius: 8px; }
 .titre h1 { font-size: 1.15rem; margin: 0; }
 .saison { margin-left: auto; color: var(--doux); font-size: .85rem; }
+.btn-maj { flex: none; width: 36px; height: 36px; margin-left: 6px; border: 1px solid var(--ligne); border-radius: 50%; background: var(--fond); color: var(--texte); font-size: 1.15rem; line-height: 1; cursor: pointer; }
+.btn-maj.tourne { animation: tourne 1s linear infinite; color: var(--bleu); }
+@keyframes tourne { to { transform: rotate(360deg); } }
+.cle { display: flex; gap: 8px; }
+.cle input { flex: 1; min-width: 0; border: 1px solid var(--ligne); background: var(--fond); color: var(--texte); border-radius: 10px; padding: 7px 10px; font: inherit; }
 .personnes { display: flex; gap: 6px; overflow-x: auto; padding-top: 8px; scrollbar-width: none; }
 .personnes::-webkit-scrollbar { display: none; }
 .puce { flex: none; border: 1.5px solid var(--ligne); background: var(--carte); border-radius: 999px; padding: 5px 12px; font-size: .92rem; cursor: pointer; }
