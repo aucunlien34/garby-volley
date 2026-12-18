@@ -121,6 +121,16 @@
    "nomsFed": [
     "Arago Sete"
    ]
+  },
+  {
+   "id": "amis-gigean-r2f",
+   "fed": "FFVB",
+   "court": "Gigean R2",
+   "libelle": "Régionale 2 féminine · Occitanie Est",
+   "personnes": [
+    "amis"
+   ],
+   "nomsFed": []
   }
  ],
  "matchs": [
