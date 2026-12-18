@@ -1462,10 +1462,18 @@
    "domicile": false,
    "lieu": "Salle Polyvalente (Vailhauquès)",
    "salle": "V34-VAILHAUQUES_SALLE_POLYV",
-   "scores": [],
+   "scores": [
+    {
+     "dom": "VCV/Jack'Ass",
+     "ext": "ASVG/Club Dorothée",
+     "sd": 0,
+     "se": 3,
+     "detail": "12-25 13-25 16-25"
+    }
+   ],
    "reporte": false,
    "dateOrigine": "2026-12-17",
-   "maj": "2026-12-02"
+   "maj": "2026-12-18"
   },
   {
    "code": "2027-M000411",

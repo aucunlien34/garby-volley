@@ -488,20 +488,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-M000431-club-dorothee@garby-volley
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Paris:20261217T204500
 DTEND;TZID=Europe/Paris:20261217T224500
-SUMMARY:🏐 Bastien & Parents · 🚗 Club Dorothée vs VCV/Jack'Ass
+SUMMARY:🏐 Bastien & Parents · 🚗 Club Dorothée vs VCV/Jack'Ass · 
+ ✅ 3-0
 LOCATION:Salle Polyvalente (Vailhauquès)\, 34570 Vailhauquès
 GEO:43.669099;3.717802
 DESCRIPTION:FSGT 34 · ASVG\nÀ l'extérieur\nVCV/Jack'Ass reçoit ASVG/Clu
- b Dorothée\nLieu : Salle Polyvalente (Vailhauquès)\nAdresse : 34570 Vail
- hauquès\nWaze : https://waze.com/ul?ll=43.669099\,3.717802&navigate=yes\n
- Google Maps : https://www.google.com/maps/search/?api=1&query=43.669099\,3
- .717802\nAppli : https://aucunlien34.github.io/garby-volley/
+ b Dorothée\nRésultat : victoire 3-0 contre VCV/Jack'Ass (12-25 13-25 16-
+ 25)\nLieu : Salle Polyvalente (Vailhauquès)\nAdresse : 34570 Vailhauquès
+ \nWaze : https://waze.com/ul?ll=43.669099\,3.717802&navigate=yes\nGoogle M
+ aps : https://www.google.com/maps/search/?api=1&query=43.669099\,3.717802\
+ nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Bastien & Parents · 🚗 Club Dorothée vs VCV/Jack'Ass
+DESCRIPTION:🏐 Bastien & Parents · 🚗 Club Dorothée vs VCV/Jack'Ass 
+ · ✅ 3-0
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

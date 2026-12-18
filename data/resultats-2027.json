@@ -1365,25 +1365,25 @@
      {
       "rang": 1,
       "nom": "ASVG/Club Dorothée",
-      "pts": 12,
-      "j": 4,
-      "g": 4,
+      "pts": 15,
+      "j": 5,
+      "g": 5,
       "p": 0,
       "f": 0,
-      "ds": 8,
-      "dp": 92,
+      "ds": 11,
+      "dp": 126,
       "nous": true
      },
      {
       "rang": 2,
       "nom": "VCV/Jack'Ass",
       "pts": 10,
-      "j": 5,
+      "j": 6,
       "g": 2,
-      "p": 3,
+      "p": 4,
       "f": 0,
-      "ds": 1,
-      "dp": 4,
+      "ds": -2,
+      "dp": -30,
       "nous": false
      },
      {
@@ -1491,6 +1491,17 @@
       "brut": "",
       "code": "2027-M000399",
       "date": "2026-12-08"
+     },
+     {
+      "journee": "J7",
+      "dom": "VCV/Jack'Ass",
+      "ext": "ASVG/Club Dorothée",
+      "sd": 0,
+      "se": 3,
+      "detail": "12-25 13-25 16-25",
+      "brut": "",
+      "code": "2027-M000431",
+      "date": "2026-12-17"
      }
     ],
     "autres": [
