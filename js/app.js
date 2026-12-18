@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 20; // à augmenter avec CACHE dans sw.js
+const VERSION = 21; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -471,58 +471,51 @@ async function verifierVersion(manuel = false) {
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') verifierVersion(); });
 setTimeout(verifierVersion, 3000);
-// ---------- Mise à jour des données (bouton ⟳ de l'en-tête), comme ASVG ----------
+// ---------- Mise à jour des données (bouton ⟳ de l'en-tête), pour tout le monde ----------
 // Le robot (GitHub Actions) interroge volley34.fr et ffvbbeach.org toutes les heures et publie data/ et ics/.
-// Sans clé : ⟳ recharge tout de suite les dernières données publiées.
-// Avec une clé GitHub enregistrée sur l'appareil : ⟳ lance le robot, suit son avancement puis recharge les données.
-const GH = { owner: 'aucunlien34', repo: 'garby-volley', workflow: 'sync.yml' };
-const cleRobot = () => localStorage.getItem('garby-cle') || '';
-async function gh(chemin, opts = {}, cle = cleRobot()) {
-  let r;
-  try {
-    r = await fetch(`https://api.github.com/repos/${GH.owner}/${GH.repo}/${chemin}`, { ...opts, cache: 'no-store', headers: { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(cle ? { Authorization: `Bearer ${cle}` } : {}) } });
-  } catch { throw new Error('GitHub injoignable (connexion internet ?)'); }
-  if (!r.ok) {
-    if (r.status === 401) throw new Error('clé invalide ou expirée');
-    if (r.status === 403 || r.status === 404) throw new Error('la clé ne peut pas lancer le robot (dépôt garby-volley, permission « Actions : Read and write »)');
-    throw new Error(`GitHub ${r.status}`);
-  }
-  return r.status === 204 ? null : r.json();
-}
+// ⟳ appelle un webhook de Home Assistant (garby.synology.me) qui garde la clé GitHub et lance le robot
+// (au plus une fois toutes les 5 min) ; l'appli suit le robot par l'API publique de GitHub puis recharge les données.
+// Relais injoignable (ex. Wi-Fi de la maison, sans boucle NAT) : les dernières données publiées sont rechargées.
+const ROBOT = { webhook: 'https://garby.synology.me/api/webhook/garby-volley-robot-27a31d61248dfa519a', runs: 'https://api.github.com/repos/aucunlien34/garby-volley/actions/workflows/sync.yml/runs?per_page=5' };
+const pause = ms => new Promise(ok => setTimeout(ok, ms));
 const depuisQuand = t => { const m = Math.round((Date.now() - Date.parse(t)) / 60000); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : `il y a ${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`; };
-let majEnCours = false;
-async function rechargerDonnees() {
-  await demarrer();
-  chargeA = Date.now();
+async function passagesRobot() {
+  const r = await fetch(ROBOT.runs, { cache: 'no-store', headers: { Accept: 'application/vnd.github+json' } });
+  if (!r.ok) throw new Error(`GitHub ${r.status}`);
+  return (await r.json()).workflow_runs || [];
 }
+let majEnCours = false;
+async function rechargerDonnees() { await demarrer(); chargeA = Date.now(); }
 async function majDonnees() {
   if (majEnCours) return toast('Mise à jour déjà en cours…');
   majEnCours = true;
   const btn = $('#btnMaj'); btn.classList.add('tourne');
   try {
-    if (!cleRobot()) {
+    const depuis = Date.now();
+    try {
+      await fetch(ROBOT.webhook, { method: 'POST', mode: 'no-cors', cache: 'no-store', signal: AbortSignal.timeout(6000) });
+    } catch {
       await rechargerDonnees();
-      // dernier passage du robot (API publique, sans clé)
       let quand = '';
-      try { const r = (await gh(`actions/workflows/${GH.workflow}/runs?per_page=1&status=success`, {}, ''))?.workflow_runs?.[0]; if (r) quand = ` · robot passé ${depuisQuand(r.updated_at)}`; } catch { /* rien */ }
-      toast(`✔ Données rechargées${quand}`);
+      try { const r = (await passagesRobot()).find(x => x.conclusion === 'success'); if (r) quand = ` (robot passé ${depuisQuand(r.updated_at)})`; } catch { /* rien */ }
+      toast(`Robot injoignable d'ici (Wi-Fi de la maison ?) : données rechargées${quand}`);
       return;
     }
-    const depuis = Date.now() - 60000;
-    await gh(`actions/workflows/${GH.workflow}/dispatches`, { method: 'POST', body: JSON.stringify({ ref: 'main' }) });
     toast('Robot lancé : FFVB et volley34 interrogés (2 à 4 min)…');
-    const fin = Date.now() + 10 * 60000;
+    // le passage lancé (ou, si un autre vient d'être lancé il y a moins de 5 min, celui-là)
+    const fin = Date.now() + 8 * 60000;
     let run = null;
     while (Date.now() < fin) {
-      await new Promise(ok => setTimeout(ok, 15000));
-      const l = await gh(`actions/workflows/${GH.workflow}/runs?event=workflow_dispatch&per_page=5`);
-      run = (l?.workflow_runs || []).find(x => Date.parse(x.created_at) >= depuis) || null;
+      await pause(20000);
+      try { run = (await passagesRobot()).find(x => Date.parse(x.created_at) >= depuis - 5 * 60000) || null; } catch { run = null; }
+      if (!run && Date.now() - depuis > 90000) break; // rien de lancé : relais pas encore actif ou en panne
       if (run?.status === 'completed') break;
     }
-    if (!run || run.status !== 'completed') { toast('Le robot tourne encore : touchez ⟳ dans quelques minutes'); return; }
-    if (run.conclusion !== 'success') { toast(`Le robot a échoué (${run.conclusion})`); return; }
+    if (!run) { await rechargerDonnees(); toast('Le robot n’a pas démarré : données rechargées'); return; }
+    if (run.status !== 'completed') { toast('Le robot tourne encore : touchez ⟳ dans quelques minutes'); return; }
+    if (run.conclusion !== 'success') { await rechargerDonnees(); toast(`Le robot a échoué (${run.conclusion}) : données rechargées`); return; }
     toast('Robot terminé, publication des données…');
-    await new Promise(ok => setTimeout(ok, 45000)); // délai de mise en ligne GitHub Pages
+    await pause(45000); // délai de mise en ligne GitHub Pages
     await rechargerDonnees();
     toast('✔ Données à jour');
   } catch (e) {
@@ -533,27 +526,9 @@ async function majDonnees() {
   }
 }
 $('#btnMaj').addEventListener('click', majDonnees);
-function carteRobot() {
-  const cle = cleRobot();
-  return `<section class="carte aide"><b>⟳ Mise à jour des données</b>
-    <p>Le robot interroge la FFVB et volley34 toutes les heures. Le bouton ⟳ en haut recharge tout de suite ce qu'il a publié.</p>
-    ${cle ? `<p>✔ Clé enregistrée sur cet appareil : ⟳ lance aussi le robot (2 à 4 min) puis recharge les données.</p><button class="btn" data-cle-retirer>Retirer la clé</button>`
-      : `<details><summary>Lancer le robot depuis ce téléphone (clé GitHub)</summary>
-      <p>Créez sur github.com une clé « fine-grained token » limitée au dépôt <b>${GH.owner}/${GH.repo}</b>, avec la permission <em>Actions : Read and write</em>, puis collez-la ici. Elle reste sur cet appareil.</p>
-      <div class="cle"><input type="password" id="cleRobot" autocomplete="off" placeholder="github_pat_…"><button class="btn" data-cle-enregistrer>Enregistrer</button></div></details>`}</section>`;
-}
-document.addEventListener('click', async e => {
-  if (e.target.closest('[data-cle-retirer]')) { localStorage.removeItem('garby-cle'); toast('Clé retirée'); afficher(); return; }
-  if (!e.target.closest('[data-cle-enregistrer]')) return;
-  const cle = ($('#cleRobot')?.value || '').replace(/\s+/g, '');
-  if (!cle) return toast('Collez la clé GitHub');
-  try {
-    await gh(`actions/workflows/${GH.workflow}`, {}, cle); // vérifie l'accès au robot
-    localStorage.setItem('garby-cle', cle);
-    toast('✔ Clé enregistrée : ⟳ lance maintenant le robot');
-    afficher();
-  } catch (err) { toast('Clé refusée : ' + err.message); }
-});
+const carteRobot = () => `<section class="carte aide"><b>⟳ Mise à jour des données</b>
+  <p>Le robot interroge la FFVB et volley34 toutes les heures. Le bouton ⟳ en haut le lance tout de suite (2 à 4 min), puis recharge les données.</p>
+  <p>À la maison en Wi-Fi, le lancement peut être impossible : ⟳ recharge alors les dernières données publiées. En 4G, il marche toujours.</p></section>`;
 // bouton du pied de page
 function majManuelle() { toast('Recherche d’une mise à jour…'); verifierVersion(true); }
 demarrer();
