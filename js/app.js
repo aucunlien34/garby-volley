@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 21; // à augmenter avec CACHE dans sw.js
+const VERSION = 22; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -27,6 +27,7 @@ async function demarrer() {
       salles: new Map(salles.map(x => [x.code, x])),
       personnes: new Map(config.personnes.map(p => [p.id, p])),
     };
+    appliquerSurnoms();
     // ancien choix (Matthieu ou Aude) → Parents
     const regroupe = config.personnes.find(p => p.anciensIcs?.includes(etat.personne));
     if (regroupe) etat.personne = regroupe.id;
@@ -38,6 +39,32 @@ async function demarrer() {
     $('#vue').innerHTML = `<p class="vide">Impossible de charger les données.<br><small>${esc(e.message)}</small></p>`;
   }
 }
+
+// ---------- Surnoms des équipes (réglage local, sur cet appareil seulement) ----------
+const lireSurnoms = () => { try { return JSON.parse(localStorage.getItem('surnoms') || '{}'); } catch { return {}; } };
+function appliquerSurnoms() {
+  const s = lireSurnoms();
+  for (const e of D.equipes.values()) { e.nomOfficiel ??= e.court; e.court = (s[e.id] || '').trim() || e.nomOfficiel; }
+}
+function vueReglages() {
+  const s = lireSurnoms();
+  const eqs = [...D.equipes.values()];
+  return `<h2>Réglages</h2>
+    <section class="carte surnoms"><b>Surnoms des équipes</b>
+    <p class="note">Le surnom remplace le nom de l'équipe partout dans l'appli. Il est enregistré sur cet appareil seulement ; les agendas abonnés gardent les noms officiels. Laisser vide pour revenir au nom d'origine.</p>
+    ${eqs.map(e => `<label class="surnom"><span><b>${esc(e.nomOfficiel)}</b><small>${esc(e.libelle)}</small></span>
+      <input type="text" maxlength="30" data-surnom="${esc(e.id)}" value="${esc(s[e.id] || '')}" placeholder="${esc(e.nomOfficiel)}" autocomplete="off"></label>`).join('')}
+    ${Object.keys(s).length ? '<button class="btn" data-surnoms-effacer>Effacer tous les surnoms</button>' : ''}</section>
+    <button class="btn plein" data-onglet-retour>Retour aux matchs</button>`;
+}
+function enregistrerSurnom(id, valeur) {
+  const s = lireSurnoms();
+  if (valeur.trim()) s[id] = valeur.trim(); else delete s[id];
+  localStorage.setItem('surnoms', JSON.stringify(s));
+  appliquerSurnoms();
+  afficherPersonnes();
+}
+$('#btnReglages').addEventListener('click', () => { etat.onglet = 'reglages'; localStorage.setItem('onglet', etat.onglet); afficher(); window.scrollTo(0, 0); });
 
 // ---------- Filtre par personne ----------
 // menu dépliant : le choix en cours, puis la liste (Famille, Marion, Bastien, Parents, Amis) avec leurs équipes
@@ -100,7 +127,7 @@ document.querySelector('.onglets').addEventListener('click', e => {
 });
 function afficher() {
   document.querySelectorAll('.onglets button').forEach(b => (b.dataset.onglet === etat.onglet ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current')));
-  const vues = { matchs: vueMatchs, resultats: vueResultats, lieux: vueSalles, agendas: vueAgendas };
+  const vues = { matchs: vueMatchs, resultats: vueResultats, lieux: vueSalles, agendas: vueAgendas, reglages: vueReglages };
   $('#vue').innerHTML = bandeauInstallation() + (vues[etat.onglet] || vueMatchs)() + piedDePage();
 }
 
@@ -376,6 +403,11 @@ function afficherAnnuaire() {
 $('#vue').addEventListener('input', e => {
   if (e.target.id === 'annu-q') { filtreAnnu.q = e.target.value; afficherAnnuaire(); }
   if (e.target.id === 'annu-dep') { filtreAnnu.dep = e.target.value; afficherAnnuaire(); }
+  if (e.target.dataset.surnom) enregistrerSurnom(e.target.dataset.surnom, e.target.value);
+});
+$('#vue').addEventListener('click', e => {
+  if (e.target.closest('[data-surnoms-effacer]') && confirm('Effacer tous les surnoms ?')) { localStorage.removeItem('surnoms'); appliquerSurnoms(); afficherPersonnes(); afficher(); }
+  if (e.target.closest('[data-onglet-retour]')) { etat.onglet = 'matchs'; localStorage.setItem('onglet', etat.onglet); afficher(); window.scrollTo(0, 0); }
 });
 
 // ---------- Agendas ----------
