@@ -529,6 +529,27 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:CFEA008-marion-cf@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270109T130000
+DTEND;TZID=Europe/Paris:20270109T150000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Marseillan Junior
+LOCATION:Gymnase Louis Boudou (Marseillan)\, Chemin de Trinquat (à côté 
+ du collège)\, 34340 Marseillan
+GEO:43.363294;3.522303
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nMarse
+ illan Junior reçoit Gigean\nLieu : Gymnase Louis Boudou (Marseillan)\nAdr
+ esse : Chemin de Trinquat (à côté du collège)\, 34340 Marseillan\nWaze
+  : https://waze.com/ul?ll=43.363294\,3.522303&navigate=yes\nGoogle Maps : 
+ https://www.google.com/maps/search/?api=1&query=43.363294\,3.522303\nAppli
+  : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Marseillan Junior
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:RMB060-bastien-r2@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270109T200000
@@ -634,23 +655,24 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CFEA008-marion-cf@garby-volley
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:🏐 Marion · ⏰? 🚗 Gigean vs Marseillan Junior
-LOCATION:Gymnase Louis Boudou (Marseillan)\, Chemin de Trinquat (à côté 
- du collège)\, 34340 Marseillan
-GEO:43.363294;3.522303
-DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur · heu
- re à confirmer\nMarseillan Junior reçoit Gigean\nLieu : Gymnase Louis Bo
- udou (Marseillan)\nAdresse : Chemin de Trinquat (à côté du collège)\, 
- 34340 Marseillan\nWaze : https://waze.com/ul?ll=43.363294\,3.522303&naviga
- te=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.3
- 63294\,3.522303\nAppli : https://aucunlien34.github.io/garby-volley/
+UID:RFB011-RFX-marion-cdf@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:🏐 Marion · ⏰? 🚗 Gigean vs Marseille Volley 13\, Montelimar
+  Volley
+LOCATION:Marguerite Duras (Montelimar)\, 60 ROUTE D\, 26200 Montelimar
+DESCRIPTION:Coupe puis Challenge de France M18 féminin · Challenge de Fra
+ nce · tour 4 (triangulaire)\nÀ l'extérieur · heure à confirmer\nAdver
+ saires : Marseille Volley 13\, Montelimar Volley\nLieu : Marguerite Duras 
+ (Montelimar)\nAdresse : 60 ROUTE D\, 26200 Montelimar\nWaze : https://waze
+ .com/ul?q=60%20ROUTE%20D%2C%2026200%20Montelimar&navigate=yes\nGoogle Maps
+  : https://www.google.com/maps/search/?api=1&query=60%20ROUTE%20D%2C%20262
+ 00%20Montelimar\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Marion · ⏰? 🚗 Gigean vs Marseillan Junior
+DESCRIPTION:🏐 Marion · ⏰? 🚗 Gigean vs Marseille Volley 13\, Montel
+ imar Volley
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -695,14 +717,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:RMB073-bastien-r2@garby-volley
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Paris:20270130T200000
-DTEND;TZID=Europe/Paris:20270130T220000
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270130T180000
+DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:🏐 Bastien · 🏠 Arago 5 vs Claira Salanque Volley-Ball
-LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
 GEO:43.416075;3.671361
 DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
- Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Maurice Vie
+ Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Louis Marty
   (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/
  ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.c
  om/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien
@@ -737,21 +759,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:CFEA017-marion-cf@garby-volley
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-SUMMARY:🏐 Marion · ⏰? 🚗 Gigean vs Sete VBC
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270227T140000
+DTEND;TZID=Europe/Paris:20270227T160000
+SUMMARY:🏐 Marion · 🚗 Gigean vs Sete VBC
 LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
 GEO:43.409352;3.699162
-DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur · heu
- re à confirmer\nSete VBC reçoit Gigean\nLieu : Gymnase Ferrari (Sete)\nA
- dresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.40935
- 2\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/search
- /?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.io/g
- arby-volley/
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ l'extérieur\nSete 
+ VBC reçoit Gigean\nLieu : Gymnase Ferrari (Sete)\nAdresse : 2 RUE BAUDIN\
+ , 34200 Sete\nWaze : https://waze.com/ul?ll=43.409352\,3.699162&navigate=y
+ es\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.40935
+ 2\,3.699162\nAppli : https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 Marion · ⏰? 🚗 Gigean vs Sete VBC
+DESCRIPTION:🏐 Marion · 🚗 Gigean vs Sete VBC
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
@@ -836,26 +857,6 @@ TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:CFEA026-marion-cf@garby-volley
-DTSTAMP:20261215T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:🏐 Marion · ⏰? 🏠 Gigean vs Clermont
-LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
-GEO:43.494141;3.708543
-DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ domicile · heure 
- à confirmer\nGigean reçoit Clermont\nLieu : Halle Patrice Canayer (Gigea
- n)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com/ul
- ?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.com
- /maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlien34
- .github.io/garby-volley/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🏐 Marion · ⏰? 🏠 Gigean vs Clermont
-TRIGGER:-PT24H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:RMB086-bastien-r2@garby-volley
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Paris:20270313T200000
@@ -872,6 +873,26 @@ DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🏐 Bastien · 🏠 Arago 5 vs Ales Agglo Volley Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:CFEA026-marion-cf@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270314T110000
+DTEND;TZID=Europe/Paris:20270314T130000
+SUMMARY:🏐 Marion · 🏠 Gigean vs Clermont
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Juniors/Cadettes féminines · Hérault\nÀ domicile\nGigean re
+ çoit Clermont\nLieu : Halle Patrice Canayer (Gigean)\nAdresse : Rue Paul 
+ Langevin\, 34770 Gigean\nWaze : https://waze.com/ul?ll=43.494141\,3.708543
+ &navigate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&que
+ ry=43.494141\,3.708543\nAppli : https://aucunlien34.github.io/garby-volley
+ /
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 Marion · 🏠 Gigean vs Clermont
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT

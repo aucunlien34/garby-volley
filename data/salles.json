@@ -40,6 +40,26 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  {
+  "code": "0264643-margueriteduras",
+  "nom": "Marguerite Duras",
+  "adresse": "60 ROUTE D",
+  "cp": "26200",
+  "ville": "Montelimar",
+  "lat": null,
+  "lon": null,
+  "verification": "Adresse de l'annuaire FFVB (non localisée : lien sur l'adresse)"
+ },
+ {
+  "code": "0306996-gymnasedelaprairie",
+  "nom": "Gymnase de la Prairie",
+  "adresse": "Complexe sportif La Prairie, 177 chemin des Sports",
+  "cp": "30100",
+  "ville": "Ales",
+  "lat": 44.119033,
+  "lon": 4.090126,
+  "verification": "Complexe sportif La Prairie localisé avec OpenStreetMap"
+ },
+ {
   "code": "0306996-halledessportsdeclaviere",
   "nom": "Halle des Sports de Claviere",
   "adresse": "14, AVENUE VINCENT D'INDY",
@@ -48,6 +68,26 @@
   "lat": 44.134334,
   "lon": 4.092885,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0307732-gymnasegastonlessut",
+  "nom": "Gymnase Gaston Lessut",
+  "adresse": "102 rue de Mascard",
+  "cp": "30900",
+  "ville": "Nimes",
+  "lat": 43.815696,
+  "lon": 4.330324,
+  "verification": "Gymnase Gaston Lessut localisé avec OpenStreetMap"
+ },
+ {
+  "code": "0340015-gymnaselapresidente",
+  "nom": "Gymnase la Presidente",
+  "adresse": "Avenue Pierre de Coubertin",
+  "cp": "34500",
+  "ville": "Beziers",
+  "lat": 43.337424,
+  "lon": 3.194939,
+  "verification": "Gymnase de La Présidente localisé avec OpenStreetMap"
  },
  {
   "code": "0340015-gymnaselucieaubrac",
@@ -378,6 +418,16 @@
   "lat": 42.676823,
   "lon": 2.941114,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
+ {
+  "code": "0842425-lagraviere",
+  "nom": "Gymnase de la Gravière",
+  "adresse": "Avenue Charles de Gaulle",
+  "cp": "84130",
+  "ville": "Le Pontet",
+  "lat": 43.959399,
+  "lon": 4.855491,
+  "verification": "Gymnase de la Gravière localisé avec OpenStreetMap"
  },
  {
   "code": "34560-gmunicipal",

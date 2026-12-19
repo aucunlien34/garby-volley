@@ -4,7 +4,7 @@
 import { norm, cleanSpaces, joliNom } from '../js/core.js';
 
 const BASE = 'https://www.ffvbbeach.org/ffvbapp';
-const UA = 'garby-volley/1.0 (+https://github.com/aucunlien34/garby-volley)';
+const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 const latin1 = new TextDecoder('latin1');
 const pause = ms => new Promise(r => setTimeout(r, ms));
 

@@ -130,7 +130,9 @@
    "personnes": [
     "amis"
    ],
-   "nomsFed": []
+   "nomsFed": [
+    "AS Volley Gigeanais"
+   ]
   }
  ],
  "matchs": [
@@ -156,6 +158,29 @@
     }
    ],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB007",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-09-19",
+   "heure": "17:00",
+   "dom": "Entente Castries Volley Ball 2",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase Babeth Bertaud (Castries)",
+   "salle": "0347228-gymnasebertaud",
+   "scores": [
+    {
+     "dom": "Entente Castries Volley Ball 2",
+     "ext": "AS Volley Gigeanais",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-13 25-22 25-15"
+    }
+   ],
+   "maj": "2026-12-19"
   },
   {
    "code": "RMB001",
@@ -345,6 +370,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFB013",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-10-03",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Montpellier Castelnau Volley-Ball 1",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Montpellier Castelnau Volley-Ball 1",
+     "sd": 0,
+     "se": 3,
+     "forfait": false,
+     "detail": "15-25 21-25 25-27"
+    }
+   ],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "RMB008",
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
@@ -527,6 +575,29 @@
     }
    ],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB024",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-10-11",
+   "heure": "11:00",
+   "dom": "Asljcroix Argent Montpellier 3",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase Alain Colas (Montpellier)",
+   "salle": "0344410-gymnasealaincolas",
+   "scores": [
+    {
+     "dom": "Asljcroix Argent Montpellier 3",
+     "ext": "AS Volley Gigeanais",
+     "sd": 2,
+     "se": 3,
+     "forfait": false,
+     "detail": "25-19 23-25 25-22 23-25 14-16"
+    }
+   ],
+   "maj": "2026-12-19"
   },
   {
    "code": "RFT001-RFX",
@@ -738,6 +809,29 @@
     }
    ],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB032",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-11-07",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Volley Ball Generac",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Volley Ball Generac",
+     "sd": 1,
+     "se": 3,
+     "forfait": false,
+     "detail": "21-25 27-25 22-25 18-25"
+    }
+   ],
+   "maj": "2026-12-19"
   },
   {
    "code": "RMB034",
@@ -1066,6 +1160,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFB041",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-11-22",
+   "heure": "11:00",
+   "dom": "Nimes Volley-Ball 2",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase Gaston Lessut (Nimes)",
+   "salle": "0307732-gymnasegastonlessut",
+   "scores": [
+    {
+     "dom": "Nimes Volley-Ball 2",
+     "ext": "AS Volley Gigeanais",
+     "sd": 3,
+     "se": 1,
+     "forfait": false,
+     "detail": "25-23 21-25 25-16 25-8"
+    }
+   ],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "2027-M000419",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1180,6 +1297,29 @@
     }
    ],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB051",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-11-28",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Agde Volley Ball 2",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [
+    {
+     "dom": "AS Volley Gigeanais",
+     "ext": "Agde Volley Ball 2",
+     "sd": 3,
+     "se": 2,
+     "forfait": false,
+     "detail": "23-25 14-25 25-14 27-25 15-10"
+    }
+   ],
+   "maj": "2026-12-19"
   },
   {
    "code": "RMA034",
@@ -1343,6 +1483,29 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFB058",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2026-12-05",
+   "heure": "20:00",
+   "dom": "Beziers Volley 4",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase la Presidente (Beziers)",
+   "salle": "0340015-gymnaselapresidente",
+   "scores": [
+    {
+     "dom": "Beziers Volley 4",
+     "ext": "AS Volley Gigeanais",
+     "sd": 3,
+     "se": 0,
+     "forfait": false,
+     "detail": "25-17 25-15 25-15"
+    }
+   ],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "2027-M000399",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1502,6 +1665,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CFEA008",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-09",
+   "heure": "13:00",
+   "dom": "Marseillan Junior",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Louis Boudou (Marseillan)",
+   "salle": "0340038-gymnaseboudou",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "PMA044",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -1528,6 +1705,20 @@
    "salle": "0114939-palaisdutravail",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB070",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-01-09",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Volley Ball St Esteve",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "RMB060",
@@ -1572,6 +1763,20 @@
    "reporte": false,
    "dateOrigine": "2027-01-13",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "BF2A002",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-01-16",
+   "heure": "16:00",
+   "dom": "Meze 2",
+   "ext": "Arago Sete",
+   "domicile": false,
+   "lieu": "Gymnase Gerard Rigal (Meze)",
+   "salle": "0345657-gymnasegerardrigal",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "PMA047",
@@ -1644,18 +1849,18 @@
    "maj": "2026-12-15"
   },
   {
-   "code": "BF2A002",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-01-16",
-   "heure": "",
-   "dom": "Meze 2",
-   "ext": "Arago Sete",
+   "code": "RFB075",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-01-17",
+   "heure": "15:00",
+   "dom": "Perpignan Roussillon V.b 2",
+   "ext": "AS Volley Gigeanais",
    "domicile": false,
-   "lieu": "Gymnase Gerard Rigal (Meze)",
-   "salle": "0345657-gymnasegerardrigal",
+   "lieu": "Gymnase Alsina (Perpignan)",
+   "salle": "0668467-gymnasealsina",
    "scores": [],
-   "maj": "2026-12-15"
+   "maj": "2026-12-19"
   },
   {
    "code": "2027-M000383",
@@ -1674,32 +1879,56 @@
    "maj": "2026-12-02"
   },
   {
-   "code": "CFEA008",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-01-23",
-   "heure": "",
-   "dom": "Marseillan Junior",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Gymnase Louis Boudou (Marseillan)",
-   "salle": "0340038-gymnaseboudou",
-   "scores": [],
-   "maj": "2026-12-16"
-  },
-  {
    "code": "BF2A006",
    "equipe": "amis-arago-m13f",
    "competition": "BENJAMINES 2ème division",
    "date": "2027-01-23",
-   "heure": "",
+   "heure": "14:00",
    "dom": "Arago Sete",
    "ext": "Mhscvb Academy Lattes 1",
    "domicile": true,
    "lieu": "Gymnase Maurice Vié (Sete)",
    "salle": "0343330-gymnasemauricevie",
    "scores": [],
-   "maj": "2026-12-15"
+   "maj": "2026-12-19"
+  },
+  {
+   "code": "CMV013-CMX",
+   "equipe": "amis-arago-cdf",
+   "competition": "Coupe de France",
+   "tour": "Coupe de France · tour 5 (triangulaire)",
+   "date": "2027-01-24",
+   "heure": "11:00",
+   "dom": "U.s. Pontet Volley Avenir",
+   "ext": "Arago de Sete Volley-Ball",
+   "domicile": false,
+   "adversaires": [
+    "U.s. Pontet Volley Avenir",
+    "AS Cannes Volley-Ball"
+   ],
+   "lieu": "Gymnase de la Gravière (Le Pontet)",
+   "salle": "0842425-lagraviere",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
+   "code": "RFB011-RFX",
+   "equipe": "marion-cdf",
+   "competition": "Challenge de France",
+   "tour": "Challenge de France · tour 4 (triangulaire)",
+   "date": "2027-01-24",
+   "heure": "",
+   "dom": "Montelimar Volley",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "adversaires": [
+    "Marseille Volley 13",
+    "Montelimar Volley"
+   ],
+   "lieu": "Marguerite Duras (Montelimar)",
+   "salle": "0264643-margueriteduras",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "2027-M000387",
@@ -1716,6 +1945,20 @@
    "reporte": false,
    "dateOrigine": "2027-01-27",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "BF2A007",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-01-30",
+   "heure": "13:30",
+   "dom": "Croix D'Argent",
+   "ext": "Arago Sete",
+   "domicile": false,
+   "lieu": "Gymnase Alain Colas (Montpellier)",
+   "salle": "0344410-gymnasealaincolas",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "CFEA014",
@@ -1750,14 +1993,28 @@
    "equipe": "bastien-r2",
    "competition": "Régionale 2 Masculine Occitanie Est - 1ère phase",
    "date": "2027-01-30",
-   "heure": "20:00",
+   "heure": "18:00",
    "dom": "Arago de Sete Volley-Ball 5",
    "ext": "Claira Salanque Volley-Ball",
    "domicile": true,
-   "lieu": "Maurice Vie (Sete)",
-   "salle": "0343330-mauricevie",
+   "lieu": "Louis Marty (Sete)",
+   "salle": "0343330-louismarty",
    "scores": [],
-   "maj": "2026-12-02"
+   "maj": "2026-12-19"
+  },
+  {
+   "code": "RFB089",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-01-30",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Montpellier Castelnau Volley-Ball 2",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "PMA055",
@@ -1788,20 +2045,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "BF2A007",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-01-30",
-   "heure": "",
-   "dom": "Croix D'Argent",
-   "ext": "Arago Sete",
-   "domicile": false,
-   "lieu": "Gymnase Alain Colas (Montpellier)",
-   "salle": "0344410-gymnasealaincolas",
-   "scores": [],
-   "maj": "2026-12-15"
-  },
-  {
    "code": "2027-M000391",
    "equipe": "club-dorothee",
    "competition": "Championnat FSGT",
@@ -1816,6 +2059,20 @@
    "reporte": false,
    "dateOrigine": "2027-02-01",
    "maj": "2026-12-02"
+  },
+  {
+   "code": "CFEA017",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-02-27",
+   "heure": "14:00",
+   "dom": "Sete VBC",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "PMA056",
@@ -1846,6 +2103,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "RFB092",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-02-27",
+   "heure": "20:00",
+   "dom": "Narbonne Volley",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Palais du Travail (Narbonne)",
+   "salle": "0114939-palaisdutravail",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "RMA060",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -1858,20 +2129,6 @@
    "salle": "0345002-gymnasedesarts",
    "scores": [],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "CFEA017",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-02-27",
-   "heure": "",
-   "dom": "Sete VBC",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Gymnase Ferrari (Sete)",
-   "salle": "0347482-gymnaseferrari",
-   "scores": [],
-   "maj": "2026-12-15"
   },
   {
    "code": "BF2A012",
@@ -1990,6 +2247,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "BF2A014",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-03-13",
+   "heure": "14:00",
+   "dom": "Arago Sete",
+   "ext": "Saint Gely",
+   "domicile": true,
+   "lieu": "Gymnase Maurice Vié (Sete)",
+   "salle": "0343330-gymnasemauricevie",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "PMA074",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -2002,6 +2273,20 @@
    "salle": "0343330-louismarty",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB108",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-03-13",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Mende Lozere Volley-Ball",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "RMB086",
@@ -2021,29 +2306,15 @@
    "code": "CFEA026",
    "equipe": "marion-cf",
    "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-03-13",
-   "heure": "",
+   "date": "2027-03-14",
+   "heure": "11:00",
    "dom": "Gigean",
    "ext": "Clermont",
    "domicile": true,
    "lieu": "Halle Patrice Canayer (Gigean)",
    "salle": "0340040-halledessports",
    "scores": [],
-   "maj": "2026-12-15"
-  },
-  {
-   "code": "BF2A014",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-03-13",
-   "heure": "",
-   "dom": "Arago Sete",
-   "ext": "Saint Gely",
-   "domicile": true,
-   "lieu": "Gymnase Maurice Vié (Sete)",
-   "salle": "0343330-gymnasemauricevie",
-   "scores": [],
-   "maj": "2026-12-15"
+   "maj": "2026-12-19"
   },
   {
    "code": "RMA070",
@@ -2102,6 +2373,34 @@
    "maj": "2026-12-15"
   },
   {
+   "code": "BF2R021",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-03-27",
+   "heure": "14:00",
+   "dom": "Mhscvb Academy Lattes 1",
+   "ext": "Arago Sete",
+   "domicile": false,
+   "lieu": "Gymnase Brigitte Geiler Safer (Lattes)",
+   "salle": "0349150-gymnasebrigittegeilersafer",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
+   "code": "RFB126",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-03-27",
+   "heure": "16:00",
+   "dom": "Ales Agglo Volley Ball",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase de la Prairie (Ales)",
+   "salle": "0306996-gymnasedelaprairie",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "RMA072",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -2144,18 +2443,18 @@
    "maj": "2026-12-15"
   },
   {
-   "code": "BF2R021",
+   "code": "BF2R022",
    "equipe": "amis-arago-m13f",
    "competition": "BENJAMINES 2ème division",
-   "date": "2027-03-27",
-   "heure": "",
-   "dom": "Mhscvb Academy Lattes 1",
-   "ext": "Arago Sete",
-   "domicile": false,
-   "lieu": "Gymnase Brigitte Geiler Safer (Lattes)",
-   "salle": "0349150-gymnasebrigittegeilersafer",
+   "date": "2027-04-03",
+   "heure": "14:00",
+   "dom": "Arago Sete",
+   "ext": "Croix D'Argent",
+   "domicile": true,
+   "lieu": "Gymnase Maurice Vié (Sete)",
+   "salle": "0343330-gymnasemauricevie",
    "scores": [],
-   "maj": "2026-12-15"
+   "maj": "2026-12-19"
   },
   {
    "code": "RMA079",
@@ -2186,6 +2485,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "RFB128",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-04-03",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Mhscvb Academy Lattes 4",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
    "code": "RFA079",
    "equipe": "amis-castries-r1f",
    "competition": "Régionale 1 Féminine Occitanie Est",
@@ -2200,20 +2513,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "BF2R022",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-04-03",
-   "heure": "",
-   "dom": "Arago Sete",
-   "ext": "Croix D'Argent",
-   "domicile": true,
-   "lieu": "Gymnase Maurice Vié (Sete)",
-   "salle": "0343330-gymnasemauricevie",
-   "scores": [],
-   "maj": "2026-12-15"
-  },
-  {
    "code": "CFEA037",
    "equipe": "marion-cf",
    "competition": "JUNIORS CADETTES 1ère division",
@@ -2226,6 +2525,34 @@
    "salle": "0340040-halledessports",
    "scores": [],
    "maj": "2026-12-16"
+  },
+  {
+   "code": "BF2R027",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-04-24",
+   "heure": "14:00",
+   "dom": "Arago Sete",
+   "ext": "Clermont",
+   "domicile": true,
+   "lieu": "Gymnase Maurice Vié (Sete)",
+   "salle": "0343330-gymnasemauricevie",
+   "scores": [],
+   "maj": "2026-12-19"
+  },
+  {
+   "code": "RFB143",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-04-24",
+   "heure": "17:00",
+   "dom": "Sete Volley-Ball Club",
+   "ext": "AS Volley Gigeanais",
+   "domicile": false,
+   "lieu": "Gymnase Ferrari (Sete)",
+   "salle": "0347482-gymnaseferrari",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "PMA083",
@@ -2270,20 +2597,6 @@
    "maj": "2026-12-06"
   },
   {
-   "code": "BF2R027",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-04-24",
-   "heure": "",
-   "dom": "Arago Sete",
-   "ext": "Clermont",
-   "domicile": true,
-   "lieu": "Gymnase Maurice Vié (Sete)",
-   "salle": "0343330-gymnasemauricevie",
-   "scores": [],
-   "maj": "2026-12-15"
-  },
-  {
    "code": "RMA088",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -2296,6 +2609,20 @@
    "salle": "0347482-gymnaseferrari",
    "scores": [],
    "maj": "2026-12-06"
+  },
+  {
+   "code": "RFB147",
+   "equipe": "amis-gigean-r2f",
+   "competition": "Régionale 2 Féminine Occitanie Est",
+   "date": "2027-05-08",
+   "heure": "19:00",
+   "dom": "AS Volley Gigeanais",
+   "ext": "Le Cres Volley-Ball 3",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-hallesdessports",
+   "scores": [],
+   "maj": "2026-12-19"
   },
   {
    "code": "RFA090",

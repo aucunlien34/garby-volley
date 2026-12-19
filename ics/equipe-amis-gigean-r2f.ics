@@ -24,4 +24,341 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:RFB007-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20260919T170000
+DTEND;TZID=Europe/Paris:20260919T190000
+SUMMARY:🏐 🚗 Gigean R2 vs Entente Castries Volley Ball 2 · ❌ 0-3
+LOCATION:Gymnase Babeth Bertaud (Castries)\, Route de Sommières\, 34160 Ca
+ stries
+GEO:43.680688;3.989453
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nEnten
+ te Castries Volley Ball 2 reçoit AS Volley Gigeanais\nRésultat : défait
+ e 0-3 contre Entente Castries Volley Ball 2 (25-13 25-22 25-15)\nLieu : Gy
+ mnase Babeth Bertaud (Castries)\nAdresse : Route de Sommières\, 34160 Cas
+ tries\nWaze : https://waze.com/ul?ll=43.680688\,3.989453&navigate=yes\nGoo
+ gle Maps : https://www.google.com/maps/search/?api=1&query=43.680688\,3.98
+ 9453\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Entente Castries Volley Ball 2 · ❌ 0-
+ 3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB013-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261003T190000
+DTEND;TZID=Europe/Paris:20261003T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Montpellier Castelnau Volley-Ball 1 · ❌ 0
+ -3
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Montpellier Castelnau Volley-Ball 1\nRésultat : défai
+ te 0-3 contre Montpellier Castelnau Volley-Ball 1 (15-25 21-25 25-27)\nLie
+ u : Halle Patrice Canayer (Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gi
+ gean\nWaze : https://waze.com/ul?ll=43.494141\,3.708543&navigate=yes\nGoog
+ le Maps : https://www.google.com/maps/search/?api=1&query=43.494141\,3.708
+ 543\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Montpellier Castelnau Volley-Ball 1 · 
+ ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB024-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261011T110000
+DTEND;TZID=Europe/Paris:20261011T130000
+SUMMARY:🏐 🚗 Gigean R2 vs Asljcroix Argent Montpellier 3 · ✅ 3-2
+LOCATION:Gymnase Alain Colas (Montpellier)\, 222 RUE DE L'ARNEL\, 34070 Mon
+ tpellier
+GEO:43.590153;3.868275
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nAsljc
+ roix Argent Montpellier 3 reçoit AS Volley Gigeanais\nRésultat : victoir
+ e 3-2 contre Asljcroix Argent Montpellier 3 (25-19 23-25 25-22 23-25 14-16
+ )\nLieu : Gymnase Alain Colas (Montpellier)\nAdresse : 222 RUE DE L'ARNEL\
+ , 34070 Montpellier\nWaze : https://waze.com/ul?ll=43.590153\,3.868275&nav
+ igate=yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=4
+ 3.590153\,3.868275\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Asljcroix Argent Montpellier 3 · ✅ 3-
+ 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB032-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261107T190000
+DTEND;TZID=Europe/Paris:20261107T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Volley Ball Generac · ❌ 1-3
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Volley Ball Generac\nRésultat : défaite 1-3 contre Vo
+ lley Ball Generac (21-25 27-25 22-25 18-25)\nLieu : Halle Patrice Canayer 
+ (Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.
+ com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.goog
+ le.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucun
+ lien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Volley Ball Generac · ❌ 1-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB041-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261122T110000
+DTEND;TZID=Europe/Paris:20261122T130000
+SUMMARY:🏐 🚗 Gigean R2 vs Nimes Volley-Ball 2 · ❌ 1-3
+LOCATION:Gymnase Gaston Lessut (Nimes)\, 102 rue de Mascard\, 30900 Nimes
+GEO:43.815696;4.330324
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nNimes
+  Volley-Ball 2 reçoit AS Volley Gigeanais\nRésultat : défaite 1-3 contr
+ e Nimes Volley-Ball 2 (25-23 21-25 25-16 25-8)\nLieu : Gymnase Gaston Less
+ ut (Nimes)\nAdresse : 102 rue de Mascard\, 30900 Nimes\nWaze : https://waz
+ e.com/ul?ll=43.815696\,4.330324&navigate=yes\nGoogle Maps : https://www.go
+ ogle.com/maps/search/?api=1&query=43.815696\,4.330324\nAppli : https://auc
+ unlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Nimes Volley-Ball 2 · ❌ 1-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB051-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261128T190000
+DTEND;TZID=Europe/Paris:20261128T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Agde Volley Ball 2 · ✅ 3-2
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Agde Volley Ball 2\nRésultat : victoire 3-2 contre Agd
+ e Volley Ball 2 (23-25 14-25 25-14 27-25 15-10)\nLieu : Halle Patrice Cana
+ yer (Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://w
+ aze.com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.
+ google.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://a
+ ucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Agde Volley Ball 2 · ✅ 3-2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB058-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20261205T200000
+DTEND;TZID=Europe/Paris:20261205T220000
+SUMMARY:🏐 🚗 Gigean R2 vs Beziers Volley 4 · ❌ 0-3
+LOCATION:Gymnase la Presidente (Beziers)\, Avenue Pierre de Coubertin\, 345
+ 00 Beziers
+GEO:43.337424;3.194939
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nBezie
+ rs Volley 4 reçoit AS Volley Gigeanais\nRésultat : défaite 0-3 contre B
+ eziers Volley 4 (25-17 25-15 25-15)\nLieu : Gymnase la Presidente (Beziers
+ )\nAdresse : Avenue Pierre de Coubertin\, 34500 Beziers\nWaze : https://wa
+ ze.com/ul?ll=43.337424\,3.194939&navigate=yes\nGoogle Maps : https://www.g
+ oogle.com/maps/search/?api=1&query=43.337424\,3.194939\nAppli : https://au
+ cunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Beziers Volley 4 · ❌ 0-3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB070-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270109T190000
+DTEND;TZID=Europe/Paris:20270109T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Volley Ball St Esteve
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Volley Ball St Esteve\nLieu : Halle Patrice Canayer (Gi
+ gean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com
+ /ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.
+ com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlie
+ n34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Volley Ball St Esteve
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB075-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270117T150000
+DTEND;TZID=Europe/Paris:20270117T170000
+SUMMARY:🏐 🚗 Gigean R2 vs Perpignan Roussillon V.b 2
+LOCATION:Gymnase Alsina (Perpignan)\, 20 AVENUE DU PRESIDENT DOUMER\, 66000
+  Perpignan
+GEO:42.693629;2.885336
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nPerpi
+ gnan Roussillon V.b 2 reçoit AS Volley Gigeanais\nLieu : Gymnase Alsina (
+ Perpignan)\nAdresse : 20 AVENUE DU PRESIDENT DOUMER\, 66000 Perpignan\nWaz
+ e : https://waze.com/ul?ll=42.693629\,2.885336&navigate=yes\nGoogle Maps :
+  https://www.google.com/maps/search/?api=1&query=42.693629\,2.885336\nAppl
+ i : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Perpignan Roussillon V.b 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB089-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270130T190000
+DTEND;TZID=Europe/Paris:20270130T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Montpellier Castelnau Volley-Ball 2
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Montpellier Castelnau Volley-Ball 2\nLieu : Halle Patri
+ ce Canayer (Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : ht
+ tps://waze.com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https
+ ://www.google.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : ht
+ tps://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Montpellier Castelnau Volley-Ball 2
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB092-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270227T200000
+DTEND;TZID=Europe/Paris:20270227T220000
+SUMMARY:🏐 🚗 Gigean R2 vs Narbonne Volley
+LOCATION:Palais du Travail (Narbonne)\, BOULEVARD FREDERIC MISTRAL\, 11100 
+ Narbonne
+GEO:43.185007;3.000459
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nNarbo
+ nne Volley reçoit AS Volley Gigeanais\nLieu : Palais du Travail (Narbonne
+ )\nAdresse : BOULEVARD FREDERIC MISTRAL\, 11100 Narbonne\nWaze : https://w
+ aze.com/ul?ll=43.185007\,3.000459&navigate=yes\nGoogle Maps : https://www.
+ google.com/maps/search/?api=1&query=43.185007\,3.000459\nAppli : https://a
+ ucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Narbonne Volley
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB108-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270313T190000
+DTEND;TZID=Europe/Paris:20270313T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Mende Lozere Volley-Ball
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Mende Lozere Volley-Ball\nLieu : Halle Patrice Canayer 
+ (Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.
+ com/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.goog
+ le.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucun
+ lien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Mende Lozere Volley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB126-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270327T160000
+DTEND;TZID=Europe/Paris:20270327T180000
+SUMMARY:🏐 🚗 Gigean R2 vs Ales Agglo Volley Ball
+LOCATION:Gymnase de la Prairie (Ales)\, Complexe sportif La Prairie\, 177 c
+ hemin des Sports\, 30100 Ales
+GEO:44.119033;4.090126
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nAles 
+ Agglo Volley Ball reçoit AS Volley Gigeanais\nLieu : Gymnase de la Prairi
+ e (Ales)\nAdresse : Complexe sportif La Prairie\, 177 chemin des Sports\, 
+ 30100 Ales\nWaze : https://waze.com/ul?ll=44.119033\,4.090126&navigate=yes
+ \nGoogle Maps : https://www.google.com/maps/search/?api=1&query=44.119033\
+ ,4.090126\nAppli : https://aucunlien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Ales Agglo Volley Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB128-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270403T190000
+DTEND;TZID=Europe/Paris:20270403T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Mhscvb Academy Lattes 4
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Mhscvb Academy Lattes 4\nLieu : Halle Patrice Canayer (
+ Gigean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.c
+ om/ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.googl
+ e.com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunl
+ ien34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Mhscvb Academy Lattes 4
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB143-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270424T170000
+DTEND;TZID=Europe/Paris:20270424T190000
+SUMMARY:🏐 🚗 Gigean R2 vs Sete Volley-Ball Club
+LOCATION:Gymnase Ferrari (Sete)\, 2 RUE BAUDIN\, 34200 Sete
+GEO:43.409352;3.699162
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ l'extérieur\nSete 
+ Volley-Ball Club reçoit AS Volley Gigeanais\nLieu : Gymnase Ferrari (Sete
+ )\nAdresse : 2 RUE BAUDIN\, 34200 Sete\nWaze : https://waze.com/ul?ll=43.4
+ 09352\,3.699162&navigate=yes\nGoogle Maps : https://www.google.com/maps/se
+ arch/?api=1&query=43.409352\,3.699162\nAppli : https://aucunlien34.github.
+ io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Gigean R2 vs Sete Volley-Ball Club
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:RFB147-amis-gigean-r2f@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270508T190000
+DTEND;TZID=Europe/Paris:20270508T210000
+SUMMARY:🏐 🏠 Gigean R2 vs Le Cres Volley-Ball 3
+LOCATION:Halle Patrice Canayer (Gigean)\, Rue Paul Langevin\, 34770 Gigean
+GEO:43.494141;3.708543
+DESCRIPTION:Régionale 2 féminine · Occitanie Est\nÀ domicile\nAS Volley
+  Gigeanais reçoit Le Cres Volley-Ball 3\nLieu : Halle Patrice Canayer (Gi
+ gean)\nAdresse : Rue Paul Langevin\, 34770 Gigean\nWaze : https://waze.com
+ /ul?ll=43.494141\,3.708543&navigate=yes\nGoogle Maps : https://www.google.
+ com/maps/search/?api=1&query=43.494141\,3.708543\nAppli : https://aucunlie
+ n34.github.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🏠 Gigean R2 vs Le Cres Volley-Ball 3
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

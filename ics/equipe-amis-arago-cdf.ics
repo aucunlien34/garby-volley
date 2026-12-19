@@ -124,4 +124,28 @@ DESCRIPTION:🏐 🏠 Arago M18 vs Volley Olympique Mezois\, Stade Montois
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:CMV013-CMX-amis-arago-cdf@garby-volley
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270124T110000
+DTEND;TZID=Europe/Paris:20270124T150000
+SUMMARY:🏐 🚗 Arago M18 vs U.s. Pontet Volley Avenir\, AS Cannes Volley
+ -Ball
+LOCATION:Gymnase de la Gravière (Le Pontet)\, Avenue Charles de Gaulle\, 8
+ 4130 Le Pontet
+GEO:43.959399;4.855491
+DESCRIPTION:Coupe de France M18 masculin · Coupe de France · tour 5 (tria
+ ngulaire)\nÀ l'extérieur\nAdversaires : U.s. Pontet Volley Avenir\, AS C
+ annes Volley-Ball\nLieu : Gymnase de la Gravière (Le Pontet)\nAdresse : A
+ venue Charles de Gaulle\, 84130 Le Pontet\nWaze : https://waze.com/ul?ll=4
+ 3.959399\,4.855491&navigate=yes\nGoogle Maps : https://www.google.com/maps
+ /search/?api=1&query=43.959399\,4.855491\nAppli : https://aucunlien34.gith
+ ub.io/garby-volley/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🏐 🚗 Arago M18 vs U.s. Pontet Volley Avenir\, AS Cannes Vo
+ lley-Ball
+TRIGGER:-PT24H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

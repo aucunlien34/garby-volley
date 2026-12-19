@@ -196,5 +196,30 @@
   "lat": 43.363294,
   "lon": 3.522303,
   "verification": "Position vérifiée à la main (complexe sportif Louis Boudou, à côté du collège, OpenStreetMap)"
+ },
+ "0306996-gymnasedelaprairie": {
+  "adresse": "Complexe sportif La Prairie, 177 chemin des Sports",
+  "lat": 44.119033,
+  "lon": 4.090126,
+  "verification": "Complexe sportif La Prairie localisé avec OpenStreetMap"
+ },
+ "0307732-gymnasegastonlessut": {
+  "adresse": "102 rue de Mascard",
+  "lat": 43.815696,
+  "lon": 4.330324,
+  "verification": "Gymnase Gaston Lessut localisé avec OpenStreetMap"
+ },
+ "0340015-gymnaselapresidente": {
+  "adresse": "Avenue Pierre de Coubertin",
+  "lat": 43.337424,
+  "lon": 3.194939,
+  "verification": "Gymnase de La Présidente localisé avec OpenStreetMap"
+ },
+ "0842425-lagraviere": {
+  "nom": "Gymnase de la Gravière",
+  "adresse": "Avenue Charles de Gaulle",
+  "lat": 43.959399,
+  "lon": 4.855491,
+  "verification": "Gymnase de la Gravière localisé avec OpenStreetMap"
  }
 }

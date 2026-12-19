@@ -407,14 +407,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:RMB073-bastien-r2@garby-volley
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Paris:20270130T200000
-DTEND;TZID=Europe/Paris:20270130T220000
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Paris:20270130T180000
+DTEND;TZID=Europe/Paris:20270130T200000
 SUMMARY:🏐 🏠 Arago 5 vs Claira Salanque Volley-Ball
-LOCATION:Maurice Vie (Sete)\, RUE DES GERFAUTS\, 34200 Sete
+LOCATION:Louis Marty (Sete)\, RUE DES GERFAUTS\, 34200 Sete
 GEO:43.416075;3.671361
 DESCRIPTION:Régionale 2 masculine · Occitanie Est\nÀ domicile\nArago de 
- Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Maurice Vie
+ Sete Volley-Ball 5 reçoit Claira Salanque Volley-Ball\nLieu : Louis Marty
   (Sete)\nAdresse : RUE DES GERFAUTS\, 34200 Sete\nWaze : https://waze.com/
  ul?ll=43.416075\,3.671361&navigate=yes\nGoogle Maps : https://www.google.c
  om/maps/search/?api=1&query=43.416075\,3.671361\nAppli : https://aucunlien
