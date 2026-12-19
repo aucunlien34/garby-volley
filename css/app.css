@@ -167,3 +167,26 @@ tr.cliquable:active td { background: var(--bleu-clair); }
 .surnom small { color: var(--doux); font-size: .8rem; }
 .surnom input { flex: none; width: 42%; padding: 8px 10px; border: 1px solid var(--ligne); border-radius: 8px; font: inherit; background: var(--fond); color: var(--texte); }
 .surnoms .btn { margin-top: 10px; }
+
+/* Tablette / iPad / ordinateur : plus large, cartes sur plusieurs colonnes */
+@media (min-width: 700px) {
+  body { font-size: 17px; }
+  .entete { padding-left: 24px; padding-right: 24px; }
+  .entete > * { max-width: 1180px; margin-left: auto; margin-right: auto; }
+  .titre h1 { font-size: 1.35rem; }
+  .personnes { flex-direction: row; align-items: flex-start; }
+  .personnes .menu { flex: 0 1 380px; }
+  main { max-width: 1180px; padding: 16px 24px 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
+  main > :not(.carte), main > .installer, main > .surnoms, main > .aide { grid-column: 1 / -1; }
+  main > .surnoms, main > .aide { max-width: 760px; }
+  #annuaire { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
+  #annuaire > :not(.carte) { grid-column: 1 / -1; }
+  .recherche { max-width: 760px; }
+  .onglets { justify-content: center; }
+  .onglets button { flex: 0 1 180px; font-size: .85rem; }
+  dialog#fiche { width: min(680px, calc(100% - 48px)); }
+}
+/* Résultats : cartes plus larges (tableaux de classement) */
+@media (min-width: 700px) {
+  main:has(> section.carte .equipe-titre) { grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); }
+}
