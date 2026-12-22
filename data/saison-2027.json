@@ -1765,6 +1765,20 @@
    "maj": "2026-12-02"
   },
   {
+   "code": "CFEA003",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-01-15",
+   "heure": "20:00",
+   "dom": "Gigean",
+   "ext": "Bedarieux",
+   "domicile": true,
+   "lieu": "Halle Patrice Canayer (Gigean)",
+   "salle": "0340040-halledessports",
+   "scores": [],
+   "maj": "2026-12-22"
+  },
+  {
    "code": "BF2A002",
    "equipe": "amis-arago-m13f",
    "competition": "BENJAMINES 2ème division",
@@ -1833,20 +1847,6 @@
    "salle": "0345657-gerardrigal",
    "scores": [],
    "maj": "2026-12-02"
-  },
-  {
-   "code": "CFEA003",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-01-16",
-   "heure": "",
-   "dom": "Gigean",
-   "ext": "Bedarieux",
-   "domicile": true,
-   "lieu": "Halle Patrice Canayer (Gigean)",
-   "salle": "0340040-halledessports",
-   "scores": [],
-   "maj": "2026-12-15"
   },
   {
    "code": "RFB075",
