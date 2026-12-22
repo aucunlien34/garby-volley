@@ -299,6 +299,12 @@
   "lon": 3.709616,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
+ "34200-gdistephano": {
+  "adresse": "Rue Romain Rolland",
+  "lat": 43.400333,
+  "lon": 3.698744,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
+ },
  "34200-gdulido": {
   "adresse": "Rue du Dauphine",
   "lat": 43.396148,
@@ -444,7 +450,7 @@
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"
  },
  "34500-lucieaubrac": {
-  "adresse": "171 Av. Georges Clemenceau",
+  "adresse": "171 Av Georges Clémenceau",
   "lat": 43.351141,
   "lon": 3.222626,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap"

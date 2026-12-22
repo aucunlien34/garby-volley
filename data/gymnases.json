@@ -502,26 +502,9 @@
   ]
  },
  {
-  "code": "34500-ladeveze",
-  "nom": "La Deveze",
-  "adresse": "Bd Yves du Manoir",
-  "cp": "34500",
-  "ville": "Beziers",
-  "dep": "34",
-  "lat": 43.336188,
-  "lon": 3.249186,
-  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
-  "feds": [
-   "FFVB"
-  ],
-  "clubs": [
-   "Gazelec Beziers Maraussan Volley-Ball"
-  ]
- },
- {
   "code": "34500-lucieaubrac",
   "nom": "Lucie Aubrac",
-  "adresse": "171 Av. Georges Clemenceau",
+  "adresse": "171 Av Georges Clémenceau",
   "cp": "34500",
   "ville": "Beziers",
   "dep": "34",
@@ -550,6 +533,23 @@
   ],
   "clubs": [
    "Beziers Volley"
+  ]
+ },
+ {
+  "code": "34500-ladeveze",
+  "nom": "La Devèze",
+  "adresse": "Bd Yves du Manoir",
+  "cp": "34500",
+  "ville": "Béziers",
+  "dep": "34",
+  "lat": 43.336188,
+  "lon": 3.249186,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Gazelec Beziers Maraussan Volley-Ball"
   ]
  },
  {
@@ -1458,6 +1458,23 @@
   ]
  },
  {
+  "code": "34980-larompude",
+  "nom": "La Rompude",
+  "adresse": "301 Rue de la Rompude",
+  "cp": "34980",
+  "ville": "Saint Gély du Fesc",
+  "dep": "34",
+  "lat": 43.693915,
+  "lon": 3.800632,
+  "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
+  "feds": [
+   "FFVB"
+  ],
+  "clubs": [
+   "Saint-Gely Volley-Ball"
+  ]
+ },
+ {
   "code": "34980-hdessports",
   "nom": "Halle des Sports",
   "adresse": "Allée des Verriès",
@@ -1492,20 +1509,20 @@
   ]
  },
  {
-  "code": "34980-larompude",
-  "nom": "La Rompude",
-  "adresse": "301 Rue de la Rompude",
-  "cp": "34980",
-  "ville": "Saint Gély du Fesc",
+  "code": "34200-gdistephano",
+  "nom": "Gymnase Di Stephano",
+  "adresse": "Rue Romain Rolland",
+  "cp": "34200",
+  "ville": "Sete",
   "dep": "34",
-  "lat": 43.693915,
-  "lon": 3.800632,
+  "lat": 43.400333,
+  "lon": 3.698744,
   "verification": "Adresse de l'annuaire FFVB, localisée avec OpenStreetMap",
   "feds": [
    "FFVB"
   ],
   "clubs": [
-   "Saint-Gely Volley-Ball"
+   "Sete Volley-Ball Club"
   ]
  },
  {
