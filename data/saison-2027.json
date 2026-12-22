@@ -2653,6 +2653,20 @@
    "maj": "2026-12-06"
   },
   {
+   "code": "BF2R029",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-05-22",
+   "heure": "14:00",
+   "dom": "Saint Gely",
+   "ext": "Arago Sete",
+   "domicile": false,
+   "lieu": "Halle des Sports Verriès (Saint-Gély-du-Fesc)",
+   "salle": "0349336-halledessportsverries",
+   "scores": [],
+   "maj": "2026-12-22"
+  },
+  {
    "code": "CFEA044",
    "equipe": "marion-cf",
    "competition": "JUNIORS CADETTES 1ère division",
@@ -2665,20 +2679,6 @@
    "salle": "0340015-gymnaselucieaubrac",
    "scores": [],
    "maj": "2026-12-15"
-  },
-  {
-   "code": "BF2R029",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-05-22",
-   "heure": "",
-   "dom": "Saint Gely",
-   "ext": "Arago Sete",
-   "domicile": false,
-   "lieu": "Halle des Sports Verriès (Saint-Gély-du-Fesc)",
-   "salle": "0349336-halledessportsverries",
-   "scores": [],
-   "maj": "2026-12-16"
   }
  ]
 }

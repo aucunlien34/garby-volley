@@ -209,22 +209,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:BF2R029-amis-arago-m13f@garby-volley
-DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
-SUMMARY:🏐 ⏰? 🚗 Arago M13 vs Saint Gely
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Paris:20270522T140000
+DTEND;TZID=Europe/Paris:20270522T160000
+SUMMARY:🏐 🚗 Arago M13 vs Saint Gely
 LOCATION:Halle des Sports Verriès (Saint-Gély-du-Fesc)\, Allée des Verri
  ès\, 34980 Saint-Gély-du-Fesc
 GEO:43.680129;3.809738
-DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur · he
- ure à confirmer\nSaint Gely reçoit Arago Sete\nLieu : Halle des Sports V
- erriès (Saint-Gély-du-Fesc)\nAdresse : Allée des Verriès\, 34980 Saint
- -Gély-du-Fesc\nWaze : https://waze.com/ul?ll=43.680129\,3.809738&navigate
- =yes\nGoogle Maps : https://www.google.com/maps/search/?api=1&query=43.680
- 129\,3.809738\nAppli : https://aucunlien34.github.io/garby-volley/
+DESCRIPTION:Benjamines (M13) 2e division · Hérault\nÀ l'extérieur\nSain
+ t Gely reçoit Arago Sete\nLieu : Halle des Sports Verriès (Saint-Gély-d
+ u-Fesc)\nAdresse : Allée des Verriès\, 34980 Saint-Gély-du-Fesc\nWaze :
+  https://waze.com/ul?ll=43.680129\,3.809738&navigate=yes\nGoogle Maps : ht
+ tps://www.google.com/maps/search/?api=1&query=43.680129\,3.809738\nAppli :
+  https://aucunlien34.github.io/garby-volley/
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🏐 ⏰? 🚗 Arago M13 vs Saint Gely
+DESCRIPTION:🏐 🚗 Arago M13 vs Saint Gely
 TRIGGER:-PT24H
 END:VALARM
 END:VEVENT
