@@ -2075,6 +2075,20 @@
    "maj": "2026-12-19"
   },
   {
+   "code": "BF2A012",
+   "equipe": "amis-arago-m13f",
+   "competition": "BENJAMINES 2ème division",
+   "date": "2027-02-27",
+   "heure": "14:00",
+   "dom": "Clermont",
+   "ext": "Arago Sete",
+   "domicile": false,
+   "lieu": "Gymnase N°2 (Clermont-l'Hérault)",
+   "salle": "0347099-gymnasen2",
+   "scores": [],
+   "maj": "2026-12-23"
+  },
+  {
    "code": "PMA056",
    "equipe": "amis-arago-pn",
    "competition": "Prénationale Masculine Occitanie Est",
@@ -2129,20 +2143,6 @@
    "salle": "0345002-gymnasedesarts",
    "scores": [],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "BF2A012",
-   "equipe": "amis-arago-m13f",
-   "competition": "BENJAMINES 2ème division",
-   "date": "2027-02-27",
-   "heure": "",
-   "dom": "Clermont",
-   "ext": "Arago Sete",
-   "domicile": false,
-   "lieu": "Gymnase N°2 (Clermont-l'Hérault)",
-   "salle": "0347099-gymnasen2",
-   "scores": [],
-   "maj": "2026-12-16"
   },
   {
    "code": "RFA057",
