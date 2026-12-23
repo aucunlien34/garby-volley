@@ -216,3 +216,12 @@ tr.cliquable:active td { background: var(--bleu-clair); }
 @media (min-width: 700px) {
   main:has(> section.carte .equipe-titre) { grid-template-columns: repeat(auto-fill, minmax(480px, 1fr)); }
 }
+
+/* Fiche adverse : phase de brassage */
+.boutons-phases { display: flex; flex-direction: column; gap: 8px; margin-top: 14px; }
+.btn.brassage { width: 100%; justify-content: flex-start; padding: 10px 12px; font-weight: 600; }
+.btn.brassage small { margin-left: auto; color: var(--doux); font-weight: 500; }
+.btn.brassage .voir { margin-left: 4px; }
+.tag-brassage { padding: 0 5px; border-radius: 4px; background: rgba(112, 72, 232, .2); color: #b197fc; font-size: .72rem; font-weight: 600; }
+tr.lui td { background: rgba(112, 72, 232, .2); font-weight: 650; }
+.fiche-haut .btn { padding: 5px 10px; }

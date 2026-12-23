@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 24; // à augmenter avec CACHE dans sw.js
+const VERSION = 25; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -282,19 +282,42 @@ function dialogue() {
   let dlg = $('#fiche');
   if (!dlg) {
     dlg = document.createElement('dialog'); dlg.id = 'fiche'; document.body.appendChild(dlg);
-    dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-fermer]')) dlg.close(); });
+    dlg.addEventListener('click', e => {
+      if (e.target === dlg || e.target.closest('[data-fermer]')) return dlg.close();
+      const ph = e.target.closest('[data-phase]');
+      if (ph) return fichePhase(+ph.dataset.phase);
+      const r = e.target.closest('[data-retour-adverse], [data-adverse]');
+      if (r) { const [id, ...nom] = (r.dataset.retourAdverse || r.dataset.adverse).split('|'); dlg.close(); ficheAdverse(id, nom.join('|')); }
+    });
   }
   return dlg;
 }
-// Derniers matchs d'une équipe adverse : ses matchs dans les poules de notre équipe (contre nous et contre les autres)
+// Phases de brassage (poules terminées, archivées par le robot) où figure une équipe : cherchées dans les résultats
+// de toutes les équipes suivies, car l'adversaire d'aujourd'hui a pu jouer son brassage dans la poule d'une autre
+const estBrassage = en => !en.date && (en.termine || /brassage/i.test(en.titre || ''));
+function brassagesDe(n) {
+  const vus = new Set(), out = [];
+  for (const [id, ens] of Object.entries(D.resultats)) for (const en of ens) {
+    if (!estBrassage(en) || vus.has(en.source) || !en.classement.some(r => norm(r.nom) === n)) continue;
+    vus.add(en.source); out.push({ en, eqId: id });
+  }
+  return out;
+}
+const phasesVues = []; // phases ouvrables depuis la fiche (boutons « phase de brassage »)
+// Derniers matchs d'une équipe adverse : ses matchs dans les poules de notre équipe (contre nous et contre les autres),
+// et dans les poules de brassage connues ; bouton pour voir chaque phase de brassage
 function ficheAdverse(eqId, nom) {
   const eq = D.equipes.get(eqId);
   const n = norm(nom), nous = new Set((eq.nomsFed || []).map(norm));
+  const brassages = brassagesDe(n);
   const vus = new Set(), liste = [];
   let rang = null;
   for (const en of D.resultats[eqId] || []) {
     const r = en.classement.find(x => norm(x.nom) === n);
     if (r && !en.date && !en.provisoire && !(rang && en.termine)) rang = { r, en }; // classement de la phase en cours d'abord
+  }
+  const sources = [...(D.resultats[eqId] || []), ...brassages.map(b => b.en)];
+  for (const en of sources) {
     for (const m of [...en.matchs, ...(en.autres || [])]) {
       if (m.sd == null || (norm(m.dom) !== n && norm(m.ext) !== n)) continue;
       const cle = m.code || `${en.titre}|${m.journee}|${m.dom}|${m.ext}`;
@@ -303,16 +326,16 @@ function ficheAdverse(eqId, nom) {
   }
   liste.sort((a, b) => (b.m.date || '').localeCompare(a.m.date || '') || (b.m.journee || '').localeCompare(a.m.journee || '', 'fr', { numeric: true }));
   let v = 0;
-  const lignes = liste.map(({ m }) => {
-    const dom = norm(m.dom) === n;
-    const gagne = dom ? m.sd > m.se : m.se > m.sd;
-    if (gagne) v++;
-    const cls = x => (norm(x) === n ? 'lui' : nous.has(norm(x)) ? 'nous' : '');
-    return `<div class="adv-match"><div class="adv-haut"><span class="note" style="margin:0">${m.date ? fmtDateCourt(m.date) : ''}${m.journee ? `${m.date ? ' · ' : ''}${esc(m.journee)}` : ''}</span>
-      <span class="res ${gagne ? 'g' : 'p'}">${gagne ? 'Victoire' : 'Défaite'}</span></div>
-      <div class="adv-face"><span class="${cls(m.dom)}">${esc(m.dom)}</span><b>${m.sd}-${m.se}</b><span class="${cls(m.ext)}">${esc(m.ext)}</span></div>
-      ${m.detail ? `<small class="note" style="margin:0">${esc(m.detail)}</small>` : ''}</div>`;
+  const lignes = liste.map(({ m, en }) => {
+    if (norm(m.dom) === n ? m.sd > m.se : m.se > m.sd) v++;
+    return ligneAdverse(m, n, nous, estBrassage(en));
   });
+  phasesVues.length = 0;
+  const boutons = brassages.map(({ en, eqId: id }) => {
+    const r = en.classement.find(x => norm(x.nom) === n);
+    const i = phasesVues.push({ en, eqId: id, nom, retour: eqId }) - 1;
+    return `<button class="btn brassage" data-phase="${i}">🔀 Phase de brassage · ${esc(titrePhase(en))}<small>${r.rang}<sup>${r.rang === 1 ? 'er' : 'e'}</sup> sur ${en.classement.length}</small><span class="voir">›</span></button>`;
+  }).join('');
   const dlg = dialogue();
   dlg.innerHTML = `<div class="fiche">
     <div class="fiche-haut"><span class="qui">${pastilles(eq)}</span><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
@@ -320,13 +343,45 @@ function ficheAdverse(eqId, nom) {
     ${rang ? `<div class="compet">${rang.r.rang}<sup>${rang.r.rang === 1 ? 'er' : 'e'}</sup> sur ${rang.en.classement.length} · ${rang.r.pts} pts · ${esc(rang.en.titre)}</div>` : ''}
     ${liste.length ? `<p class="note">${v} victoire${v > 1 ? 's' : ''}, ${liste.length - v} défaite${liste.length - v > 1 ? 's' : ''} · du plus récent au plus ancien</p>${lignes.join('')}`
       : '<p class="note">Aucun match joué connu pour cette équipe.</p>'}
+    ${boutons ? `<div class="boutons-phases">${boutons}</div>` : ''}
+    ${!boutons && (D.resultats[eqId] || []).some(estBrassage) ? '<p class="note">Son brassage s\'est joué dans une autre poule : la fédération ne publie plus ces résultats et l\'appli ne les a pas gardés.</p>' : ''}
   </div>`;
   dlg.showModal();
 }
-function tableClassement(cl, eqId) {
+// « JUNIORS CADETTES 1ère phase POULE C » → « 1ère phase POULE C »
+const titrePhase = en => (/(\d+\s*(?:ère|e|è?me)\s+phase.*|brassage.*)$/i.exec(en.titre)?.[1] || en.titre);
+function ligneAdverse(m, n, nous, brassage = false) {
+  const dom = norm(m.dom) === n;
+  const gagne = dom ? m.sd > m.se : m.se > m.sd;
+  const cls = x => (norm(x) === n ? 'lui' : nous.has(norm(x)) ? 'nous' : '');
+  return `<div class="adv-match"><div class="adv-haut"><span class="note" style="margin:0">${m.date ? fmtDateCourt(m.date) : ''}${m.journee ? `${m.date ? ' · ' : ''}${esc(m.journee)}` : ''}${brassage ? ' · <span class="tag-brassage">brassage</span>' : ''}</span>
+    <span class="res ${gagne ? 'g' : 'p'}">${gagne ? 'Victoire' : 'Défaite'}</span></div>
+    <div class="adv-face"><span class="${cls(m.dom)}">${esc(m.dom)}</span><b>${m.sd}-${m.se}</b><span class="${cls(m.ext)}">${esc(m.ext)}</span></div>
+    ${m.detail ? `<small class="note" style="margin:0">${esc(m.detail)}</small>` : ''}</div>`;
+}
+// Phase de brassage : classement final de la poule et matchs de l'adversaire dans cette poule
+function fichePhase(i) {
+  const { en, eqId, nom, retour } = phasesVues[i];
+  const eq = D.equipes.get(eqId), eqR = D.equipes.get(retour);
+  const n = norm(nom), nous = new Set((eqR.nomsFed || []).map(norm));
+  const ms = [...en.matchs, ...(en.autres || [])].filter(m => m.sd != null && (norm(m.dom) === n || norm(m.ext) === n))
+    .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.journee || '').localeCompare(a.journee || '', 'fr', { numeric: true }));
+  const dlg = dialogue();
+  dlg.innerHTML = `<div class="fiche">
+    <div class="fiche-haut"><button class="btn" data-retour-adverse="${esc(retour + '|' + nom)}">‹ ${esc(nom)}</button><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
+    <h2>Phase de brassage</h2>
+    <div class="compet">${esc(en.titre)}${en.termine ? ' · phase terminée' : ''}</div>
+    ${tableClassement(en.classement, eqId, n)}
+    <h3 class="compet" style="margin:14px 0 0">Matchs de ${esc(nom)} dans cette poule</h3>
+    ${ms.map(m => ligneAdverse(m, n, nous)).join('') || '<p class="note">Aucun match joué connu.</p>'}
+    <p class="note">Source : ${esc(eq.court)} (${esc(eq.libelle)}). <a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>
+  </div>`;
+  dlg.scrollTop = 0;
+}
+function tableClassement(cl, eqId, lui = '') {
   if (!cl.length) return '';
   return `<table><thead><tr><th>#</th><th class="nom">Équipe</th><th>Pts</th><th>J</th><th>G</th><th>P</th><th title="Différence de sets">±S</th></tr></thead><tbody>
-    ${cl.map(r => `<tr class="${r.nous ? 'nous' : 'cliquable'}"${r.nous ? '' : ` data-adverse="${esc(eqId + '|' + r.nom)}"`}><td>${r.rang}</td><td class="nom">${esc(r.nom)}${r.nous ? '' : ' <span class="voir">›</span>'}</td><td>${r.pts}</td><td>${r.j}</td><td>${r.g}</td><td>${r.p}</td><td>${r.ds > 0 ? '+' : ''}${r.ds}</td></tr>`).join('')}
+    ${cl.map(r => `<tr class="${r.nous ? 'nous' : 'cliquable'}${lui && norm(r.nom) === lui ? ' lui' : ''}"${r.nous ? '' : ` data-adverse="${esc(eqId + '|' + r.nom)}"`}><td>${r.rang}</td><td class="nom">${esc(r.nom)}${r.nous ? '' : ' <span class="voir">›</span>'}</td><td>${r.pts}</td><td>${r.j}</td><td>${r.g}</td><td>${r.p}</td><td>${r.ds > 0 ? '+' : ''}${r.ds}</td></tr>`).join('')}
   </tbody></table>`;
 }
 function listeScores(ms, eq) {
