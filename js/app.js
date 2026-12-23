@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 23; // à augmenter avec CACHE dans sw.js
+const VERSION = 24; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -183,24 +183,32 @@ document.addEventListener('click', e => {
   // iPhone sans Waze : rien ne s'ouvre, on se rabat sur le site
   if (plateforme === 'ios' && a.dataset.appli.startsWith('waze:')) setTimeout(() => { if (!document.hidden) location.href = web; }, 1500);
 });
-function blocScores(m, eq) {
-  const res = scoresVus(m, eq.nomsFed || []);
-  if (!res.length) return '';
-  return `<div class="score">${res.map(r => `<div><span class="res ${r.gagne ? 'g' : 'p'}">${r.gagne ? 'Victoire' : 'Défaite'} ${r.pour}-${r.contre}</span>${m.adversaires?.length > 1 ? ` contre ${esc(r.adversaire)}` : ''}${r.detail ? ` <small>(${esc(r.detail)})</small>` : ''}</div>`).join('')}</div>`;
-}
+// Ligne compacte (comme le calendrier d'ASVG) : bloc date, équipe et lieu, adversaire, heure et salle, score.
+// Le reste (sets, adresse, Waze) dans la fiche, au toucher.
+const MOIS_C = ['janv', 'févr', 'mars', 'avr', 'mai', 'juin', 'juil', 'août', 'sept', 'oct', 'nov', 'déc'];
 function carteMatch(m, prochain = false) {
   const eq = D.equipes.get(m.equipe);
   const s = D.salles.get(m.salle);
-  return `<article class="carte cliquable${prochain ? ' prochain' : ''}" data-match="${esc(m.equipe + '|' + m.code)}">
-    <div class="haut"><span class="date">${jourLibelle(m.date)}</span><span class="heure">${m.heure ? fmtHeure(m.heure) : 'heure à confirmer'}</span>
-      <span class="badge${m.domicile ? '' : ' ext'}">${m.domicile ? '🏠 Domicile' : '🚗 Extérieur'}</span><span class="qui">${pastilles(eq)}</span></div>
-    ${m.reporte || m.dateDouteuse ? `<div class="haut">${m.reporte ? `<span class="badge alerte">Reporté${m.dateOrigine && m.dateOrigine !== m.date ? ` (prévu le ${fmtDateCourt(m.dateOrigine)})` : ''}</span>` : ''}${m.dateDouteuse ? '<span class="badge alerte">Date à confirmer avec la FSGT</span>' : ''}</div>` : ''}
-    <div class="affiche"><b>${esc(eq.court)}</b> vs ${esc(adversaire(m))}</div>
-    <div class="compet">${esc(m.tour || eq.libelle)}</div>
-    ${blocScores(m, eq)}
-    <div class="lieu">📍 ${esc(m.lieu)}${s ? `<br><small class="note" style="margin:0">${esc(salleAdresse(s))}</small>` : ''}</div>
-    ${m.date >= todayParis() ? boutonsSalle(s, m.lieu) : ''}
-  </article>`;
+  const auj = todayParis();
+  const [, mo, jj] = m.date.split('-');
+  const quand = m.date === auj ? 'Aujourd\'hui' : m.date === addDays(auj, 1) ? 'Demain' : '';
+  const tags = [
+    `<span class="mc-cat">${esc(eq.court)}</span>`,
+    m.domicile ? '<span class="mc-lieu-dom">Domicile</span>' : '<span class="mc-lieu-ext">Extérieur</span>',
+    quand ? `<span class="mc-quand">${quand}</span>` : '',
+    m.reporte ? `<span class="tag-alerte">Reporté${m.dateOrigine && m.dateOrigine !== m.date ? ` (prévu le ${fmtDateCourt(m.dateOrigine).replace(/\/\d{4}$/, '')})` : ''}</span>` : '',
+    m.dateDouteuse ? '<span class="tag-alerte">Date à confirmer</span>' : '',
+    `<span class="mc-qui">${pastilles(eq)}</span>`,
+  ].join('');
+  const res = scoresVus(m, eq.nomsFed || []);
+  const score = res.length ? `<span class="mc-res">${res.map(r => `<span class="mc-score ${r.gagne ? 'g' : 'p'}">${r.pour}-${r.contre}</span>`).join('')}</span>` : '';
+  const salle = s ? [s.nom, s.ville].filter(Boolean).join(', ') : m.lieu;
+  return `<article class="mc ${m.domicile ? 'dom' : 'ext'}${m.date < auj ? ' passe' : ''}${prochain ? ' prochain' : ''}" data-match="${esc(m.equipe + '|' + m.code)}" role="button" tabindex="0">
+    <span class="mc-date"><span class="mc-j">${fmtDateCourt(m.date).split(' ')[0]}</span><span class="mc-n">${+jj}</span><span class="mc-m">${MOIS_C[+mo - 1]}</span></span>
+    <span class="mc-corps"><span class="mc-tags">${tags}</span>
+      <span class="mc-adv">${esc(adversaire(m))}</span>
+      <span class="mc-info">${m.heure ? fmtHeure(m.heure) : 'heure ?'} · ${esc(salle)}</span></span>
+    ${score}<span class="mc-fl" aria-hidden="true">›</span></article>`;
 }
 // ---------- Détail d'un match (sets et points) ----------
 function tableSets(s, eq) {
@@ -400,6 +408,8 @@ function afficherAnnuaire() {
     ${boutonsSalle(g, g.nom)}</article>`;
   el.innerHTML = `<p class="note">${res.length} gymnase${res.length > 1 ? 's' : ''}${res.length > MAX ? ` : les ${MAX} premiers sont affichés, précisez la recherche` : ''}</p>${res.slice(0, MAX).map(carte).join('')}`;
 }
+// lignes de match : ouverture au clavier aussi (Entrée, Espace)
+$('#vue').addEventListener('keydown', e => { const f = e.target.closest?.('.mc[data-match]'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ouvrirMatch(f.dataset.match); } });
 $('#vue').addEventListener('input', e => {
   if (e.target.id === 'annu-q') { filtreAnnu.q = e.target.value; afficherAnnuaire(); }
   if (e.target.id === 'annu-dep') { filtreAnnu.dep = e.target.value; afficherAnnuaire(); }

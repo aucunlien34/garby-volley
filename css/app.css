@@ -29,7 +29,6 @@ button { font: inherit; color: inherit; }
 main { max-width: 760px; margin: 0 auto; padding: 12px 12px 24px; outline: none; }
 h2 { font-size: 1.05rem; margin: 20px 4px 8px; }
 h2:first-child { margin-top: 6px; }
-.mois { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--doux); margin: 18px 4px 6px; }
 .vide, .chargement { color: var(--doux); text-align: center; padding: 30px 10px; }
 .note { color: var(--doux); font-size: .85rem; margin: 6px 4px; }
 
@@ -61,6 +60,33 @@ h2:first-child { margin-top: 6px; }
 .score .g { color: var(--vert); }
 .score .p { color: var(--rouge); }
 .score small { color: var(--doux); font-weight: 400; }
+
+/* Calendrier : ligne compacte, comme ASVG */
+.mois { padding: 0 4px; margin: 14px 0 6px; font-size: .95rem; font-weight: 700; letter-spacing: 0; text-transform: capitalize; color: var(--texte); }
+.mc { display: flex; align-items: stretch; width: 100%; min-height: 66px; margin-bottom: 8px; overflow: hidden; cursor: pointer; border-radius: 12px; background: var(--carte); box-shadow: var(--ombre); }
+.mc:active { opacity: .8; }
+.mc.prochain { outline: 2px solid var(--bleu); outline-offset: -2px; }
+.mc-date { width: 58px; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; color: #fff; background: #2f6db5; }
+.mc.ext .mc-date { background: #b9781a; }
+.mc-j, .mc-m { font-size: .7rem; text-transform: uppercase; }
+.mc-n { font-size: 1.45rem; font-weight: 750; line-height: 1.1; }
+.mc-corps { flex: 1; min-width: 0; padding: 7px 10px; display: flex; flex-direction: column; justify-content: center; gap: 1px; }
+.mc-tags { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; font-size: .75rem; font-weight: 600; }
+.mc-cat { padding: 0 6px; border-radius: 4px; background: var(--texte); color: var(--carte); }
+.mc-lieu-dom { color: var(--bleu); }
+.mc-lieu-ext { color: #f3c46b; }
+.mc-quand { color: var(--vert); }
+.tag-alerte { padding: 0 6px; border-radius: 4px; background: rgba(224, 49, 49, .18); color: #ff8787; }
+.mc-qui { margin-left: auto; display: flex; gap: 3px; }
+.mc-qui .pastille { font-size: .66rem; padding: 1px 6px; }
+.mc-adv { font-size: 1.02rem; font-weight: 650; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mc-info { font-size: .82rem; color: var(--doux); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mc-res { display: flex; flex-direction: column; justify-content: center; gap: 3px; padding-left: 6px; }
+.mc-score { font-size: .78rem; font-weight: 700; padding: 2px 7px; border-radius: 6px; text-align: center; white-space: nowrap; }
+.mc-score.g { background: rgba(81, 207, 102, .16); color: var(--vert); }
+.mc-score.p { background: rgba(255, 107, 107, .16); color: var(--rouge); }
+.mc-fl { width: 24px; flex: none; display: flex; align-items: center; justify-content: center; color: var(--doux); font-size: 1.1rem; }
+.mc.passe .mc-date, .mc.passe .mc-corps { opacity: .65; }
 
 /* Résultats */
 .equipe-titre { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -177,7 +203,7 @@ tr.cliquable:active td { background: var(--bleu-clair); }
   .personnes { flex-direction: row; align-items: flex-start; }
   .personnes .menu { flex: 0 1 380px; }
   main { max-width: 1180px; padding: 16px 24px 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
-  main > :not(.carte), main > .installer, main > .surnoms, main > .aide { grid-column: 1 / -1; }
+  main > :not(.carte):not(.mc), main > .installer, main > .surnoms, main > .aide { grid-column: 1 / -1; }
   main > .surnoms, main > .aide { max-width: 760px; }
   #annuaire { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
   #annuaire > :not(.carte) { grid-column: 1 / -1; }
