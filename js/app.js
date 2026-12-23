@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 25; // à augmenter avec CACHE dans sw.js
+const VERSION = 26; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -292,13 +292,15 @@ function dialogue() {
   }
   return dlg;
 }
-// Phases de brassage (poules terminées, archivées par le robot) où figure une équipe : cherchées dans les résultats
-// de toutes les équipes suivies, car l'adversaire d'aujourd'hui a pu jouer son brassage dans la poule d'une autre
+// Phases de brassage où figure une équipe : poules terminées (archivées par le robot), ou poules « 1ère phase » suivies
+// pour une autre équipe (ex. la poule D de Mauguio, gardée alors que la FFVB a vidé ses pages). Cherchées dans les
+// résultats de toutes les équipes, car l'adversaire d'aujourd'hui a pu jouer son brassage dans la poule d'une autre.
 const estBrassage = en => !en.date && (en.termine || /brassage/i.test(en.titre || ''));
-function brassagesDe(n) {
+const premierePhase = en => !en.date && /\b1\s*(?:ère|re|e)\s+phase/i.test(en.titre || '');
+function brassagesDe(n, eqId) {
   const vus = new Set(), out = [];
   for (const [id, ens] of Object.entries(D.resultats)) for (const en of ens) {
-    if (!estBrassage(en) || vus.has(en.source) || !en.classement.some(r => norm(r.nom) === n)) continue;
+    if (!(estBrassage(en) || (id !== eqId && premierePhase(en))) || vus.has(en.source) || !en.classement.some(r => norm(r.nom) === n)) continue;
     vus.add(en.source); out.push({ en, eqId: id });
   }
   return out;
@@ -309,7 +311,7 @@ const phasesVues = []; // phases ouvrables depuis la fiche (boutons « phase de 
 function ficheAdverse(eqId, nom) {
   const eq = D.equipes.get(eqId);
   const n = norm(nom), nous = new Set((eq.nomsFed || []).map(norm));
-  const brassages = brassagesDe(n);
+  const brassages = brassagesDe(n, eqId);
   const vus = new Set(), liste = [];
   let rang = null;
   for (const en of D.resultats[eqId] || []) {
@@ -328,7 +330,7 @@ function ficheAdverse(eqId, nom) {
   let v = 0;
   const lignes = liste.map(({ m, en }) => {
     if (norm(m.dom) === n ? m.sd > m.se : m.se > m.sd) v++;
-    return ligneAdverse(m, n, nous, estBrassage(en));
+    return ligneAdverse(m, n, nous, brassages.some(b => b.en === en));
   });
   phasesVues.length = 0;
   const boutons = brassages.map(({ en, eqId: id }) => {
@@ -344,7 +346,7 @@ function ficheAdverse(eqId, nom) {
     ${liste.length ? `<p class="note">${v} victoire${v > 1 ? 's' : ''}, ${liste.length - v} défaite${liste.length - v > 1 ? 's' : ''} · du plus récent au plus ancien</p>${lignes.join('')}`
       : '<p class="note">Aucun match joué connu pour cette équipe.</p>'}
     ${boutons ? `<div class="boutons-phases">${boutons}</div>` : ''}
-    ${!boutons && (D.resultats[eqId] || []).some(estBrassage) ? '<p class="note">Son brassage s\'est joué dans une autre poule : la fédération ne publie plus ces résultats et l\'appli ne les a pas gardés.</p>' : ''}
+    ${!boutons && (D.resultats[eqId] || []).some(en => estBrassage(en) || premierePhase(en)) ? '<p class="note">Son brassage s\'est joué dans une autre poule : la fédération ne publie plus ces résultats et l\'appli ne les a pas gardés.</p>' : ''}
   </div>`;
   dlg.showModal();
 }
@@ -370,7 +372,7 @@ function fichePhase(i) {
   dlg.innerHTML = `<div class="fiche">
     <div class="fiche-haut"><button class="btn" data-retour-adverse="${esc(retour + '|' + nom)}">‹ ${esc(nom)}</button><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
     <h2>Phase de brassage</h2>
-    <div class="compet">${esc(en.titre)}${en.termine ? ' · phase terminée' : ''}</div>
+    <div class="compet">${esc(en.titre)}</div>
     ${tableClassement(en.classement, eqId, n)}
     <h3 class="compet" style="margin:14px 0 0">Matchs de ${esc(nom)} dans cette poule</h3>
     ${ms.map(m => ligneAdverse(m, n, nous)).join('') || '<p class="note">Aucun match joué connu.</p>'}
