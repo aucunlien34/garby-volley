@@ -2401,6 +2401,20 @@
    "maj": "2026-12-19"
   },
   {
+   "code": "CFEA035",
+   "equipe": "marion-cf",
+   "competition": "JUNIORS CADETTES 1ère division",
+   "date": "2027-03-27",
+   "heure": "17:30",
+   "dom": "Montpellier Castelnau VB 1",
+   "ext": "Gigean",
+   "domicile": false,
+   "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
+   "salle": "0349271-sallemarieamelielefur",
+   "scores": [],
+   "maj": "2026-12-23"
+  },
+  {
    "code": "RMA072",
    "equipe": "amis-svbc-r1",
    "competition": "Régionale 1 Masculine Occitanie Est",
@@ -2427,20 +2441,6 @@
    "salle": "0347228-gymnasebertaud",
    "scores": [],
    "maj": "2026-12-06"
-  },
-  {
-   "code": "CFEA035",
-   "equipe": "marion-cf",
-   "competition": "JUNIORS CADETTES 1ère division",
-   "date": "2027-03-27",
-   "heure": "",
-   "dom": "Montpellier Castelnau VB 1",
-   "ext": "Gigean",
-   "domicile": false,
-   "lieu": "Salle Marie Amelie le Fur (Castelnau le Lez)",
-   "salle": "0349271-sallemarieamelielefur",
-   "scores": [],
-   "maj": "2026-12-15"
   },
   {
    "code": "BF2R022",
