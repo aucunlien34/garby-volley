@@ -278,3 +278,24 @@ async function chargerCoupe(eq, { division, titre }, { saisonFfvb, salles, pdfjs
     await pause(300);
   }
 }
+
+// ---------- Toutes les poules d'une phase (pour garder le brassage des adversaires) ----------
+// Au changement de phase, la FFVB vide les pages des anciennes poules : le robot enregistre chaque jour toutes les
+// poules de l'entité qui correspondent au filtre de l'équipe (ex. ^CF : CFA, CFB, CFC…), pas seulement la nôtre.
+export async function poulesEntite(eq, saisonFfvb) {
+  if (!eq.poules) return [];
+  const h = await home(eq.codent);
+  const re = new RegExp(`vbspo_calendrier\\.php\\?saison=${saisonFfvb.replace('/', '\\/')}&codent=${eq.codent}&poule=([A-Z0-9]+)`, 'g');
+  return [...new Set([...h.matchAll(re)].map(m => m[1]))].filter(p => new RegExp(eq.poules).test(p));
+}
+// Classement et matchs joués d'une poule ; null si la page est vide
+export async function capturerPoule(codent, poule, saisonFfvb) {
+  const source = `${BASE}/resu/vbspo_calendrier.php?saison=${saisonFfvb}&codent=${codent}&poule=${poule}`;
+  const page = await texte(source);
+  const titre = cleanSpaces((new RegExp(`${poule} - ([^<]+)`).exec(page) || [])[1] || poule);
+  const csv = await exporterCsv(codent, poule, saisonFfvb);
+  const matchs = csv.map(l => ({ code: l.Match, journee: `J${Number(l.Jo) || l.Jo}`, date: l.Date, ...scoreCsv(l) })).filter(m => m.dom);
+  const classement = classementsPage(page)[0] || [];
+  if (!matchs.length && !classement.length) return null;
+  return { titre, source, classement, matchs };
+}

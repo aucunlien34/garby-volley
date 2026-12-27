@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SITE_URL, norm, cleanSpaces, parseNetDate, parisParts, todayParis, saisonCourante, saisonLabel, construireICS, daysBetween } from '../js/core.js';
 import { construireAnnuaire } from './gymnases.mjs';
-import { decouvrir, chargerEquipe, geocoder } from './ffvb.mjs';
+import { decouvrir, chargerEquipe, geocoder, poulesEntite, capturerPoule } from './ffvb.mjs';
 import { VOLLEY34, resultatsVolley34 } from './volley34-resultats.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -173,6 +173,40 @@ for (const eq of config.equipes) {
 }
 writeJson(fPoules, poules);
 if (archivesModifiees) writeJson(fArchives, archives);
+
+// ---------- Toutes les poules des phases en cours (une fois par jour, ou avec --poules) ----------
+// Gardées dans data/ffvb-poules-<saison>.json : quand la FFVB vide les pages d'une phase terminée, l'appli peut encore
+// montrer la poule de brassage de n'importe quel adversaire. Une capture n'en remplace jamais une plus complète.
+const fToutes = path.join(DATA, `ffvb-poules-${saison}.json`);
+const toutes = readJson(fToutes, { saison, poules: {} });
+if (toutes.verifie !== aujourdhui || process.argv.includes('--poules')) {
+  const attendre = ms => new Promise(r => setTimeout(r, ms));
+  const joues = x => x?.matchs.length || 0;
+  const listees = new Set(), entitesLues = new Set();
+  for (const eq of config.equipes.filter(e => e.fed === 'FFVB' && e.poules)) {
+    let ps;
+    try { ps = await poulesEntite(eq, saisonFfvb); } catch (e) { console.warn(`Poules ${eq.codent} indisponibles : ${e.message}`); continue; }
+    entitesLues.add(eq.codent);
+    for (const p of ps) {
+      const cle = `${eq.codent}|${p}`;
+      if (listees.has(cle)) continue;
+      listees.add(cle);
+      try {
+        const c = await capturerPoule(eq.codent, p, saisonFfvb);
+        const a = toutes.poules[cle];
+        if (c && (!a || joues(c) >= joues(a))) toutes.poules[cle] = c;
+        else if (!c && a && !a.terminee) a.terminee = aujourdhui; // page vidée : phase terminée, capture gardée
+      } catch (e) { console.warn(`Poule ${cle} indisponible : ${e.message}`); }
+      await attendre(800); // la FFVB répond « 429 » si on enchaîne trop vite
+    }
+  }
+  // journée comptée seulement si la FFVB a répondu (sinon nouvel essai au passage suivant)
+  if (entitesLues.size) toutes.verifie = aujourdhui;
+  // poules qui ne sont plus listées par leur entité : phase terminée
+  for (const [cle, a] of Object.entries(toutes.poules)) if (!listees.has(cle) && entitesLues.has(cle.split('|')[0]) && !a.terminee) a.terminee = aujourdhui;
+  writeIfChanged(fToutes, JSON.stringify({ saison, verifie: toutes.verifie, poules: Object.fromEntries(Object.entries(toutes.poules).sort(([x], [y]) => x.localeCompare(y))) }) + '\n');
+  console.log(`Poules FFVB enregistrées : ${Object.keys(toutes.poules).length} (${Object.values(toutes.poules).filter(a => a.terminee).length} terminées)`);
+}
 
 // ---------- Salles : corrections manuelles, puis localisation des nouvelles ----------
 // salle annoncée par la FFVB mais absente de l'annuaire du club (ex. « Villeveyrac » pour Gigean) :

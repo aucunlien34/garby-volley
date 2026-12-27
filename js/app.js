@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 26; // à augmenter avec CACHE dans sw.js
+const VERSION = 27; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -20,9 +20,9 @@ async function demarrer() {
   try {
     const [meta, config] = await Promise.all([charger('data/meta.json'), charger('data/config.json')]);
     const s = meta.saisonCourante;
-    const [saison, resultats, salles] = await Promise.all([charger(`data/saison-${s}.json`), charger(`data/resultats-${s}.json`).catch(() => ({ equipes: {} })), charger('data/salles.json')]);
+    const [saison, resultats, salles, poulesFfvb] = await Promise.all([charger(`data/saison-${s}.json`), charger(`data/resultats-${s}.json`).catch(() => ({ equipes: {} })), charger('data/salles.json'), charger(`data/ffvb-poules-${s}.json`).catch(() => ({ poules: {} }))]);
     D = {
-      meta, config, saison: s, matchs: saison.matchs, resultats: resultats.equipes,
+      meta, config, saison: s, matchs: saison.matchs, resultats: resultats.equipes, poulesFfvb: Object.values(poulesFfvb.poules || {}),
       equipes: new Map(saison.equipes.map(e => [e.id, e])),
       salles: new Map(salles.map(x => [x.code, x])),
       personnes: new Map(config.personnes.map(p => [p.id, p])),
@@ -303,6 +303,8 @@ function brassagesDe(n, eqId) {
     if (!(estBrassage(en) || (id !== eqId && premierePhase(en))) || vus.has(en.source) || !en.classement.some(r => norm(r.nom) === n)) continue;
     vus.add(en.source); out.push({ en, eqId: id });
   }
+  // poules de toute l'entité enregistrées chaque jour par le robot (data/ffvb-poules-*.json), phase terminée
+  for (const en of D.poulesFfvb) if (en.terminee && !vus.has(en.source) && en.classement.some(r => norm(r.nom) === n)) { vus.add(en.source); out.push({ en, eqId: null }); }
   return out;
 }
 const phasesVues = []; // phases ouvrables depuis la fiche (boutons « phase de brassage »)
@@ -364,7 +366,7 @@ function ligneAdverse(m, n, nous, brassage = false) {
 // Phase de brassage : classement final de la poule et matchs de l'adversaire dans cette poule
 function fichePhase(i) {
   const { en, eqId, nom, retour } = phasesVues[i];
-  const eq = D.equipes.get(eqId), eqR = D.equipes.get(retour);
+  const eq = eqId && D.equipes.get(eqId), eqR = D.equipes.get(retour);
   const n = norm(nom), nous = new Set((eqR.nomsFed || []).map(norm));
   const ms = [...en.matchs, ...(en.autres || [])].filter(m => m.sd != null && (norm(m.dom) === n || norm(m.ext) === n))
     .sort((a, b) => (b.date || '').localeCompare(a.date || '') || (b.journee || '').localeCompare(a.journee || '', 'fr', { numeric: true }));
@@ -373,10 +375,10 @@ function fichePhase(i) {
     <div class="fiche-haut"><button class="btn" data-retour-adverse="${esc(retour + '|' + nom)}">‹ ${esc(nom)}</button><button class="fermer" data-fermer aria-label="Fermer">✕</button></div>
     <h2>Phase de brassage</h2>
     <div class="compet">${esc(en.titre)}</div>
-    ${tableClassement(en.classement, eqId, n)}
+    ${tableClassement(en.classement.map(r => ({ ...r, nous: nous.has(norm(r.nom)) })), retour, n)}
     <h3 class="compet" style="margin:14px 0 0">Matchs de ${esc(nom)} dans cette poule</h3>
     ${ms.map(m => ligneAdverse(m, n, nous)).join('') || '<p class="note">Aucun match joué connu.</p>'}
-    <p class="note">Source : ${esc(eq.court)} (${esc(eq.libelle)}). <a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>
+    <p class="note">${eq ? `Source : ${esc(eq.court)} (${esc(eq.libelle)}). ` : 'Poule enregistrée par le robot avant que la fédération ne vide ses pages. '}<a href="${esc(en.source)}" target="_blank" rel="noopener">Voir sur le site de la fédération</a></p>
   </div>`;
   dlg.scrollTop = 0;
 }
