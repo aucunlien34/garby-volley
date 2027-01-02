@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 28; // à augmenter avec CACHE dans sw.js
+const VERSION = 29; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -93,52 +93,77 @@ function trajet(a, b) {
 }
 const RANG = { ok: 0, juste: 1, non: 2 };
 const TITRE_DISPO = { ok: 'tu peux y aller', juste: 'c\'est juste', non: 'impossible' };
-// null : pas d'indicateur (aucun réglage, match passé ou joué, ou match d'une de ses équipes)
+// null : pas d'indicateur (aucun réglage, ou match passé ou joué). Tous les autres matchs ont un indicateur :
+// match d'une autre équipe → point (vert : possible, orange : juste, rouge : impossible) ;
+// match d'une de ses équipes → point vert, ou « ! » orange / rouge en cas de conflit avec un autre de ses matchs.
 function dispo(m) {
   const moi = lireMoi();
   if (!moi?.prenom || !moi.equipes?.length || !m.equipe || !m.date) return null;
-  if (moi.equipes.includes(m.equipe) || m.date < todayParis() || m.scores?.length) return null;
+  if (m.date < todayParis() || m.scores?.length) return null;
+  const nous = moi.equipes.includes(m.equipe);
   const miens = D.matchs.filter(x => moi.equipes.includes(x.equipe) && x.date === m.date && x.code !== m.code)
     .sort((a, b) => (a.heure || '').localeCompare(b.heure || ''));
-  const out = { prenom: moi.prenom, etat: 'ok', titre: 'libre ce jour-là', conflits: [] };
+  const out = { prenom: moi.prenom, nous, etat: 'ok', titre: '', conflits: [] };
   for (const a of miens) {
     const quoi = `${D.equipes.get(a.equipe).court} (${villeDe(a) || a.lieu}, ${a.heure ? fmtHeure(a.heure) : 'heure ?'})`;
     let c;
-    if (!a.heure || !m.heure) c = { etat: 'juste', quoi, court: 'heure à confirmer', lignes: [`Ton match : ${quoi}`, 'Heure à confirmer : calcul impossible'] };
+    if (!a.heure || !m.heure) c = { etat: 'juste', quoi, court: 'heure à confirmer', lignes: [`${nous ? 'Autre match' : 'Ton match'} : ${quoi}`, 'Heure à confirmer : calcul impossible'] };
     else {
       const t = trajet(a, m), tA = minutes(a.heure), tM = minutes(m.heure);
-      if (tA <= tM) { // son match d'abord, puis celui-ci
-        const fin = tA + dureeMatch(a), arrivee = fin + t.min, marge = tM - arrivee;
-        c = { etat: marge >= 20 ? 'ok' : marge >= -45 ? 'juste' : 'non', quoi, court: `arrivée ~${hh(arrivee)} pour ${hh(tM)}`,
-          lignes: [`Ton match : ${quoi} → fin ~${hh(fin)}`, `Trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}`,
-            marge >= 0 ? `Marge : ${duree(marge)} avant le début` : `Début manqué : ${duree(-marge)} de retard`] };
-      } else { // celui-ci d'abord, puis son match (présence 1 h avant)
+      if (tA <= tM) { // l'autre match d'abord, puis celui-ci (présence 1 h avant si c'est aussi un des siens)
+        const fin = tA + dureeMatch(a), arrivee = fin + t.min, limite = nous ? tM - 60 : tM, marge = limite - arrivee;
+        // même salle : déjà sur place, seule l'heure de présence avant le match est grignotée → c'est juste
+        const surPlace = t.min === 0 && arrivee <= tM;
+        c = { etat: marge >= 20 ? 'ok' : marge >= -45 || surPlace ? 'juste' : 'non', quoi, court: `arrivée ~${hh(arrivee)} pour ${hh(limite)}`,
+          lignes: [`${nous ? 'Autre match' : 'Ton match'} : ${quoi} → fin ~${hh(fin)}`, `Trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}${nous ? `, présence ici dès ${hh(limite)}` : ''}`,
+            marge >= 0 ? `Marge : ${duree(marge)}` : nous ? `Retard : ${duree(-marge)}` : `Début manqué : ${duree(-marge)} de retard`] };
+      } else { // celui-ci d'abord, puis l'autre (présence 1 h avant)
         const fin = tM + dureeMatch(m), arrivee = fin + t.min, limite = tA - 60, marge = limite - arrivee;
-        c = { etat: marge >= 20 ? 'ok' : marge >= -45 ? 'juste' : 'non', quoi, court: marge >= 0 ? `départ ~${hh(fin)}` : `départ ${duree(-marge)} avant la fin`,
-          lignes: [`Ce match finit ~${hh(fin)} · trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}`, `Ton match : ${quoi}, présence dès ${hh(limite)}`,
+        const surPlace = t.min === 0 && arrivee <= tA;
+        c = { etat: marge >= 20 ? 'ok' : marge >= -45 || surPlace ? 'juste' : 'non', quoi, court: marge >= 0 ? `départ ~${hh(fin)}` : `départ ${duree(-marge)} avant la fin`,
+          lignes: [`Ce match finit ~${hh(fin)} · trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}`, `${nous ? 'Autre match' : 'Ton match'} : ${quoi}, présence dès ${hh(limite)}`,
             marge >= 0 ? `Marge : ${duree(marge)}` : `Il faudrait partir ${duree(-marge)} avant la fin`] };
       }
     }
+    c.code = a.code;
     out.conflits.push(c);
     if (RANG[c.etat] > RANG[out.etat]) out.etat = c.etat;
   }
-  if (miens.length) out.titre = TITRE_DISPO[out.etat];
+  out.titre = nous ? { ok: 'ton match, sans conflit', juste: 'ton match, conflit possible (c\'est juste)', non: 'ton match, conflit avec un autre de tes matchs' }[out.etat]
+    : miens.length ? TITRE_DISPO[out.etat] : 'libre ce jour-là';
   out.pire = out.conflits.filter(c => c.etat === out.etat).at(-1) || null;
   return out;
 }
-const pointDispo = d => `<span class="point-dispo ${d.etat}"${d.etat === 'ok' ? '' : ` data-dispo-msg="${esc(`${d.prenom} : ${d.pire.quoi}, ${d.pire.court}`)}" role="button" tabindex="0"`} title="${esc(`${d.prenom} : ${d.titre}`)}" aria-label="${esc(`${d.prenom} : ${d.titre}`)}"></span>`;
-const blocDispo = d => `<div class="dispo-fiche ${d.etat}"><b><span class="point-dispo ${d.etat}"></span>${esc(d.prenom)} : ${esc(d.titre)}</b>
-  ${d.conflits.map(c => `<div class="dispo-cas">${c.lignes.map(l => `<div>${esc(l)}</div>`).join('')}</div>`).join('') || `<div class="dispo-cas">Aucun de tes matchs ce jour-là.</div>`}</div>`;
+const msgDispo = d => `${d.prenom} : ${d.nous ? 'conflit avec ' : ''}${d.pire.quoi}, ${d.pire.court}`;
+const pointDispo = d => `<span class="point-dispo ${d.etat}${d.nous && d.etat !== 'ok' ? ' alerte' : ''}"${d.etat === 'ok' ? '' : ` data-dispo-msg="${esc(msgDispo(d))}" role="button" tabindex="0"`} title="${esc(`${d.prenom} : ${d.titre}`)}" aria-label="${esc(`${d.prenom} : ${d.titre}`)}">${d.nous && d.etat !== 'ok' ? '!' : ''}</span>`;
+const blocDispo = d => `<div class="dispo-fiche ${d.etat}"><b>${pointDispo({ ...d, etat: d.etat })}${esc(d.prenom)} : ${esc(d.titre)}</b>
+  ${d.conflits.map(c => `<div class="dispo-cas">${c.lignes.map(l => `<div>${esc(l)}</div>`).join('')}</div>`).join('') || `<div class="dispo-cas">${d.nous ? 'Aucun autre de tes matchs ce jour-là.' : 'Aucun de tes matchs ce jour-là.'}</div>`}</div>`;
+// Conflits à venir entre ses propres matchs (liste des Réglages)
+function conflitsAVenir() {
+  const moi = lireMoi();
+  if (!moi?.prenom) return [];
+  const paires = new Set();
+  return D.matchs.filter(m => moi.equipes.includes(m.equipe) && m.date >= todayParis() && !m.scores.length)
+    .map(m => ({ m, d: dispo(m) }))
+    .filter(({ m, d }) => {
+      if (!d || d.etat === 'ok') return false;
+      const cle = [m.code, d.pire.code].sort().join('|'); // un conflit entre deux matchs n'est listé qu'une fois
+      return !paires.has(cle) && paires.add(cle);
+    });
+}
 function vueMoi() {
   const moi = lireMoi();
   const eqs = [...D.equipes.values()];
+  const conflits = conflitsAVenir();
   return `<section class="carte moi"><b>Ma disponibilité</b>
-    <p class="note">Choisis ton prénom, puis les équipes aux matchs desquelles tu es présent (tu y joues, tu les entraînes, tu les accompagnes). Sur les autres matchs à venir, un point dans la date indique si tu peux y aller :
-    <span class="point-dispo ok"></span> oui, <span class="point-dispo juste"></span> c'est juste, <span class="point-dispo non"></span> impossible. Touche un point orange ou rouge pour voir le match qui gêne.</p>
+    <p class="note">Choisis ton prénom, puis les équipes aux matchs desquelles tu es présent (tu y joues, tu les entraînes, tu les accompagnes). Chaque match à venir a un repère dans sa date :
+    <span class="point-dispo ok"></span> tu peux y aller, <span class="point-dispo juste"></span> c'est juste, <span class="point-dispo non"></span> impossible ;
+    sur tes propres matchs, <span class="point-dispo ok"></span> sans conflit, <span class="point-dispo juste alerte">!</span> <span class="point-dispo non alerte">!</span> conflit avec un autre de tes matchs. Touche un repère orange ou rouge pour voir le match qui gêne.</p>
     <div class="chips-moi">${prenomsFamille().map(p => `<button class="puce" data-moi-prenom="${esc(p)}" aria-pressed="${moi?.prenom === p}">${esc(p)}</button>`).join('')}
       ${moi?.prenom ? '<button class="puce" data-moi-prenom="" aria-pressed="false">Aucun</button>' : ''}</div>
-    ${moi?.prenom ? `<div class="moi-equipes">${eqs.map(e => `<label class="case-moi"><input type="checkbox" data-moi-equipe="${esc(e.id)}"${moi.equipes.includes(e.id) ? ' checked' : ''}><span><b>${esc(e.court)}</b><small>${esc(e.libelle)}</small></span></label>`).join('')}</div>
-    <p class="note">Calcul : présence 1 h avant ton match, un match dure 2 h (4 h en triangulaire), trajet estimé d'après la distance entre les salles.</p>` : ''}
+    ${moi?.prenom ? `${conflits.length ? `<div class="conflits-moi"><b>Conflits à venir entre tes matchs (${conflits.length})</b>${conflits.map(({ m, d }) => `<div class="conflit-moi" data-match="${esc(m.equipe + '|' + m.code)}">${pointDispo(d)}<span>${fmtDateCourt(m.date).replace(/\/\d{4}$/, '')} · ${esc(D.equipes.get(m.equipe).court)} ${m.heure ? fmtHeure(m.heure) : ''} ↔ ${esc(d.pire.quoi)}</span></div>`).join('')}</div>` : '<p class="note">Aucun conflit à venir entre tes matchs.</p>'}
+    <div class="moi-equipes">${eqs.map(e => `<label class="case-moi"><input type="checkbox" data-moi-equipe="${esc(e.id)}"${moi.equipes.includes(e.id) ? ' checked' : ''}><span><b>${esc(e.court)}</b><small>${esc(e.libelle)}</small></span></label>`).join('')}</div>
+    <p class="note">Calcul : présence 1 h avant chacun de tes matchs, un match dure 2 h (4 h en triangulaire), trajet estimé d'après la distance entre les salles.</p>` : ''}
     </section>`;
 }
 $('#btnReglages').addEventListener('click', () => { etat.onglet = 'reglages'; localStorage.setItem('onglet', etat.onglet); afficher(); window.scrollTo(0, 0); });
@@ -562,6 +587,7 @@ $('#vue').addEventListener('change', e => {
   moi.equipes = moi.equipes.filter(id => id !== c.dataset.moiEquipe);
   if (c.checked) moi.equipes.push(c.dataset.moiEquipe);
   ecrireMoi(moi);
+  const y = window.scrollY; afficher(); window.scrollTo(0, y);
 });
 $('#vue').addEventListener('click', e => {
   const pm = e.target.closest('[data-moi-prenom]');
