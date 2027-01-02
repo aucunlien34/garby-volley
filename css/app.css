@@ -203,8 +203,8 @@ tr.cliquable:active td { background: var(--bleu-clair); }
   .personnes { flex-direction: row; align-items: flex-start; }
   .personnes .menu { flex: 0 1 380px; }
   main { max-width: 1180px; padding: 16px 24px 32px; display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
-  main > :not(.carte):not(.mc), main > .installer, main > .surnoms, main > .aide { grid-column: 1 / -1; }
-  main > .surnoms, main > .aide { max-width: 760px; }
+  main > :not(.carte):not(.mc), main > .installer, main > .surnoms, main > .moi, main > .aide { grid-column: 1 / -1; }
+  main > .surnoms, main > .moi, main > .aide { max-width: 760px; }
   #annuaire { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); column-gap: 14px; align-items: start; }
   #annuaire > :not(.carte) { grid-column: 1 / -1; }
   .recherche { max-width: 760px; }
@@ -225,3 +225,27 @@ tr.cliquable:active td { background: var(--bleu-clair); }
 .tag-brassage { padding: 0 5px; border-radius: 4px; background: rgba(112, 72, 232, .2); color: #b197fc; font-size: .72rem; font-weight: 600; }
 tr.lui td { background: rgba(112, 72, 232, .2); font-weight: 650; }
 .fiche-haut .btn { padding: 5px 10px; }
+
+/* Disponibilité : point dans le bloc date, détail dans la fiche, réglage */
+.mc-date { position: relative; }
+.point-dispo { display: inline-block; width: 9px; height: 9px; border-radius: 50%; vertical-align: middle; box-shadow: 0 0 0 2px rgba(0, 0, 0, .35); }
+.point-dispo.ok { background: #51cf66; }
+.point-dispo.juste { background: #fcc419; }
+.point-dispo.non { background: #ff6b6b; }
+.mc-date .point-dispo { position: absolute; right: 5px; top: 50%; margin-top: -4px; }
+/* zone de toucher plus large que le point, sans le grossir */
+.mc-date .point-dispo[data-dispo-msg]::after { content: ''; position: absolute; inset: -14px; }
+.dispo-fiche { margin: 8px 0; padding: 8px 10px; border-radius: 10px; background: var(--fond); border-left: 3px solid #51cf66; font-size: .88rem; }
+.dispo-fiche.juste { border-left-color: #fcc419; }
+.dispo-fiche.non { border-left-color: #ff6b6b; }
+.dispo-fiche b { display: flex; align-items: center; gap: 7px; }
+.dispo-cas { margin-top: 5px; color: var(--doux); }
+.dispo-cas + .dispo-cas { padding-top: 5px; border-top: 1px solid var(--ligne); }
+.moi .note .point-dispo { margin: 0 2px; }
+.chips-moi { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.moi-equipes { display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
+.case-moi { display: flex; align-items: center; gap: 10px; padding: 6px 2px; cursor: pointer; }
+.case-moi input { width: 20px; height: 20px; flex: none; margin: 0; accent-color: var(--bleu); }
+.case-moi span { display: flex; flex-direction: column; }
+.case-moi small { color: var(--doux); font-size: .8rem; }
+.toast { width: max-content; max-width: calc(100% - 32px); text-align: center; }

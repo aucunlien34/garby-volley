@@ -4,7 +4,7 @@ import {
   salleAdresse, salleLien, norm, adversaire, scoresVus, icsWebcal, icsGoogle, icsHttps,
 } from './core.js';
 
-const VERSION = 27; // à augmenter avec CACHE dans sw.js
+const VERSION = 28; // à augmenter avec CACHE dans sw.js
 const $ = s => document.querySelector(s);
 const etat = {
   personne: localStorage.getItem('personne') || 'tous',
@@ -49,7 +49,7 @@ function appliquerSurnoms() {
 function vueReglages() {
   const s = lireSurnoms();
   const eqs = [...D.equipes.values()];
-  return `<h2>Réglages</h2>
+  return `<h2>Réglages</h2>${vueMoi()}
     <section class="carte surnoms"><b>Surnoms des équipes</b>
     <p class="note">Le surnom remplace le nom de l'équipe partout dans l'appli. Il est enregistré sur cet appareil seulement ; les agendas abonnés gardent les noms officiels. Laisser vide pour revenir au nom d'origine.</p>
     ${eqs.map(e => `<label class="surnom"><span><b>${esc(e.nomOfficiel)}</b><small>${esc(e.libelle)}</small></span>
@@ -63,6 +63,83 @@ function enregistrerSurnom(id, valeur) {
   localStorage.setItem('surnoms', JSON.stringify(s));
   appliquerSurnoms();
   afficherPersonnes();
+}
+// ---------- Disponibilité : « puis-je aller voir ce match ? » (réglage local) ----------
+// L'utilisateur choisit son prénom et les équipes aux matchs desquelles il est présent (il y joue, les entraîne…).
+// Sur les autres matchs à venir, un point dans la date : vert = possible, orange = juste, rouge = impossible.
+// Calcul : présence 1 h avant son propre match, un match dure 2 h (4 h pour une triangulaire), trajet estimé entre les
+// salles (distance à vol d'oiseau × 1,3, à 70 km/h, + 10 min pour se garer).
+const lireMoi = () => { try { return JSON.parse(localStorage.getItem('moi') || 'null'); } catch { return null; } };
+const ecrireMoi = m => localStorage.setItem('moi', JSON.stringify(m));
+const prenomsFamille = () => D.config.personnes.filter(p => !p.horsFamille)
+  .flatMap(p => (p.anciensIcs?.length ? p.anciensIcs.map(x => x[0].toUpperCase() + x.slice(1)) : [p.prenom]));
+const equipesParDefaut = prenom => { const k = norm(prenom); const p = D.config.personnes.find(x => norm(x.prenom) === k || x.anciensIcs?.includes(k)); return p ? [...p.equipes] : []; };
+const minutes = h => { const [a, b] = h.split(':').map(Number); return a * 60 + (b || 0); };
+const hh = t => `${Math.floor(t / 60)}h${String(Math.round(t % 60)).padStart(2, '0')}`;
+const duree = t => (t >= 60 ? `${Math.floor(t / 60)} h${t % 60 ? ' ' + String(t % 60).padStart(2, '0') : ''}` : `${t} min`);
+const dureeMatch = x => (x.adversaires?.length > 1 ? 240 : 120);
+const villeDe = x => D.salles.get(x.salle)?.ville || /\(([^)]+)\)\s*$/.exec(x.lieu || '')?.[1] || '';
+function kmEntre(a, b) {
+  const r = x => x * Math.PI / 180, dLat = r(b.lat - a.lat), dLon = r(b.lon - a.lon);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+function trajet(a, b) {
+  if (a.salle && a.salle === b.salle) return { min: 0, txt: 'même salle' };
+  const sa = D.salles.get(a.salle), sb = D.salles.get(b.salle);
+  if (sa?.lat && sb?.lat) { const km = kmEntre(sa, sb) * 1.3; return { min: Math.round(km / 70 * 60 + 10), txt: `~${Math.round(km)} km` }; }
+  if (villeDe(a) && norm(villeDe(a)) === norm(villeDe(b))) return { min: 15, txt: 'même ville, estimé' };
+  return { min: 60, txt: 'salle non localisée, estimé' };
+}
+const RANG = { ok: 0, juste: 1, non: 2 };
+const TITRE_DISPO = { ok: 'tu peux y aller', juste: 'c\'est juste', non: 'impossible' };
+// null : pas d'indicateur (aucun réglage, match passé ou joué, ou match d'une de ses équipes)
+function dispo(m) {
+  const moi = lireMoi();
+  if (!moi?.prenom || !moi.equipes?.length || !m.equipe || !m.date) return null;
+  if (moi.equipes.includes(m.equipe) || m.date < todayParis() || m.scores?.length) return null;
+  const miens = D.matchs.filter(x => moi.equipes.includes(x.equipe) && x.date === m.date && x.code !== m.code)
+    .sort((a, b) => (a.heure || '').localeCompare(b.heure || ''));
+  const out = { prenom: moi.prenom, etat: 'ok', titre: 'libre ce jour-là', conflits: [] };
+  for (const a of miens) {
+    const quoi = `${D.equipes.get(a.equipe).court} (${villeDe(a) || a.lieu}, ${a.heure ? fmtHeure(a.heure) : 'heure ?'})`;
+    let c;
+    if (!a.heure || !m.heure) c = { etat: 'juste', quoi, court: 'heure à confirmer', lignes: [`Ton match : ${quoi}`, 'Heure à confirmer : calcul impossible'] };
+    else {
+      const t = trajet(a, m), tA = minutes(a.heure), tM = minutes(m.heure);
+      if (tA <= tM) { // son match d'abord, puis celui-ci
+        const fin = tA + dureeMatch(a), arrivee = fin + t.min, marge = tM - arrivee;
+        c = { etat: marge >= 20 ? 'ok' : marge >= -45 ? 'juste' : 'non', quoi, court: `arrivée ~${hh(arrivee)} pour ${hh(tM)}`,
+          lignes: [`Ton match : ${quoi} → fin ~${hh(fin)}`, `Trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}`,
+            marge >= 0 ? `Marge : ${duree(marge)} avant le début` : `Début manqué : ${duree(-marge)} de retard`] };
+      } else { // celui-ci d'abord, puis son match (présence 1 h avant)
+        const fin = tM + dureeMatch(m), arrivee = fin + t.min, limite = tA - 60, marge = limite - arrivee;
+        c = { etat: marge >= 20 ? 'ok' : marge >= -45 ? 'juste' : 'non', quoi, court: marge >= 0 ? `départ ~${hh(fin)}` : `départ ${duree(-marge)} avant la fin`,
+          lignes: [`Ce match finit ~${hh(fin)} · trajet ${duree(t.min)} (${t.txt}) → arrivée ~${hh(arrivee)}`, `Ton match : ${quoi}, présence dès ${hh(limite)}`,
+            marge >= 0 ? `Marge : ${duree(marge)}` : `Il faudrait partir ${duree(-marge)} avant la fin`] };
+      }
+    }
+    out.conflits.push(c);
+    if (RANG[c.etat] > RANG[out.etat]) out.etat = c.etat;
+  }
+  if (miens.length) out.titre = TITRE_DISPO[out.etat];
+  out.pire = out.conflits.filter(c => c.etat === out.etat).at(-1) || null;
+  return out;
+}
+const pointDispo = d => `<span class="point-dispo ${d.etat}"${d.etat === 'ok' ? '' : ` data-dispo-msg="${esc(`${d.prenom} : ${d.pire.quoi}, ${d.pire.court}`)}" role="button" tabindex="0"`} title="${esc(`${d.prenom} : ${d.titre}`)}" aria-label="${esc(`${d.prenom} : ${d.titre}`)}"></span>`;
+const blocDispo = d => `<div class="dispo-fiche ${d.etat}"><b><span class="point-dispo ${d.etat}"></span>${esc(d.prenom)} : ${esc(d.titre)}</b>
+  ${d.conflits.map(c => `<div class="dispo-cas">${c.lignes.map(l => `<div>${esc(l)}</div>`).join('')}</div>`).join('') || `<div class="dispo-cas">Aucun de tes matchs ce jour-là.</div>`}</div>`;
+function vueMoi() {
+  const moi = lireMoi();
+  const eqs = [...D.equipes.values()];
+  return `<section class="carte moi"><b>Ma disponibilité</b>
+    <p class="note">Choisis ton prénom, puis les équipes aux matchs desquelles tu es présent (tu y joues, tu les entraînes, tu les accompagnes). Sur les autres matchs à venir, un point dans la date indique si tu peux y aller :
+    <span class="point-dispo ok"></span> oui, <span class="point-dispo juste"></span> c'est juste, <span class="point-dispo non"></span> impossible. Touche un point orange ou rouge pour voir le match qui gêne.</p>
+    <div class="chips-moi">${prenomsFamille().map(p => `<button class="puce" data-moi-prenom="${esc(p)}" aria-pressed="${moi?.prenom === p}">${esc(p)}</button>`).join('')}
+      ${moi?.prenom ? '<button class="puce" data-moi-prenom="" aria-pressed="false">Aucun</button>' : ''}</div>
+    ${moi?.prenom ? `<div class="moi-equipes">${eqs.map(e => `<label class="case-moi"><input type="checkbox" data-moi-equipe="${esc(e.id)}"${moi.equipes.includes(e.id) ? ' checked' : ''}><span><b>${esc(e.court)}</b><small>${esc(e.libelle)}</small></span></label>`).join('')}</div>
+    <p class="note">Calcul : présence 1 h avant ton match, un match dure 2 h (4 h en triangulaire), trajet estimé d'après la distance entre les salles.</p>` : ''}
+    </section>`;
 }
 $('#btnReglages').addEventListener('click', () => { etat.onglet = 'reglages'; localStorage.setItem('onglet', etat.onglet); afficher(); window.scrollTo(0, 0); });
 
@@ -203,8 +280,9 @@ function carteMatch(m, prochain = false) {
   const res = scoresVus(m, eq.nomsFed || []);
   const score = res.length ? `<span class="mc-res">${res.map(r => `<span class="mc-score ${r.gagne ? 'g' : 'p'}">${r.pour}-${r.contre}</span>`).join('')}</span>` : '';
   const salle = s ? [s.nom, s.ville].filter(Boolean).join(', ') : m.lieu;
+  const d = dispo(m);
   return `<article class="mc ${m.domicile ? 'dom' : 'ext'}${m.date < auj ? ' passe' : ''}${prochain ? ' prochain' : ''}" data-match="${esc(m.equipe + '|' + m.code)}" role="button" tabindex="0">
-    <span class="mc-date"><span class="mc-j">${fmtDateCourt(m.date).split(' ')[0]}</span><span class="mc-n">${+jj}</span><span class="mc-m">${MOIS_C[+mo - 1]}</span></span>
+    <span class="mc-date"><span class="mc-j">${fmtDateCourt(m.date).split(' ')[0]}</span><span class="mc-n">${+jj}</span><span class="mc-m">${MOIS_C[+mo - 1]}</span>${d ? pointDispo(d) : ''}</span>
     <span class="mc-corps"><span class="mc-tags">${tags}</span>
       <span class="mc-adv">${esc(adversaire(m))}</span>
       <span class="mc-info">${m.heure ? fmtHeure(m.heure) : 'heure ?'} · ${esc(salle)}</span></span>
@@ -230,6 +308,7 @@ function ouvrirFiche(m, eq) {
     <h2>${esc(eq.court)} vs ${esc(adversaire(m))}</h2>
     <div class="compet">${esc(m.tour || m.competition || eq.libelle)}</div>
     ${m.date ? `<p>📅 ${fmtDateLong(m.date)}${m.heure ? ` à ${fmtHeure(m.heure)}` : ''}${m.lieu ? ` · ${m.domicile ? '🏠 Domicile' : '🚗 Extérieur'}` : ''}</p>` : ''}
+    ${(d => (d ? blocDispo(d) : ''))(dispo(m))}
     ${res.length ? m.scores.map((sc, i) => `<div class="fiche-res"><span class="res ${res[i].gagne ? 'g' : 'p'}">${res[i].gagne ? 'Victoire' : 'Défaite'} ${res[i].pour}-${res[i].contre}</span>${m.scores.length > 1 ? ` contre ${esc(res[i].adversaire)}` : ''}${tableSets(sc, eq)}</div>`).join('') : '<p class="note">Match pas encore joué.</p>'}
     ${m.lieu ? `<div class="lieu">📍 ${esc(m.lieu)}${s ? `<br><small class="note" style="margin:0">${esc(salleAdresse(s))}</small>` : ''}</div>` : ''}
     ${m.lieu && m.date >= todayParis() ? boutonsSalle(s, m.lieu) : ''}
@@ -267,6 +346,8 @@ $('#vue').addEventListener('click', e => {
   if (b) { etat.periode = b.dataset.periode; afficher(); return; }
   const adv = e.target.closest('[data-adverse]');
   if (adv) { const [eqId, ...nom] = adv.dataset.adverse.split('|'); ficheAdverse(eqId, nom.join('|')); return; }
+  const pd = e.target.closest('[data-dispo-msg]');
+  if (pd) { toast(pd.dataset.dispoMsg, 4500); return; } // point orange ou rouge : le match qui gêne
   const fiche = e.target.closest('[data-match]');
   if (fiche && !e.target.closest('a, button, summary')) { ouvrirMatch(fiche.dataset.match); return; }
   const c = e.target.closest('[data-copier]');
@@ -468,13 +549,23 @@ function afficherAnnuaire() {
   el.innerHTML = `<p class="note">${res.length} gymnase${res.length > 1 ? 's' : ''}${res.length > MAX ? ` : les ${MAX} premiers sont affichés, précisez la recherche` : ''}</p>${res.slice(0, MAX).map(carte).join('')}`;
 }
 // lignes de match : ouverture au clavier aussi (Entrée, Espace)
-$('#vue').addEventListener('keydown', e => { const f = e.target.closest?.('.mc[data-match]'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); ouvrirMatch(f.dataset.match); } });
+$('#vue').addEventListener('keydown', e => { const f = e.target.closest?.('.mc[data-match]'); if (f && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const pd = e.target.closest('[data-dispo-msg]'); if (pd) toast(pd.dataset.dispoMsg, 4500); else ouvrirMatch(f.dataset.match); } });
 $('#vue').addEventListener('input', e => {
   if (e.target.id === 'annu-q') { filtreAnnu.q = e.target.value; afficherAnnuaire(); }
   if (e.target.id === 'annu-dep') { filtreAnnu.dep = e.target.value; afficherAnnuaire(); }
   if (e.target.dataset.surnom) enregistrerSurnom(e.target.dataset.surnom, e.target.value);
 });
+$('#vue').addEventListener('change', e => {
+  const c = e.target.closest('[data-moi-equipe]');
+  if (!c) return;
+  const moi = lireMoi();
+  moi.equipes = moi.equipes.filter(id => id !== c.dataset.moiEquipe);
+  if (c.checked) moi.equipes.push(c.dataset.moiEquipe);
+  ecrireMoi(moi);
+});
 $('#vue').addEventListener('click', e => {
+  const pm = e.target.closest('[data-moi-prenom]');
+  if (pm) { const p = pm.dataset.moiPrenom; const moi = lireMoi(); if (!p) localStorage.removeItem('moi'); else if (moi?.prenom !== p) ecrireMoi({ prenom: p, equipes: equipesParDefaut(p) }); afficher(); return; }
   if (e.target.closest('[data-surnoms-effacer]') && confirm('Effacer tous les surnoms ?')) { localStorage.removeItem('surnoms'); appliquerSurnoms(); afficherPersonnes(); afficher(); }
   if (e.target.closest('[data-onglet-retour]')) { etat.onglet = 'matchs'; localStorage.setItem('onglet', etat.onglet); afficher(); window.scrollTo(0, 0); }
 });
@@ -521,7 +612,7 @@ async function copier(texte) {
   try { await navigator.clipboard.writeText(texte); toast('Lien copié'); } catch { prompt('Copiez ce lien :', texte); }
 }
 let tToast;
-function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('vu'); clearTimeout(tToast); tToast = setTimeout(() => el.classList.remove('vu'), 1800); }
+function toast(t, ms = 1800) { const el = $('#toast'); el.textContent = t; el.classList.add('vu'); clearTimeout(tToast); tToast = setTimeout(() => el.classList.remove('vu'), ms); }
 
 // ---------- Mises à jour sans réinstaller ----------
 // À chaque retour sur l'appli : recherche d'une nouvelle version (sw.js) et données rechargées si elles datent.
